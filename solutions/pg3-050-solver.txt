@@ -1,0 +1,7 @@
+# level pg3-050, board 4185bc4cc2aa1716
+# 5 moves, proven shortest by A* within the default search (10,847 positions; all seven searches the same moves); checked rules only; one fewer than the hint's way (the 2×2 of four unstuck singles C4-D5, then 3 moves and the clear): the Natsumi F5 left to D5 without sticking (two partners, C5 and D4), up into an upright pair D6-D7, D4 down into a lying pair C2-D2, that pair up to C4-D4, the boy H5 left into D5 touching all three pieces
++ 6 5 L
++ 4 5 U
++ 4 4 D
++ 3 2 U
+M 8 5 L
