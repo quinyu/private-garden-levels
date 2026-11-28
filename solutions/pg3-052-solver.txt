@@ -1,0 +1,6 @@
+# level pg3-052, board 22227f9a1e22e2b5
+# 4 moves, proven shortest by A* within the default search (822 positions; all eight searches the same moves, --relax's in another order); checked rules only; the hint's gathering at the bottom-right Kurumi H5: the Biwa H8 down against her onto H6 and right onto the sunk boy I6, the Kurumi D5 right along rank 5 into a lying pair G5-H5, the pair one cell right onto H5-I5 beside the boy J5; the lesbian tile F7 never moves
+G 8 8 D
+G 8 6 R
+K 4 5 R
+K 7 5 R
