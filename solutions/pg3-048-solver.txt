@@ -1,0 +1,12 @@
+# level pg3-048, board 5d02a0b7d1976b1d
+# 10 moves, proven shortest by A* within the default search (111,815 positions; all eight searches the same moves, --relax's in another order); checked rules only; the hint's idea, not its moves: the bomb up to B5 and right onto the sunk Mikan square at F5, the upper ball rolled left against it onto G5 and down to G1, the bomb on to G5 and H5, where it blows a pit between the squares; the lower ball into the alcove pit O1 out of the boy's way, the boy down to N1, left against the ball to H1 and up into the pit H5 between the Mikan and Karin squares
+4 2 2 U
+3 2 5 R
+B 14 5 L
+B 7 5 D
+2 6 5 R
+1 7 5 R
+B 14 1 R
+M 14 4 D
+M 14 1 L
+M 8 1 U
