@@ -1,0 +1,29 @@
+ground
+   ############
+  #OOOOOOO..3O#
+ #OOOOOOOOO.3O#
+#OOOOOOOOOOOOO#
+#OOOOOOOOOOOOO#
+#OOOOOOOOOOOOO#
+#^222OOOOOOOOO#
+#2232OOOOOOOOO#
+#2222OOOOOOOO# 
+#############  
+
+pieces
+...............
+..........abc..
+...........de..
+..........ff.g.
+...............
+...............
+...............
+...k...........
+.pqrz..........
+...............
+
+legend
+a b c d e f g  girl8
+k              ball
+p q r          trampoline
+z              male
