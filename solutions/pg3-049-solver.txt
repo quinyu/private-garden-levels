@@ -1,0 +1,24 @@
+# level pg3-049, board 8fd8a17159e93c8a
+# 22 moves by --refine from the searches' 26 (the default search, --relocate, --plan and --relax 26; --carry --relocate and the dynamic --carry in both forms 24, --carry 30, GARDEN_WAY=1 34 and 42), 23 and then 22 within its 15 minutes, not proven (45 minutes more of --refine from the 22, a 40-million --improve round and A* 30 million nothing shorter); checked rules only (move 7, a car parked on the sunk lesbian tile L9: the user's test in this level's session); not the hint's freezing route, but the way it says exists without the left boy: the car up column L onto the tile sunk in L9 as the stopper there, a Mikan square K7-L8 and a Lemon square L5-M6 made under it, the right boy P7 left into M7 between them
+F 8 13 D
+S 7 13 R
+F 10 13 D
+F 10 2 L
+S 13 13 D
+C 10 1 R
+C 12 1 U
+F 12 13 D
+F 14 13 L
+S 11 13 L
+F 8 2 R
+F 12 2 U
+F 12 10 U
+F 12 13 L
+F 11 13 D
+S 10 13 D
+S 10 1 R
+S 12 1 U
+S 8 13 D
+S 8 1 R
+S 12 1 U
+M 16 7 L
