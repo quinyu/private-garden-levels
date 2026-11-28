@@ -1,0 +1,11 @@
+# level pg3-053, board 07e40eb36952498a
+# 9 moves, proven shortest by A* within the default search (621 positions; all nine searches the same moves); checked rules only; exactly the hint: the ice ball first (left onto the pad I1, held there by the Mikan H1, J1 breaking behind it, then back into the pit J1), the Mikans dropped in the middle with a lying pair underneath: the Mikan H1 off the fallen gay tile onto the sunk one at F1, the Mikan L1 thrown from I1 into the pit G1, the F1 Mikan onto her, the gay tile M1 thrown from I1 onto the fallen gay tile H1 (both gone, a pit), the Mikan N1 thrown into it (a fallen pair G1-H1), the G1 Mikan on to H1; the boy A1 thrown from D1 onto the pair at G1, beside the Mikan H1
+I 11 1 L
+I 9 1 R
+F 8 1 L
+F 12 1 L
+F 6 1 R
+H 13 1 L
+F 14 1 L
+F 7 1 R
+M 1 1 R
