@@ -1,0 +1,16 @@
+# level pg3-054, board 6be07c5c377cd049
+# 14 moves, proven shortest by the default search's rounds (1,505,790 positions; all nine searches 14, each proven, the same moves in four orders); checked rules only; the hint's three-dimensional clear in part: the boxes into the pits B2 and G2 as pads (F4 down, left along rank 3 and down; G4 down twice), the upright pair K4-K5 one cell down to K3-K4, the Biwa A2 thrown from B2 and on from G2, cut short by the Biwa L2 into the pit K2 under the pair; the boy B4 down onto the pad B2 (the wall B1 beyond, so he stays), left to A2, and thrown the same way onto the fallen Biwa K2, under the pair and beside the Biwa L2; no horizontal two (K2 and L2 a layer apart)
+~ 6 4 D
+~ 6 3 L
+~ 5 3 L
+~ 4 3 L
+~ 3 3 L
+~ 2 3 D
+~ 7 4 D
+~ 7 3 D
+G 11 4 D
+G 1 2 R
+M 2 4 D
+M 2 3 D
+M 2 2 L
+M 1 2 R
