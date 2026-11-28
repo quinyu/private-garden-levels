@@ -1,0 +1,14 @@
+# level pg3-045, board 972a6e980e1233f2
+# 12 moves, proven shortest by A* within the default search (66,729 positions; all nine searches the same moves); checked rules only (move 6, a Momo thrown over the crushed ice H9 and H10, leaving it as it was: the user's test in this level's session); exactly the hint: lying pairs, the left and right Momos one, the top and bottom ones the other; the top Momo to G11, the bottom one up column H, thrown from the pad H6 onto H11 beside her (a pair G11-H11), down column H onto G8-H8 above the boy; the left Momo along rank 7 to F7, the right one thrown from the pad I7, cut short by her onto the pad G7 (a pair F7-G7); that pair right onto the boy at H7 under the other: a square G7-H8
+J 8 12 L
+J 7 12 D
+J 3 7 R
+J 4 7 R
+J 5 7 R
+J 8 2 U
+J 7 11 D
+J 13 7 L
+J 12 7 L
+J 11 7 L
+J 10 7 L
+J 6 7 R
