@@ -1,0 +1,15 @@
+# level pg3-051, board 7c878bf3ff8fb64b
+# 13 moves, proven shortest by A* within the default search (7,751 positions; all eleven searches the same moves); checked rules only: move 9 an ice ball rolled onto the pad E7 and thrown (the user's test, two moves from the start: unmarked since in both programs); exactly the hint: the car into the pit H11 as the stopper, the box H9 up onto the car, along rank 11 to C11 and down into the pit C10 as a pad, the Biwa H8 up onto the car, the Biwa B10 thrown from C10 onto H10 into an upright pair H10-H11, the pair down to H7-H8; the box E6 into the pit E7 (the lower pad), the ice ball thrown from it onto G7 against the pair and rolled back into the pit F7; the pair left onto the pad E7, down a cell, and down into the pits E2-E3 onto the boy E1
+C 5 11 R
+~ 8 9 U
+~ 8 11 L
+~ 3 11 D
+G 8 8 U
+G 2 10 R
+G 8 11 D
+~ 5 6 U
+I 3 7 R
+I 7 7 L
+G 8 8 L
+G 5 8 D
+G 5 7 D
