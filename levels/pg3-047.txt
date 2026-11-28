@@ -1,0 +1,20 @@
+ground
+######
+#....#
+#....#
+#...##
+###.# 
+  ### 
+
+pieces
+......
+.abc..
+.def..
+.gh...
+...z..
+......
+
+legend
+a c e g  girl2
+b d f h  girl3
+z        male
