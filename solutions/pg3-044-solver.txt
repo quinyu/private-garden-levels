@@ -1,0 +1,8 @@
+# level pg3-044, board e8306ab8ae02708a
+# 6 moves, proven shortest by A* within the default search (5,851 positions; all nine searches the same moves); checked rules only; not the hint's route (the boy never leaves the crushed ice): the car C10 thrown down from the pad C9 onto the pad C4, staying there against the car C3; the car N10 thrown left from the pad M10, gliding on to the pad D10 and thrown again, cut short by the wall B10 onto C10; that car thrown down from C9, cut short by the car on C4 onto C5; along rank 5 over the crushed ice (E5-H5 broken into pits behind it), stopped by the boy J5 on I5; up onto the sunk Momo square at I6, I5 broken into a pit; the boy left into it, beside the square: the boy and the square
+C 3 10 D
+C 14 10 L
+C 3 10 D
+C 3 5 R
+C 9 5 U
+M 10 5 L
