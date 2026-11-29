@@ -1,0 +1,10 @@
+# level pg3-067, board 9c0d686c6714bf65
+# 8 moves, proven shortest by A* within the default search (174 positions); all nine searches the same moves (the males' way applies; nothing to carry, one colour, no boxes); checked rules only; exactly the hint: the ice ball B2 along rank 2 against the boy onto G2 (the cracked ice E2 worn to its last stage), the Saya A2 after it (E2 breaking into a pit) onto F2 against the ball and back into the pit E2; the Saya D5 down to D1; the ball back left to A2, out of the way; the Saya A5 round by D5 down into an upright pair D1-D2; the boy H2 left onto the fallen Saya at E2 beside the pair: the 3D clear
+I 2 2 R
+T 1 2 R
+T 6 2 L
+T 4 5 D
+I 7 2 L
+T 1 5 R
+T 4 5 D
+M 8 2 L
