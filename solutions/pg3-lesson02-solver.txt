@@ -1,0 +1,7 @@
+# level pg3-lesson02, board 4f05fa7124ef532c
+# 5 moves, proven shortest by A* within the default search (300 positions); all seven searches the same moves (one colour, nothing to carry, no males' way, no boxes); checked rules only; the lesson's two points: the boy H3 left over the ice onto the floor E3; the pair L4-M4 left along rank 4 over the ice and across the pit G4 (held by its other block) until half on the floor F4; the pair A4-B4, half on floor, one step at a time to C4-D4; the boy up onto E4 between the pairs
+M 8 3 L
+K 12 4 L
+K 1 4 R
+K 2 4 R
+M 5 3 U
