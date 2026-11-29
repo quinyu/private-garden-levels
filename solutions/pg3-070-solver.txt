@@ -1,0 +1,11 @@
+# level pg3-070, board 8abb519bb61fddff
+# 9 moves, proven shortest by A* within the default search (459 positions); all eight searches the same moves (nothing to carry, no males' way, no boxes); checked rules only; the ground under the girls found by two tests in the game (notes/pg3/pg3-070/): a lesbian tile sunk in E5 under the Mikan square freezes it and every Momo touching it, the Momos on ice; exactly the hint: the boy D1 round by A1, A8 and D8 down onto D6 clears the Mikan square first (the Momos free again), the Momo E3 left into an upright pair C3-C4, the pair right to E3-E4 (its top over the craters D4, E4), the Momo pair F4-F5 down onto the sunk boy F3: the Momos' four-clear on top of the boy; the ground under the square never matters (craters once it is cleared)
+M 4 1 L
+M 1 1 U
+M 1 4 U
+M 1 5 U
+M 1 8 R
+M 4 8 D
+J 5 3 L
+J 3 4 R
+J 6 5 D
