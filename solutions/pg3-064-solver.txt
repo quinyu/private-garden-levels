@@ -1,0 +1,21 @@
+# level pg3-064, board 7ad2833a39c3acff
+# 19 moves, proven shortest by the default search's rounds (1,170,495 positions); eight searches 19, each proven (seven the same moves, the dynamic --carry the top pair made in another order), --plan nothing (one colour, no boxes); checked rules only; the hint in part: the upright two and the four-clear, but of the top Kurumis F8 and C6 (an upright pair C7-C8 walked along rank 8 to G7-G8 and dropped into the pits G5-G6), the bottom ones a lying pair J2-K2 slid onto I2-J2, up, left onto the gay tile fallen in H3 and up into the pits H4-I4; the stone ball not buried: onto H2 against the pair as the boy's stopper; the boy E2 right to G2, up over G3 into the pit G4 under the one pair and beside the other: one contact, all four
+K 10 3 D
+K 10 2 L
+K 6 8 L
+K 5 8 L
+K 4 8 L
+K 3 6 U
+K 3 8 R
+K 4 8 R
+K 5 8 R
+K 6 8 R
+K 7 8 D
+K 7 7 D
+B 6 2 R
+K 9 2 U
+K 9 3 L
+K 8 3 U
+M 5 2 R
+M 7 2 U
+M 7 3 U
