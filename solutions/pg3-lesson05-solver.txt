@@ -1,0 +1,18 @@
+# level pg3-lesson05, board a3d72793f88da70d
+# 16 moves by the dynamic --carry (first 34 after 704,825 positions, tidied 16), not proven (--refine 15 minutes, a 40-million --improve round and A* 30 million nothing shorter); checked rules only; not the hint's route (its box and ball break the middle row, the Biwas a 4-block in a hole): the ball M5 and the box L5 up out of the way, the ice ball N5 left into the pit G5 (ice now; the cracked floor K5-J5 and the cracked ice I5-H5 worn to their last stage), the Biwa pair B4-C4 right, up to C5-D5 and right into the pits E5-F5, the pair B6-C6 right to D6-E6 and down onto D5-E5, standing on the fallen pair, the boy O5 left a step at a time to J5 (K5 breaks behind him), then over the ice onto the fallen pair at F5: both pairs gone
+B 13 5 U
+C 12 5 U
+I 14 5 L
+G 2 4 R
+G 3 4 U
+G 3 5 R
+G 4 5 R
+G 2 6 R
+G 3 6 R
+G 4 6 D
+M 15 5 L
+M 14 5 L
+M 13 5 L
+M 12 5 L
+M 11 5 L
+M 10 5 L
