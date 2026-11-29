@@ -1,0 +1,12 @@
+# level pg3-065, board b6f79bb896cc0e93
+# 10 moves, proven shortest by A* within the default search (12,192 positions); all seven searches the same moves (no males' way, nothing to carry, one colour, no boxes); checked rules only; the hint's route, the right Kurumi first: J7 round by L7 and L4 left along rank 4 over the shattered ice I4 (broken behind her) into the pit E4; the left one down to D4 before the top one comes along rank 7 (E10 down to E7, left to A7, down to A4, right into a pair C4-D4); the Kurumi E3 never moves; the boy H1 up to H4 and left along rank 4 onto the fallen Kurumi E4, against the pair on D4 and above E3: one contact, all four
+K 10 7 R
+K 12 7 D
+K 12 4 L
+K 4 7 D
+K 5 10 D
+K 5 7 L
+K 1 7 D
+K 1 4 R
+M 8 1 U
+M 8 4 L
