@@ -1,0 +1,12 @@
+# level pg3-068, board 55a4407be1ee1ac5
+# 10 moves, proven shortest by A* within the default search (1,196 positions); all nine searches the same moves (the males' way applies; nothing to carry, one colour, no boxes); checked rules only; exactly the hint: two upright Kurumi pairs, B11 down onto B3 (B3-B4) and J3 up onto J11 (J10-J11); the J pair left along ranks 10-11 to B10-B11 and up to B11-B12, the B pair up column B under it to B9-B10 (each other's stoppers, lined up in column B), then right along ranks 9-10 until it catches on the floor G9 right of the boy, down to G8-G9; the other pair down to B10-B11, right against it to F10-F11 and down onto the sunk boy at F8 beside it: a four-clear on top of the boy
+K 2 11 D
+K 10 3 U
+K 10 11 L
+K 2 11 U
+K 2 4 U
+K 2 10 R
+K 2 12 D
+K 2 11 R
+K 7 10 D
+K 6 11 D
