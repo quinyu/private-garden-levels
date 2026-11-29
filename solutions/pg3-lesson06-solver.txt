@@ -1,0 +1,10 @@
+# level pg3-lesson06, board 8a978b610b44f824
+# 8 moves, proven shortest by A* within the default search (74,754 positions; all nine searches the same moves); 272 cells, so garden-big; checked rules only; the lesson's gay tiles meeting: the boy F11 down over the ice to F8, a step to F7, left to D7 and into the pit D6; the gay tile C3 left onto B3 beside the gay tile B2, both gone (B3 and B2 pits); the Karin C2, free, up a step to C3 and over the ice C4-C5 into the pit C6 beside the fallen boy: both gone
+M 6 11 D
+M 6 8 D
+M 6 7 L
+M 5 7 L
+M 4 7 D
+H 3 3 L
+N 3 2 U
+N 3 3 U
