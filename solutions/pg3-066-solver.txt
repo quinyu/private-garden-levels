@@ -1,0 +1,13 @@
+# level pg3-066, board 1a28773dc8b02910
+# 11 moves, proven shortest by A* within the default search (2,244 positions); all seven searches the same moves (no males' way, nothing to carry, one colour, no boxes); checked rules only; exactly the hint: the Lemon H1 dropped into the pit H2, the Lemon B1 across rank 1 and up onto her (rule 13); the top Lemons an upright pair B8-B9 carried along rank 9 to H8-H9 and down column H (the shattered ice H8-H5 breaking) onto H3-H4, stopped by the Lemon standing on H2; she drops left into the pit G2 beside the sunk lesbian tile F2: a frozen lying pair G2-H2; the boy B6 down to B1, right to H1 and up onto the frozen pair at H2 under the upright pair: the reversed L, all four at once
+S 8 1 U
+S 2 1 R
+S 8 1 U
+S 2 9 D
+S 8 9 L
+S 2 9 R
+S 8 9 D
+S 8 2 L
+M 2 6 D
+M 2 1 R
+M 8 1 U
