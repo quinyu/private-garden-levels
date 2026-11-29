@@ -1,0 +1,11 @@
+# level pg3-lesson01, board 5756ae55951820c5
+# 9 moves, proven shortest by A* within the default search (992 positions); all seven searches the same moves (one colour, nothing to carry, no males' way, no boxes); checked rules only; the tutorial's lesson in practice: the boy J5 one step at a time along rank 5 to D5, the Biwa A6 down into an upright pair A4-A5, the pair one step right to B4-B5, the Biwa C6 down onto C5 between the pair, the Biwa C4 and the boy: all four Biwas at once
+M 10 5 L
+M 9 5 L
+M 8 5 L
+M 7 5 L
+M 6 5 L
+M 5 5 L
+G 1 6 D
+G 1 5 R
+G 3 6 D
