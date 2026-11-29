@@ -1,0 +1,24 @@
+# level pg3-lesson08, board 77798f74afbf27b6
+# 22 moves, proven shortest by A* within the default search (76,201 positions; eleven searches the same moves, --relax another 22); 330 cells, so garden-big; checked rules only; the lesson's jump pads, every part of the hint used: the Mikan pair K5-L5 walks over the pads E5, E3, E1-G1 (a pair isn't thrown) and drops into H1-I1 under the fallen pair H2-I2, beside the boy J1; the Momo N9 into the pit I9 onto the boy I8; the box S8 into the pit Q12, a jump pad; the Momo S12 thrown from Q12 onto L12, from K12 over the ice to A12, down by A11 and A6 to A1, round to B8 and right, thrown from C8, H8 and M8, cut short by the wall Q8 into P8 among the fallen Momos and the boy P9
+F 11 5 L
+F 10 5 L
+F 9 5 L
+F 5 5 D
+F 5 3 D
+F 5 1 R
+F 6 1 R
+F 7 1 R
+J 14 9 L
+~ 19 8 U
+~ 19 9 U
+~ 19 10 U
+~ 19 11 L
+~ 18 11 U
+~ 18 12 L
+J 19 12 L
+J 18 12 L
+J 12 12 L
+J 1 12 D
+J 1 1 R
+J 2 1 U
+J 2 8 R
