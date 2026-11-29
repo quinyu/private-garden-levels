@@ -1,0 +1,11 @@
+# level pg3-lesson04, board 2fdc48b354652ce5
+# 9 moves by the default search (eight searches the same moves; --plan nothing), not proven on the whole level (--refine, a 40-million --improve round and A* 30 million nothing shorter); proven shortest on a copy without the top and bottom rooms' eight pieces (A* within the default search, 641,470 positions); checked rules only; exactly the hint: the box L5 (a car) left into the pit G5, the grey ball M5 over it into F5 (floor), the ice ball N5 over both into E5 (ice), the boy O5 left a step at a time to L5, over the ice onto the box in G5, onto F5, and over the ice into C5 between the Biwa pairs B4-C4 and B6-C6
+C 12 5 L
+B 13 5 L
+I 14 5 L
+M 15 5 L
+M 14 5 L
+M 13 5 L
+M 12 5 L
+M 7 5 L
+M 6 5 L
