@@ -26,4 +26,5 @@ pieces
 
 legend
 a b c d  girl6
-m n  male
+m  male
+n  lesbian
