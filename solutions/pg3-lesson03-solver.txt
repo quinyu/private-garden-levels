@@ -1,0 +1,11 @@
+# level pg3-lesson03, board b63192700165ec24
+# 9 moves, proven shortest by A* within the default search (1,200 positions); all nine searches the same moves (one colour, nothing to carry, no boxes; the males' way applies); checked rules only; not the lesson's 3D clear: the lying pair B7-C7 down a step and right over the ice E6 into the trench F6-G6, the upright pair B4-B5 right over the ice into F4-F5 below it, the boy I5 left a step and into the pit G5 between them: all three down in the trench
+G 2 7 D
+G 2 6 R
+G 3 6 R
+G 4 6 R
+G 2 5 R
+G 3 5 R
+G 4 5 R
+M 9 5 L
+M 8 5 L
