@@ -1,0 +1,20 @@
+# level pg2-lesson05, board 1d2b283cf68f3395
+# 16 moves by --plan (the dynamic --carry, both, and GARDEN_WAY=1, both, other 16s: three move sets), not proven (--refine from all three 16s, a 40-million --improve round and A* 30 million nothing shorter); checked rules only; the cracked ice G3-H3 and cracked floor I3-J3 break at the second passing; not the hint's route (obstacles left first, a 4 made where the girls fall in): the pair A4-B4 to C3-D3 and into the pits D3-E3, the pair A2-B2 to C3-D3 standing half on it, the car and the ball out of the way, the ice ball left into F3 (ice), the boy left over the breaking row onto the fallen pair at E3: lesson 3's 3D clear
+G 1 4 R
+G 2 4 D
+G 2 3 R
+G 3 3 R
+# The blonde pair at (3,3)-(4,3), standing
+G 1 2 U
+G 1 3 R
+G 2 3 R
+# A male finishes at (5,3), on the group in the pit
+C 11 3 U
+B 12 3 U
+I 13 3 L
+M 14 3 L
+M 13 3 L
+M 12 3 L
+M 11 3 L
+M 10 3 L
+M 9 3 L
