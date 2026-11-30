@@ -1,0 +1,4 @@
+# level pg2-lesson06, board 8c4de61d6e65dc30
+# 2 moves, proven shortest by A* within the default search (28 positions; all nine searches the same moves); checked rules only; not the hint's 4: the Biwa pair A1-B1 up to A2-B2, the boy N3 left over the ice into the warp K3 and out of C3 onto B3 between the two pairs, touching both
+G 1 1 U
+M 14 3 L
