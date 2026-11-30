@@ -30,3 +30,22 @@ legend
 a b c d  girl2
 m        male
 k        ball
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+穴に落ちてる女の子があるところで２×２を作ります。
+そこに男を滑らせれば４消し。←（２×２を消すのを「４消し」って
+言うのよん。こう言うのは開発スタッフだけか？）
+
+まず、玉の上の女の子を↑。玉も↑。
+次に、今動かした女の子を半時計回りで玉の下に持ってくると、穴に落ちてる
+女の子と２×２が出来るでしょ？
+
+これ以上言うと答えになっちゃうぅ。だからがんばってね。
+en:
+Make a 2×2 where the girl who's fallen into the hole is. Slide the man in there and it's a 4-clear. ← (Clearing a 2×2 is called a "4-clear", you know. Or is it only the development staff who say that?)
+
+First, the girl above the ball ↑. The ball ↑ too. Next, bring the girl you just moved round anticlockwise (半時計回り, the game's typo for 反時計回り) to below the ball, and she makes a 2×2 with the girl fallen in the hole, right?
+
+Any more and I'd be giving away the answer. So good luck!
