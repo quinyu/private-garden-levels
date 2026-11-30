@@ -1,0 +1,12 @@
+# level pg2-lesson03, board 0bec4452ead795bd
+# 10 moves, proven shortest by A* within the default search (1,134 positions; all nine searches the same moves); checked rules only; exactly the hint's 3D simultaneous clear: the upright Biwa pair A1-A2 to C2-C3 and right over the ice into the trench G2-G3; the lying pair A4-B4 to C3-D3 and right over the ice onto F3-G3, half on the fallen pair; the boy I2 left onto the fallen pair at G2, touching both
+G 1 2 R
+G 2 2 R
+G 3 2 U
+G 3 3 R
+G 1 4 R
+G 2 4 D
+G 2 3 R
+G 3 3 R
+M 9 2 L
+M 8 2 L
