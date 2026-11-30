@@ -1,0 +1,24 @@
+# level pg2-lesson09, board 458bba6f47785f39
+# 22 moves, proven shortest by A* within the default search (124,569 positions; all eight searches the same moves); checked rules only; the hint's sticking rules: the Karin E3 onto D3 between C3 and D4 sticks to neither, Karins carried past each other unstuck into two lying pairs, the Biwa H4 round to E3 and along rank 3 into a pair A3-B3, a Karin square D3-E4, the boy C1 up into C3 between the pair and the square
+N 6 4 R
+N 7 4 D
+N 5 3 L
+G 8 4 L
+G 7 4 L
+G 6 4 L
+G 5 4 D
+N 4 4 R
+N 5 4 R
+N 7 3 U
+N 4 3 U
+N 4 4 R
+N 3 3 R
+N 4 3 U
+G 5 3 L
+G 4 3 L
+G 3 3 L
+N 4 4 D
+N 6 4 L
+N 5 4 L
+M 3 1 U
+M 3 2 U
