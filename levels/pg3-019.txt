@@ -16,3 +16,12 @@ legend
 m  male
 a b c d  girl1
 t  trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ジャンプ台はジャンプ台にしてジャンプ台にあらズ。
+何度もジャンプさせて首を傾げてたキミ、ご苦労さん。
+蜜柑は始めに横２にしちゃうんだよ。
+en:
+the jump pad is a jump pad and yet not a jump pad; to you who kept making things jump, head tilted: thanks for your trouble; make the Mikans lying pairs at the start

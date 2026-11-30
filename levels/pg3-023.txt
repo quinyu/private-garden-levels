@@ -37,3 +37,15 @@ pieces
 legend
 m        male
 a b c d  girl3
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+消す場所は左下の胡桃のところです。
+左下の胡桃は動かさずに解けるよ。
+
+まず、上側の胡桃で縦２を作る。
+en:
+the place to clear is where the bottom-left Kurumi is; you can solve it without moving the bottom-left Kurumi
+
+first, make a vertical two with the upper Kurumis

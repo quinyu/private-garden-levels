@@ -29,3 +29,11 @@ i j      iceball
 e        car
 p        trampoline
 m        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+穴の中で２×２。右の女の子を連れてこよう。
+どういう順序で橋を作るかがポイント。
+en:
+A 2×2 in the hole. Bring the girls on the right over. The key is the order in which you build the bridge.

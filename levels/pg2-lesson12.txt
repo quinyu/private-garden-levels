@@ -26,3 +26,34 @@ legend
 a b d e  girl3
 c        car
 m        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+応用テクニック講座その４
+ ワープのテクニック
+ ワープは入ったのと反対方向に出てくるけど、そこが塞がっていると、
+
+ワープの真上で止るよ。パトカー、女の子の順でワープに入れると・・。
+ほーら、出口の真上で止ったね。これで反対方向に運べるわけだ。
+あと、２コつながりのブロックはワープしないのを利用して、ワープの上を
+
+通したり、出口を塞いだりもできる。
+今ワープで運んだ女の子と、その左の女の子で横２ブロックを作って、
+ワープの出口を塞いでみよう。
+
+そして、左に一つ残っている女の子をワープまで運んでみると・・。
+ほーら、ワープしないで、その上で止った。
+これで男の子のいる下に運んでこれたね。
+
+ヨカッタヨカッタ。
+en:
+Applied-technique lesson, part 4. Warp techniques. A warp lets you out on the side opposite the one you went in by, but if that cell is blocked,
+
+you stop right on top of the warp. Put the patrol car into the warp, then the girl… See? She stopped right on top of the exit. That way you can carry her in the opposite direction. Also, since a block of two joined together doesn't warp, you can pass over a warp
+
+or block its exit. Make a horizontal two of the girl you just carried through the warp and the girl to her left, and use it to block the warp's exit.
+
+Then carry the one girl still left on the left to the warp… See? She didn't warp; she stopped on top of it. Now you've brought her down below where the boy is.
+
+Good, good.

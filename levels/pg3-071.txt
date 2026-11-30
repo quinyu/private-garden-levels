@@ -26,3 +26,30 @@ legend
 a d e g  girl5
 b c f    girl2
 m n      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ほえ～！ムズい～！？
+途中まで教えるね！
+手順を間違えると出来ないよ。
+
+下の花梨を↑左の花梨を→で縦２を作り、右の枇杷まで→に滑らす。
+右の枇杷は↑。
+上の花梨を↓右の花梨を←で横２を作り、↑に。
+
+男の子は↓下の壁に当たるまで下ろす。
+左の枇杷を滑らし、縦２を作る。
+横２の花梨を↓。壁に当たるまで左に移動。
+
+枇杷を←。埋まった男の子の１マス上の床に移動。
+横２の花梨を→。（縦２の枇杷が「ストッパー）
+・・・で消す位置が解ったかな？
+en:
+Whoa~! Hard~!? I'll tell you part of the way! Get the order wrong and it can't be done.
+
+Move the bottom Karin ↑ and the left Karin → to make a vertical two, and slide it → as far as the right Biwa. The right Biwa ↑. Move the top Karin ↓ and the right Karin ← to make a horizontal two, then ↑.
+
+Bring the boy ↓ until he hits the lower wall. Slide the left Biwa to make a vertical two. The horizontal-two Karins ↓, then left until they hit the wall.
+
+The Biwas ←, onto the floor one cell above the buried boy. The horizontal-two Karins → (the vertical-two Biwas are the "stopper"). …Now do you see where to clear them?

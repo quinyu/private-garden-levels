@@ -31,3 +31,58 @@ a      girl2
 c      car
 g h    gay
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その８
+ ちょっと裏技、というか、覚えておこう。
+ …
+
+まず「ワープゾーン消滅大作戦」
+画面左上の兄貴ブロックをワープゾーンに落としてみよう。
+すると…？
+
+なんとワープ出口に現れた瞬間に、兄貴と合体。兄貴は消えるときに
+床に穴をあけてしまうから、な、なんと、ワープが消える！
+ワープゾーンは片側になると、ただの床になってしまうので、ほーら、
+
+障害物を乗せても大丈夫になるのだ！
+ちなみに兄貴といっしょに消えるのは床性質のもののみ。（障害物や女の子が
+下にある場合は消えずに残ります）
+
+…
+ その２、割れる床の謎。
+ まず、面、右の島の女の子横ブロックを下に滑らせます。
+
+当然まわりは割れる床ですから、バラバラと抜けてしまうのですが、
+止まった所で左右に動かしてみて下さい。ほーら、抜けないでしょ？
+割れる床は、２回しか通れないのですが、穴になってしまうのは、そこから
+
+どいた時、それまでは、何とか持ちこたえてくれるんですね。
+（動かすのに飽きたら、男の子を下に滑らせ、女の子を上に移動しましょう。
+ クリアです）
+
+…
+他にもいろんなテクニックがありますが、それを見つけるのはあなた次第。
+この面以降ほんのちょっとお教えしますが、がんばって見つけて下さいね。
+
+では！
+en:
+Private Garden basic course, part 8: A little trick, or rather, something to remember...
+
+First, "Operation Warp Zone Wipeout". Try sending the aniki block at the top left of the screen into the warp zone. And then...?
+
+Lo and behold, the moment it appears at the warp exit, it joins up with the aniki there. Aniki open a hole in the floor when they vanish, so, wh-wh-what, the warp vanishes! A warp zone left with only one side becomes plain floor, so (look)
+
+you can put an obstacle on it and it's fine! By the way, only floor-type ground vanishes together with an aniki. (If there's an obstacle or a girl underneath, it doesn't vanish but stays.)
+
+Part 2: the mystery of breaking floor. First, slide the girls' horizontal block on the island on the right of the level downward.
+
+Naturally the floor beneath is breaking floor, so it crumbles away. But where the block stops, try moving it left and right. Look, it doesn't fall through, does it? Breaking floor can only be passed over twice, but it only becomes a hole when the block moves off it.
+
+Until then, it somehow holds out. (When you're tired of moving it, slide the boy down and move the girls up. That's the clear.)
+
+There are lots of other techniques, but finding them is up to you. From this level on I'll only teach you a little, so do your best to find them.
+
+Well then!

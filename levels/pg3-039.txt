@@ -34,3 +34,11 @@ legend
 s    girl7
 m    male
 a b  iceball
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+玉１個を内側の穴に落とせれば９０%クリアー。
+準備として男の子を最初に動かしておかないとね。
+en:
+Drop one ball into the inner hole and the level is 90% cleared. To set it up, you have to move the boy first.

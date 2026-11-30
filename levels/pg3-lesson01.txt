@@ -27,3 +27,33 @@ pieces
 legend
 a b c d  girl2
 e  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その１■
+女の子ブロックをくっつけて、男の子ブロックとくっつける、と、消える。
+これが基本中の基本です。…
+
+面の中の女の子を全部消せたらクリアーです。＼(^O^)／
+女の子ブロックはくっ付け方によって縦２コマ、横２コマ、
+
+４コマの大きさに変化します。
+４コマへは縦２と縦２、又は横２と横２をくっつけよう。
+
+あと、穴に落ちたブロックは動かせないよ。(>_<)
+注意点としては、一度くっつけた女の子は、元には戻らないんです。
+
+女の子を４コマにして消したり、縦２と横２を作ってL字にして消したり
+いろいろな消し方があります。
+さぁ、実際にやってみましょう。
+en:
+■ Private Garden basics course, part 1 ■ Stick girl blocks together, then stick them to a boy block, and they vanish. This is the most basic of the basics…
+
+Clear every girl on the board and you've cleared the stage. \(^O^)/ Depending on how girl blocks are stuck together, they become 2 cells tall, 2 cells wide,
+
+or 4 cells in size. To make a 4, stick a vertical 2 to a vertical 2, or a horizontal 2 to a horizontal 2.
+
+Also, blocks that have fallen into a hole can't be moved. (>_<) One thing to watch: once girls are stuck together, they never come apart again.
+
+There are lots of ways to clear them: make the girls into a 4 and clear it, or make a vertical 2 and a horizontal 2 into an L shape and clear that. Now, let's actually try it.

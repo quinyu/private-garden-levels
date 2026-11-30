@@ -29,3 +29,26 @@ pieces
 legend
 a b  girl3
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その２■
+氷の床の上は、つるつる滑ります。何かにぶつかるまでは、止まりません。
+動かす前には、何処まで滑ってしまうか考えましょう。…
+
+横２や縦２のブロックが、氷の床と床の両方に乗っている場合は
+滑らないよ。
+
+また、穴になっている所でも、穴の大きさ以上の大きさのブロックであれば
+移動はできます。
+
+いろいろ、動かしてみてね。
+en:
+■ Private Garden basics course, part 2 ■ On an ice floor, things slide, slick and smooth: they don't stop until they hit something. Before you move a piece, think about how far it will slide…
+
+A horizontal-2 or vertical-2 block standing on both ice and floor won't slide.
+
+Also, even where there's a hole, a block bigger than the hole can still move across it.
+
+Try moving things around in all sorts of ways.

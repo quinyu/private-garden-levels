@@ -30,3 +30,39 @@ k l g  ball
 b c h  iceball
 e i  girl2
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その４■
+いろんな障害物を動かしてみましょう。
+中央の列で説明します。
+
+まずは跳び箱、これは普通のブロックです。
+普通に動かせて、女の子男の子にも影響を及ぼしません。
+左に動かしてみましょう。氷床の上を滑って、穴に落ちると
+
+その上を他のブロックが乗って動かせるようになります。橋になるわけですね。
+次に玉のブロック。球状ですから、下の床がなんであれ、ころころ転がります。
+
+転がったら、何かにぶつかるまで、または穴に落ちるまでは、動き続けます。
+左に動かしてみましょう。氷床を通り、さっき落とした障害物の上を通り
+穴に落ちて床になります。グレーの玉は、穴に落ちると普通の床になるの
+
+です。
+氷の玉も動きは、今説明した玉と同様です。ただ、ちがう所は
+
+穴に落ちると氷の床になってしまうところです。
+他の列も落として遊んでみてね。
+en:
+■ Private Garden basic course, part 4 ■ Let's try moving various obstacles. I'll explain using the middle row.
+
+First, the vaulting box. This is an ordinary block. It moves normally and has no effect on girls or boys. Let's try moving it left. It slides over the ice floor, and once it falls into a hole,
+
+other blocks can move across on top of it. It becomes a bridge, you see. Next, the ball blocks. Being round, they roll along whatever floor is beneath them.
+
+Once rolling, they keep moving until they hit something or fall into a hole. Let's try moving one left. It goes over the ice floor, passes over the obstacle we dropped earlier, falls into a hole and becomes floor. The grey ball becomes ordinary floor when it falls into a hole.
+
+The ice ball moves the same way as the ball just explained. The difference is that
+
+when it falls into a hole, it becomes ice floor. Try dropping the other rows too, and have fun.

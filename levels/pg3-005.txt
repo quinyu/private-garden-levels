@@ -21,3 +21,15 @@ pieces
 legend
 a b c d  girl4
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+動くとどんどん氷床がなくなっちゃうので最小限の動きだね。
+上側の桃２個とも↓。
+
+そっからはじめよう。
+en:
+Every move eats away the ice floor, so keep your moves to a minimum. Both Momos at the top: ↓.
+
+Start from there.

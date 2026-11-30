@@ -33,3 +33,10 @@ k  car
 p q  bomb8
 r  bomb14
 s  bomb9
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+う～ん(ｰｰ;)　難しく考えると爆弾を使ってしまいそう・・・。
+en:
+Hmm (ｰｰ;) If you think about it too hard, you'll probably end up using the bombs...

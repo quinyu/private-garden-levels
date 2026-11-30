@@ -29,3 +29,23 @@ pieces
 legend
 a b  girl2
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その３■
+『立体同時消し』をしましょう。
+この面の場合は、溝状になっている穴に女の子横２ブロックを落として、
+
+それに半分のっかる様に縦２ブロックを配置します。
+で、男の子ブロックを、縦２、横２に同時に面で接触するように乗せます。
+これが立体同時消し。あらゆるテクニックの基本になるテクニックです。
+
+狭い方の溝なら、縦２を先に落として上に横２を配置できますね。
+いろんな立体同時消しのかたちで試してみましょう。
+en:
+■ Private Garden basics course, part 3 ■ Let's do a "three-dimensional simultaneous clear". On this stage, drop the girls' horizontal-2 block into the trench-shaped hole, and
+
+place the vertical-2 block so it rests half on it. Then set the boy block on top so that he touches the vertical 2 and the horizontal 2, face to face, at the same time. That's a 3D simultaneous clear: the technique underlying every other technique.
+
+In the narrower trench, you can drop the vertical 2 first and set the horizontal 2 on top of it. Try out all kinds of shapes of 3D simultaneous clears.

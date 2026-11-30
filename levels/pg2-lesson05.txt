@@ -22,3 +22,42 @@ c    car
 d    ball
 e    iceball
 m    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その５
+ 割れる床(割れる氷床)を試しましょう。
+ …
+
+画面中央、床にヒビが入っているもの、これが割れる床です。
+この床は、１度通るとヒビが大きくなり、２度通ると抜けて穴になって
+しまいます。
+
+実際やってみましょう。
+障害物を左に、穴に落ちるまで動かします。どうですか？ヒビ割れが大きく
+なりましたね。
+
+続けて玉を左に動かしてみましょう。
+ゴロゴローっと動いた後は、床が抜けてしまいましたね。別にこれが玉
+だったからではありませんよ。なんでもこうなります。
+
+つまり、割れる床（割れる氷床）上は、動かす前に注意が必要な訳ですね。
+…
+ちなみに、この状態からクリアするためには、女の子ブロックを面右側に
+
+移動しましょう。穴だらけになっちゃいましたが、横長の女の子ブロックは
+ある程度の所まで進めます。穴に落とした所で４ブロックにして、男の子を
+つれてくればクリアですね。
+en:
+Private Garden basic course, part 5: Let's try breaking floor (and breaking ice floor)...
+
+In the middle of the screen, the floor with cracks in it is breaking floor. Pass over it once and the cracks grow; pass over it twice and it gives way and becomes a hole.
+
+Let's actually try it. Move the obstacle left until it falls into a hole. How's that? The cracks have grown, haven't they.
+
+Next, try moving the ball left. After it rolled along, the floor gave way, didn't it? That's not because it was a ball: anything does this.
+
+In other words, on breaking floor (and breaking ice floor) you need to be careful before you move anything. By the way, to clear the level from this state, move both girl blocks over to the right side.
+
+It's full of holes now, but the wide girl blocks can get some way along. Make a block of 4 where they fall into the holes, bring the boy over, and that's the clear.

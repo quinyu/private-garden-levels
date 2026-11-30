@@ -35,3 +35,18 @@ pieces
 legend
 a b c d  girl3
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+カンタンそうだけど、ちょっとコツがいるね。
+両方とも縦２で移動。
+お互いにストッパーにしないと落っこっちゃうんだけど、
+
+右か左のどちらかに縦一列に並べてから
+男の子の右側の床に引っ掛けるように止めるわけ。
+それをストッパーにして上手に運べば男の子の上で４消し！
+en:
+Looks easy, but it takes a bit of a knack. Move both as upright twos. Unless they stop each other, they'll fall in, though.
+
+After lining them up in one vertical column, on either the right or the left, you stop one so it catches on the floor to the boy's right. Use that as the stopper, carry the other over well, and it's a four-clear on top of the boy!

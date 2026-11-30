@@ -38,3 +38,15 @@ legend
 m        male
 a b c d  girl3
 g h      gay
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+消す場所は、埋まってる兄貴の上側の落として女の子を２×２にする。
+女の子は横２にしよう。
+
+左側の兄貴はストッパーにして。
+en:
+the place to clear: drop the girls onto the buried big brother and make them a 2×2 there; make the girls horizontal twos
+
+use the left big brother as a stopper

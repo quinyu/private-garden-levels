@@ -29,3 +29,22 @@ a b c d  girl5
 e f g h  girl1
 i j  girl4
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+男の子を右に滑らせてクリアーするように女の子を組み上げるんだよ。
+まずは蜜柑から。
+
+右側の蜜柑で縦２を作る。左側も縦２に。（２×２にならないようにね！）
+桃の右側の穴で蜜柑２×２。
+
+花梨も同じように縦２にして右側へ持ってくる。
+桃がストッパーになるよ。
+あとは組み方わかるよね。
+en:
+Build the girls up so that the boy clears them by sliding to the right. Start with the Mikans.
+
+Make an upright two of the Mikans on the right, the left ones into an upright two as well (mind they don't become a 2×2!). A Mikan 2×2 in the hole right of the Momos.
+
+Make the Karins an upright two the same way and bring them over to the right. The Momos will be the stopper. The rest, you can see how to put together.

@@ -33,3 +33,16 @@ k  girl3
 l e  girl6
 z  lesbian
 t  trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+あ～爆弾が沢山！！！さくれつぅ～～～！！！
+・・・あっ関係ないないやん。この爆弾(´Д`;)
+
+この面のミソは最後にレズブロックをストッパーにして
+男の子をジャンプさせてクリアってとこだな。
+en:
+ah, so many bombs, kaboom!… oh, they've got nothing to do with it;
+
+the crux of this level: at the end, use the lesbian block as the stopper and make the boy jump

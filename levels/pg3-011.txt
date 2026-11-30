@@ -19,3 +19,10 @@ a  male
 b c  trampoline
 d  girl6
 e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I  gay
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ルートを決めて、ジャンプしていこう。
+en:
+Decide on your route, and jump your way through.

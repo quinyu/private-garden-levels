@@ -39,3 +39,21 @@ c f      girl5
 d e      girl1
 m n o p  male
 z        car
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+女の子四人、男の子４個、一人ずつ消すのは難しいよー。
+これも実はひっかけ問題だね。
+
+女の子は動かさず、男の子を移動しよう。
+下側男の子２個とも↑、半魚人↓、
+左下側男の子→、右上側男の子←。
+
+あとは半魚人がストッパー。
+en:
+Four girls and four boys: clearing them one at a time is hard. This one is actually a trick question too.
+
+Don't move the girls; move the boys. Both lower boys ↑, the merman ↓. The lower-left boy →, the upper-right boy ←.
+
+After that, the merman is the stopper.

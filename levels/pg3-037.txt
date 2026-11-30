@@ -37,3 +37,26 @@ i            girl1
 j            girl5
 k            girl3
 l            girl2
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+これはちょっと意地悪なひっかけ。
+男の子と女の子が同じ数なので、男全員を中央の床に移動しようと
+
+すると逆にクリアーできない。
+さぁ、もうわかったね。
+
+最初は桃と胡桃を消して、その穴にまた男の子を落とせば
+両隣りの女の子が消えるので、男ブロックは４個中央の床に移動できればよい。
+
+玉をどこに落とすかがカンジン。
+男の子はみんな枇杷の右から上陸。
+en:
+This one is a slightly mean trick. There are as many boys as girls, so if you try to move every boy onto the central floor,
+
+you can't clear it, quite the reverse. There, now you see it, right?
+
+First clear the Momo and the Kurumi, then drop another boy into that hole: the girls on both sides of it vanish, so you only need to get 4 boy blocks onto the central floor.
+
+Where you drop the balls is the crux. All the boys come ashore from the right of the Biwa.

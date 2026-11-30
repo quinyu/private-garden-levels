@@ -23,3 +23,17 @@ pieces
 legend
 a b c  girl3
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+応用テクニック講座その２
+ 氷の上でブロックがくっ付くと、そこで止まることを利用しよう。
+ 真ん中の女の子を右に動かして、次に右の女の子を氷に乗せてみると・・。
+
+ほーら、タテ２になって、そこで止るよね。
+これで運んでいけるようになった。ヨカッタヨカッタ。
+en:
+Applied-technique lesson, part 2. Let's use the fact that when blocks stick together on ice, they stop right there. Move the middle girl to the right, then try putting the right-hand girl onto the ice…
+
+See? She becomes a vertical two and stops there. Now you can carry them along. Good, good.

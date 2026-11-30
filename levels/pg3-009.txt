@@ -24,3 +24,11 @@ legend
 a b c d  girl6
 m  male
 t  trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+男の子ブロックの上で２×２を作ってクリア。
+ジャンプ台で女の子を連れてくるんだけど、ひとつ空いた穴がアヤシイ？
+en:
+Make a 2×2 on top of the boy block to clear. You bring the girls over with the trampoline, but that one open hole looks suspicious?

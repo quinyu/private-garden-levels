@@ -33,3 +33,21 @@ y  girl5
 f  girl1
 m n o p  male
 s t u v  trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ポイントはジャンプ台を置く位置。
+それがわかればすんなりクリアー。
+
+パズル面はTETRaの文字の並び（ちょっと無理があるかな）（汗々）
+女の子があるT字からa字へジャンプ。
+aからRへ。
+
+RからEへ。
+en:
+The key is where you put the jump pads. Once you see that, it clears without a hitch.
+
+The puzzle board is the letters TETRa in a row (a bit of a stretch, maybe) (sweat, sweat). From the T, where the girls are, jump to the a. From the a to the R.
+
+From the R to the E.

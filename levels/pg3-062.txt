@@ -33,3 +33,11 @@ f p  ball
 k  trampoline
 a b e h i j n r  lesbian
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+通路にどういう順番で流し込むかがポイント。
+女の子とくっつかないようにね。
+en:
+The key is the order in which you send them into the passage. Make sure they don't stick to the girls.

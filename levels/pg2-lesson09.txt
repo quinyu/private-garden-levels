@@ -18,3 +18,30 @@ legend
 a b      girl2
 c d e f  girl5
 m        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+応用テクニック講座その１
+ 女の子ブロックがくっ付くかどうかは、動かしたブロックに注目して、
+ 動いた結果、くっ付く相手がいるかどうかで判定されるんだ。
+
+まず、左から２番目の黄色の女の子を、一つ下に下げてみよう。
+この女の子ブロックは、動いた結果、右にも左にもくっ付ける相手がある。
+こんな風に、どっちを優先してくっ付いたら良いかが分からない場合は、
+
+くっ付かないんだな。
+次に一番左の黄色の女の子を、一つ左に動かしてみよう。
+くっ付くかどうかは、動かしたブロックに注目して判定が行われる。
+
+だから残された形がくっ付ける形でも、注目されていないからくっ付かないん
+だ。
+こうやって、くっ付かないように運んで行くのも、一つのテクニックだね。
+en:
+Applied techniques course, part 1: Whether girl blocks stick together is judged by looking at the block you moved: after it has moved, does it have a partner to stick to?
+
+First, try moving the second yellow girl from the left down by one. After that move, this girl block has partners to stick to both on her right and on her left. When it can't tell which one to stick to first, like this,
+
+it doesn't stick. Next, try moving the leftmost yellow girl one to the left. Whether blocks stick is judged by looking at the block that moved.
+
+So even if the shape left behind is one that could stick, it doesn't stick, because that block isn't the one being looked at. Carrying girls along like this so that they don't stick is a technique too.

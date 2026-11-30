@@ -29,3 +29,16 @@ a b c d  girl3
 k  ball
 h  gay
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+▼そのまんまやってみよ～
+下の胡桃を縦２にしてみよ～！
+丸い石はどこかにうめよ～！
+
+縦２の胡桃をどっかに落として４消しをしよ～！
+en:
+▼ Just go at it as it stands~ Try making the bottom Kurumis an upright two~! Bury the round stone somewhere~!
+
+Drop the upright-two Kurumis in somewhere and do a four-clear~!

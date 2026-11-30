@@ -30,3 +30,11 @@ a g  girl4
 b h  girl8
 c d  girl6
 e f  girl7
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+男ブロックは最後にちょっと動かせば消えるように、
+まず女の子ブロックを移動しよう。
+en:
+move the girl blocks first, so that at the end the boy blocks are cleared with just a small move

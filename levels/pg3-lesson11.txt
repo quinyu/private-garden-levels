@@ -23,3 +23,16 @@ pieces
 legend
 a b p  girl2
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■応用テクニック講座  その２■
+氷の上でブロックがくっ付くと、そこで止まることを利用しよう。
+
+枇杷を→に動かすと氷の上の枇杷と縦２になって、そこで止るよね。
+これで枇杷を運べるね。
+en:
+■ Applied technique course, part 2 ■ Use the fact that when blocks stick together on ice, they stop right there.
+
+Move the Biwa →: it makes an upright pair with the Biwa on the ice and stops there. Now you can carry the Biwas.

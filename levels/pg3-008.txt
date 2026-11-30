@@ -39,3 +39,16 @@ l  girl6
 m  male
 k  girl5
 f  girl1
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+穴に三人の女の子が落ちてるから、ちょうど真ん中に爆弾で穴を開けてね。
+爆弾は普通に動かすと三人の中央で爆発しないので
+
+氷玉と普通の玉の落としどころが大切。
+男の子をどこから入れるかわかったら道を作ってあげよう。
+en:
+Three girls have fallen into the pits, so blow a hole with the bomb right in the middle of them. Moved the ordinary way, the bomb won't explode in the middle of the three, so…
+
+…where you drop the ice ball and the ordinary ball matters. Once you know where the boy has to come in from, build him a road.

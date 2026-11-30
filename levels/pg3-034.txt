@@ -33,3 +33,12 @@ a b i     girl2
 c d h     girl4
 e         lesbian
 f g       male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+レズの左の床で桃を縦２、レズの上側の床で枇杷を横２。
+桃を上手いことストッパーにして、枇杷をレズの左の床へ…。
+最後は桃を落とすと、自動的に連続４消しが見られるぞ！
+en:
+On the floor to the left of the lesbian tile, make the Momos a vertical two; on the floor above it, make the Biwas a horizontal two. Use a Momo cleverly as a stopper, and send the Biwas to the floor left of the lesbian tile… At the end, drop the Momo, and you'll see a chain of four-clears happen all by itself!

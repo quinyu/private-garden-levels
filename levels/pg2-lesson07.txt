@@ -20,3 +20,46 @@ legend
 a                        girl2
 b c d e f g h i j k l    gay
 m n                      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その７
+ 兄貴ブロックの恐怖を実感しましょう。
+ …
+
+男性の顔の描かれているブロックが、兄貴ブロックです。
+彼は女性には興味がなく、男性を好む、というのが最大の特徴です。
+つまり、男の子ブロックを喰って…いやいや、消滅させてしまうのです。
+
+また、兄貴同士でもくっついて消えます。消したあとは、穴があきます。
+…
+まず、左の部屋。兄貴が４個ありますね。自由にくっつけて遊びましょう。
+
+…
+次に、真ん中の部屋。兄貴２個と男の子。
+ここも面クリアには影響がないので、遊びましょう。兄貴の真ん中に男の子を
+
+入れれば、３個とも消えてしまいますね。
+…
+さて、右の部屋。忘れてませんか？  このゲームは、画面上の女の子を消す
+
+ゲームです。兄貴遊びにほうけてる場合じゃありません。
+さっさと、邪魔な兄貴を処理して、女の子を消しましょう。
+ちなみにどーでもいいことですが、兄貴、女の子の同時消しってのも
+
+できます。いい感じです。ククク。
+en:
+Private Garden basic course, part 7: Let's experience the terror of the aniki ("big brother") blocks...
+
+The blocks with a man's face on them are aniki blocks. His defining trait is that he has no interest in women and likes men. In other words, he eats the boy block... no, no, he makes it vanish.
+
+Aniki blocks also stick to each other and vanish. Where they vanish, a hole opens. First, the left room. There are 4 aniki here. Play around sticking them together however you like.
+
+Next, the middle room: two aniki and a boy. This doesn't affect clearing the level either, so play around. [Put] the boy in between the aniki...
+
+...put him in and all three vanish, don't they... Now, the right room. Haven't you forgotten? This is a game about clearing the girls on the screen.
+
+It's no time to be fooling around playing with the aniki. Deal with the aniki in your way quickly, and clear the girl. By the way, it doesn't matter in the least, but you can also clear an aniki and a girl at the same time.
+
+Feels good. Heh heh heh.

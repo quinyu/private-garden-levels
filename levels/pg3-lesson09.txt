@@ -35,3 +35,38 @@ d      bomb15
 e      bomb20
 j k p  girl3
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+『爆弾ブロック』
+PG３から登場した爆弾ブロックは１回動かすと１つカウントダウンされて
+数字が０になると爆発します。（爆弾の数字は１～２０まであります。）
+
+また、カウントダウンに関係なく穴に落ちても爆発します。
+床や氷の床の上で爆発すると床や氷の床は無くなります。
+
+右下の爆弾を←に動かしてみて下さい。
+氷の上やジャンプ台へ１回動かしたときに数字が０でないときは
+滑ったり飛んだり、動きが止まるまでカウントダウンされた
+
+数字のままなんだよ。
+では、右上の爆弾を利用してこの面を解いてみましょう。
+
+胡桃が４コマにできるように胡桃の右上のところを爆発させよう。
+どうしても隣が爆発しちゃう方へヒント。
+
+１個の氷床の上を一回通過したら、爆発するところが隣に移るよ。
+２回通過すると爆発する場所が同じ場所になります。
+en:
+"Bomb blocks" The bomb blocks, new in PG3, count down by one each time you move them, and explode when the number reaches 0. (Bomb numbers go from 1 to 20.)
+
+They also explode if they fall into a hole, whatever the count. When one explodes on floor or ice, that floor or ice is gone.
+
+Try moving the bottom-right bomb ←. When you move a bomb once onto ice or a jump pad and its number isn't 0, it slides or flies, and until it stops it keeps the number it was counted
+
+down to. Now, let's solve this level using the top-right bomb.
+
+Blow up the spot to the upper right of the Kurumis, so that they can make a 2×2. A hint for those whose explosion always lands one cell off:
+
+if the bomb passes over one ice cell once, the place it explodes moves to the next cell. Pass over it twice, and it explodes in the same place again.

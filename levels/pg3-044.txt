@@ -34,3 +34,17 @@ legend
 a b c d  car
 g        girl4
 z        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+まず、男の子を割れる氷床の外側(右)に移動できるように、
+障害物を縦に並べる。
+次に、桃と触れる位置まで移動できるように、障害物を並べる。
+
+移動させるには・・・
+ストッパーを移動させながら回すんだよ。
+en:
+First, line up the obstacles vertically so that the boy can move to the outside (the right side) of the breakable ice floor. Next, line up the obstacles so that he can move to a spot where he touches Momo.
+
+To move them… you send the stoppers round, moving them as you go.

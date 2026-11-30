@@ -44,3 +44,11 @@ q                  bomb1
 r                  bomb2
 o                  male
 p                  trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+６の爆弾でさやちゃんの所に穴を開けて、
+４の爆弾で４の爆弾の上側の床に穴を開ける。
+en:
+With the 6 bomb, open a hole where Saya-chan is; with the 4 bomb, open a hole in the floor above the 4 bomb.

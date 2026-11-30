@@ -22,3 +22,27 @@ b  girl5
 c d  ball
 m  male
 x  bomb4
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+爆弾を爆発させる場所は蜜柑と花梨の間だからこれは簡単だね。
+そこへ男の子を落とせば二人同時に消せてクリアー。
+↓
+
+↓
+爆弾↑、男の子↓←↓。
+下側玉←、上側玉↓←。
+
+これで下の列に左から男の子玉玉と並んだね。
+玉をまわしてストッパーにして
+
+爆弾を→。
+en:
+The place to explode the bomb is between Mikan and Karin, so this one's easy. Drop the boy in there and you clear both at the same time. ↓
+
+↓ Bomb ↑, boy ↓ ← ↓. Lower ball ←, upper ball ↓ ←.
+
+Now the bottom row has, from the left, boy, ball, ball lined up. Move the balls around to use them as stoppers, and
+
+bomb →.

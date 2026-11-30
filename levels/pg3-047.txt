@@ -18,3 +18,32 @@ legend
 a c e g  girl2
 b d f h  girl3
 z        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ちょっとずらして４消しが２コだよ。
+まず、左下側で胡桃横２が作れるように。
+
+上側から１列目の３つ、２列目２つがくっつかないように→に詰める。
+２列目左側のの胡桃↑。
+３列目左側の枇杷を↑→。
+
+左の胡桃を↓で横２。
+次に右上で胡桃の横２、枇杷の横２を作る。
+
+２列目の枇杷２つを←。
+胡桃を↓で横２。
+枇杷を→で横２。
+
+残りも横２であとは簡単でしょ？
+en:
+Two four-clears, slightly offset. First, set it up so a horizontal Kurumi two can be made on the lower left.
+
+From the top, push the three in row 1 and the two in row 2 to the right, so they don't stick together. The Kurumi on the left of row 2 ↑. The Biwa on the left of row 3 ↑ →.
+
+The left Kurumi ↓: a horizontal two. Next, in the top right, make a horizontal Kurumi two and a horizontal Biwa two.
+
+The two Biwas in row 2 ←. Kurumi ↓: a horizontal two. Biwa →: a horizontal two.
+
+The rest are horizontal twos too, and after that it's easy, right?

@@ -15,3 +15,23 @@ pieces
 legend
 a b c d  girl2
 m        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その１
+ 女の子ブロックをくっつけて、男の子ブロックとくっつける、と、消える。
+ これ基本中の基本です。…
+
+女の子ブロックは縦２コマ、横２コマ、４コマの大きさに変化します。
+もちろん４コマにしたいときは、縦２コマ×２個、もしくは横２コマ×２個を
+くっつけるのです。
+
+注意点としては、一度くっつけた女の子は、元には戻らないってことです。
+さ、実際にやってみましょう。
+en:
+Private Garden basic course, part 1: Stick girl blocks together, then bring them to a boy block, and they disappear. This is the most basic of basics.
+
+Girl blocks change size: two cells tall, two cells wide, or four cells. To make a four, you stick together two upright twos, or two lying twos.
+
+One thing to note: once girls are stuck together, they don't come apart again. Now, let's actually try it.

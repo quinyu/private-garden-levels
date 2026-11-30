@@ -33,3 +33,12 @@ pieces
 legend
 m n o p  male
 s  girl7
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+縦でも横でも良いので♂を一列に並べる。
+とにかく回そう。
+ぐるぐるぐるぐるぐるぐるぐるぐる・・・
+en:
+Line up the ♂s in a single row; vertical or horizontal, either will do. Anyway, keep them going round. Round and round and round and round...

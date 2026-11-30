@@ -38,3 +38,52 @@ b d f h  girl1
 l        lesbian
 p q r    car
 m n      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+蜜柑の２×２をレズブロック上でフリーズさせる。
+檸檬を横２にして蜜柑に着けてフリーズさせる。
+クルマを左側の穴に落とし、檸檬を男の子に近づけるようにする。
+
+↓
+↓
+一番右と右から三番目の蜜柑を↓でパトカーの上側に。
+
+右側檸檬を↓、左から二番目の檸檬を↓←、
+上側左の蜜柑を↓→で蜜柑が横２になる。
+蜜柑横２→、右下側蜜柑↑←。
+
+左下側檸檬↑で横２。
+右上側檸檬←、右下側檸檬←↑←で横２。
+右側横２檸檬→、左側横２檸檬→。
+
+蜜柑は男の子が触れる位置で２×２。
+右側檸檬↓でフリーズ。
+左側檸檬↓でフリーズ。
+
+車を寄せて上げて↑。
+右側男の子←で蜜柑消す。
+
+檸檬がフリーになったので・・・あとはわかるね。
+↓
+↓
+
+左の男の子を使わないやり方もあるんだけど
+回してればできちゃうかな・・・？
+en:
+Freeze the Mikan 2×2 on the lesbian block. Make the Lemons a horizontal two, attach it to the Mikans and freeze it. Drop a car into the left hole, and bring the Lemons close to the boy.
+
+↓ ↓ The rightmost Mikan and the third Mikan from the right ↓, onto the upper side of the patrol cars.
+
+The right-side Lemon ↓; the second Lemon from the left ↓ ←. The upper-left Mikan ↓ →: the Mikans become a horizontal two. The Mikan two →; the lower-right Mikan ↑ ←.
+
+The lower-left Lemon ↑: a horizontal two. The upper-right Lemon ←; the lower-right Lemon ← ↑ ←: a horizontal two. The right Lemon two →; the left Lemon two →.
+
+The Mikans a 2×2 where the boy can touch it. The right Lemons ↓: they freeze. The left Lemons ↓: they freeze.
+
+Bring the cars together and move them up ↑. The right boy ←: he clears the Mikans.
+
+The Lemons are free now, so… you know the rest. ↓ ↓
+
+There's also a way that doesn't use the left boy, but if you keep moving things round, maybe you can manage it…?

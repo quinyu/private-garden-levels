@@ -39,3 +39,17 @@ m      male
 r      car
 a d    girl8
 b c    girl7
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+どちらも横２にしましょう。
+横２ができたら、２個とも左下に詰めて、
+下側を反時計回りで運動会のリレーのように順番に回すと、
+
+だんだん上側に移動していくでしょ？
+そしたら穴に落として消す。立体消しだよ～。
+en:
+make both horizontal twos; once made, pack both into the bottom left, and send the lower one round counter-clockwise one after the other like a sports-day relay:
+
+they gradually move up, don't they? then drop them into the hole and clear: a 3D clear

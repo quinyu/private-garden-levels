@@ -22,3 +22,16 @@ legend
 m  male
 a b c d  girl2
 l n o p q  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+ヒント初級編
+　レズの上と穴と段違いでクリア（ご褒美なし）
+ヒント上級編
+
+男の子を穴に落として上で４消し（ご褒美のパコパコアニメあり）
+en:
+Hint, beginner's way: Clear them on top of a lesbian tile, in a hole, at staggered heights (no reward). Hint, advanced way:
+
+Drop the boy into a hole and clear four on top of him (with the reward: the 'pakopako' animation).

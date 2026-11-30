@@ -39,3 +39,16 @@ a c e f  girl2
 b d g h  girl3
 k l      girl5
 m n o    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+左側に運ぶ前に右側真ん中の通路で横２で５列並べると
+分かりやすいかも。
+最初に真ん中の割れる床にひっかけて止めて
+
+あとは女の子達をそれぞれストッパーにしてね。
+en:
+Before carrying them to the left side, line them up as horizontal twos, five rows of them, in the middle passage on the right: that may make it easy to see. First catch one on the breakable floor in the middle to stop it,
+
+and after that, use the girls as each other's stoppers.

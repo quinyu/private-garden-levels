@@ -39,3 +39,18 @@ a  girl1
 b c d  girl4
 e f  male
 g  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+先に何かを消して自由に動けるようになったら
+残りをどうにかして消すんだなってとこまではわかるよね。
+どこから何を消そうかなぁ～
+
+う～ん、わかんないから
+とりあえず、蜜柑の４消しでも見とこっかねぇ～
+あ、桃も男の子の上で４消しじゃん！
+en:
+Once something is cleared first and the rest can move freely, the rest can somehow be cleared, that much you can see; where to start, what to clear…
+
+I don't get it, so let's go for the Mikans' four-clear for now; oh, the Momos are a four-clear too, on top of the boy!

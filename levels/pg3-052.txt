@@ -33,3 +33,12 @@ a    girl2
 b c  girl3
 l    lesbian
 m n  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+女の子は右下の胡桃にしゅうごぉ～～！
+あ、できちゃった。
+難しく考えないでね！
+en:
+Girls, gather at the Kurumi at the bottom right~~! Oh, it's done already. Don't think too hard about it!

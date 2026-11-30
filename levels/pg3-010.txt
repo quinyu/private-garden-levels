@@ -25,3 +25,16 @@ a b c d  girl2
 m  male
 k  car
 x  bomb2
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+爆弾をどこで爆発させるかで、いくつか解き方があるよ。
+できれば２×２とタテ２で消そう。
+男の子の右斜め下に穴を空けるのがオススメ。
+
+…爆弾つかわなくってもできちゃったりするよ。
+en:
+There are several ways to solve it, depending on where you set off the bomb. If you can, clear them with a 2×2 and a vertical 2. Opening a hole diagonally below and to the right of the boy is recommended.
+
+…You can even do it without using the bomb.

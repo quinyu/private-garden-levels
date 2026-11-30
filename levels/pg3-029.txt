@@ -29,3 +29,11 @@ a f g q                girl2
 c h n o                girl5
 d                      male
 b e i j k l m p        lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+上の花梨を横２。
+上の穴中央のレズブロックに触れないよう落とす。
+en:
+Make the upper Karins a horizontal two. Drop them so they don't touch the lesbian block in the middle of the upper hole.

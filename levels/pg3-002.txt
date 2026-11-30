@@ -24,3 +24,11 @@ legend
 a b c d  girl3
 e f g h  girl8
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+サービス問題だぁ～！
+女の子二人を２×２にして同時に消そうね。
+en:
+A freebie~! Make the two girls into 2×2s and clear them at the same time.

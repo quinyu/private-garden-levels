@@ -38,3 +38,21 @@ legend
 a b c d e f g h i j k l o p q s t  gay
 m n u  male
 r  girl5
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その６■
+男性の顔の描かれているブロックが、兄貴ブロックです。
+
+彼は女性には興味がなく、男性を好む、というのが最大の特徴です。
+男の子ブロックや、兄貴同士でくっついて消えます。
+
+消したあとは、穴があきます。
+いろいろ遊んでみてね。
+en:
+■ Private Garden basic course, part 6 ■ The block with a man's face on it is the aniki (big brother) block, a gay tile.
+
+His defining trait: he has no interest in women and prefers men. He sticks to a boy block, or to another aniki, and they vanish.
+
+Where they vanish, a hole opens. Try playing around with it.

@@ -21,3 +21,10 @@ a b c  girl8
 e f g  girl5
 d h  male
 i j k l m n o p  bomb5
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+氷の上を一回通過させると爆発する場所が隣マスになるよ。
+en:
+Send it over the ice once, and the place where it explodes becomes the neighbouring square.

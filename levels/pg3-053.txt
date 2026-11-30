@@ -18,3 +18,17 @@ a b c  girl1
 g h f  gay
 i      iceball
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+消すポイントは真中辺。最初に動かすのは氷玉。
+この面は「落とす場所」が決め手だよ。
+蜜柑は１コを下にして組むか、
+
+横２を下にして組むか・・・ううむ。
+なんちゃって、どっちかしか無いんだけどさ。
+en:
+The place to clear is around the middle. The first thing to move is the ice ball. In this level, 'the place to drop' is what decides it. Do you build the Mikans with a single underneath,
+
+or with a horizontal two underneath... hmm. Just kidding, only one of the two actually works.

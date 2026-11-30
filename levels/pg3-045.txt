@@ -37,3 +37,11 @@ a b c d  girl4
 h k      gay
 l m      lesbian
 z        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+桃は横２にすると解き易いよ。
+左右の桃をくっつけて横２に、上下も横２にしてみよう。
+en:
+Momo is easier to solve as horizontal twos (lying pairs). Join the left and right Momos into a horizontal two, and try making the top and bottom ones into a horizontal two as well.

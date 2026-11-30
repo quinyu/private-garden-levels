@@ -29,3 +29,16 @@ pieces
 legend
 a b c d  girl3
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+まず、左の女の子を下に移動しよう。
+穴に一つ女の子を落とす必要があるよ。
+全く動かさない女の子もあるよ。
+
+最後はどっから男の子をいれよっかな～それがポイント！
+en:
+First, move the left girl down. You need to drop one girl into a hole. There is also a girl you don't move at all.
+
+Last: where to bring the boy in from~ that's the point!

@@ -17,3 +17,24 @@ pieces
 legend
 a b  girl2
 m    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その３
+ この面の様に、女の子ブロックが縦２と横２の形になると、４ブロックには
+ なれません。しかも男の子ブロックは１個だけ…。そんな時は…
+
+「立体同時消し」をしましょう。
+ この面の場合は、溝状になっている穴に女の子縦２ブロックを落とし、そして、
+ それに半分のっかる様に横２ブロックを配置します。
+
+で、男の子ブロックを、縦２、横２に同時に面で接触するように乗せます。
+これが立体同時消し。あらゆるテクニックの基本になるテクニックです。
+さ、いろんな立体同時消しのかたちで試してみましょう。
+en:
+Private Garden basic course, part 3: When the girl blocks come as a vertical 2 and a horizontal 2, as on this level, they can't make a block of 4. And there's only one boy block... In that case...
+
+Do a "3D simultaneous clear". On this level, drop the vertical-2 girl block into the trench-shaped hole, then place the horizontal-2 block so it rests half on it.
+
+Then bring the boy block on so that he touches the vertical 2 and the horizontal 2 face to face at the same time. That's the 3D simultaneous clear, the technique every other technique builds on. Now try it with all kinds of 3D simultaneous clear shapes.

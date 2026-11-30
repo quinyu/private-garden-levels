@@ -26,3 +26,11 @@ b h     girl6
 c f     girl7
 e g     girl3
 m n     male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+女の子を下へ移動する。
+うち、一人だけを横につけて二本の壊れる氷床の間に落とす。
+en:
+Move the girls down. Of them, set just one alongside another, sideways, and drop her between the two strips of breakable ice.

@@ -35,3 +35,12 @@ a e m r            girl4
 q                  girl5
 i                  male
 b c d f g h j k l n o p  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+まず、面の下側の桃は↑で固める。
+左上の桃は↓で縦２にして→で固める。
+ここまでくれば、もう解けるでしょ？
+en:
+First, freeze the Momo at the bottom of the board with ↑. Make the top-left Momo a vertical two with ↓, then freeze it with →. Once you've got this far, you can surely solve it, right?

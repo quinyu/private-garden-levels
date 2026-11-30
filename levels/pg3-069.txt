@@ -35,3 +35,36 @@ a b c d  girl5
 m  male
 t  trampoline
 k  ball
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+おぉう。P３G？（違うだろっ。）
+「P」の穴の中で４消し！
+始めにするのは「P」の花梨と「G」の花梨で縦２をつくること。
+
+ってことは「３」の花梨は縦２にすんのね。
+でも普通に考えると「３」の花梨は横２にしかならないのよね。
+だっかっら、最初に縦２にした花梨を「３」まで運んで使うわけ。
+
+玉は「G」と「３」で行き来できるよう使えばいいよね。
+それで、「３」で縦２をもう一つ作って、Pに戻してクリア。
+え？「３」で縦２が出来ない？ じゃ、わかんない人だけ下見てね。
+
+↓
+↓
+「３」の下の花梨を←↑で避けておき
+
+「P」→「G」から来た縦２の花梨を先に通して「３」の右上に。
+さっきの花梨を↓→↑で右上に滑らせる。（縦２の花梨で止まる）
+左の花梨を→でくっつくでしょ。(^^)v
+en:
+Ooh. P3G? (That's not it, is it.) A four-clear inside the hole of the 'P'! The first thing to do: make an upright two from the Karin in the 'P' and the Karin in the 'G'.
+
+Which means the Karins in the '3' are to become an upright two too. But normally the Karins in the '3' can only make a horizontal two. So you carry the Karins you first made upright over to the '3' and use them.
+
+Use the ball so that you can go back and forth between the 'G' and the '3'. Then make another upright two in the '3', bring it back to the P, and clear. Eh? You can't make an upright two in the '3'? Then only those who don't get it, look below.
+
+Move the lower Karin of the '3' out of the way with ← ↑, and
+
+first let the upright Karin pair that came 'P' → 'G' through, to the top right of the '3'. Slide the Karin from before to the top right with ↓ → ↑ (she stops against the upright Karin pair). Then the left Karin, with →, sticks to them, right? (^^)v

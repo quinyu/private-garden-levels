@@ -28,3 +28,17 @@ legend
 a b c d  girl6
 m  male
 n  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+上の檸檬は縦２で運ぼうっ
+消すポイントは右下。
+下の檸檬は横２で逆L字でクリア。
+
+あ、逆L字を作る前に、檸檬を一つ落として上に檸檬を乗せるんだよ。
+何故なら・・・うぅ～んわかったよねっ！
+en:
+Carry the top Lemons as an upright two. The place to clear is the bottom right. The bottom Lemons as a horizontal two: clear in a reversed L.
+
+Oh, before making the reversed L, drop one Lemon in and put a Lemon on top of it. Because... mmm, you get it, right!

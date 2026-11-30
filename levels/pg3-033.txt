@@ -22,3 +22,16 @@ b h       trampoline
 c         lesbian
 d         male
 i         bomb9
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+爆弾で壁がピンクの所（左側）の氷床に穴を開ける。
+爆弾の数字をあわせるには、回したりして数を狂わすんだよ。
+開けた穴に右側のジャンプ台をセットする。
+
+左のジャンプ台はストッパーにして胡桃を右側に運んでクリア！
+en:
+With the bomb, open a hole in the ice floor where the walls are pink (the left side). To get the bomb's number to fit, you throw the count off, by going round and the like. Set the right-hand jump pad in the hole you opened.
+
+Use the left jump pad as a stopper, carry the Kurumis to the right side, and clear!

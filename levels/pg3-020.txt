@@ -30,3 +30,26 @@ a g  girl4
 b h  girl8
 c d  girl6
 e f  girl7
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+男の子２人に対して女の子４人だから、女の子２人ずつ消そうね。
+消し方はいろいろあるけど一番簡単な方法で。
+
+上にある桃を一つ下にさげてまた上にあげると穴が開くのでそこへ落とす。
+下にある桃を上にあげて、落とした桃の上に重ねてから一つ下にさげると
+落ちて２×２になるね。
+
+夏実も同じように２×２にしてね。
+さやと檸檬はじょ～ずに１コ入れかえてがんばろっ！
+
+最後は桃と夏実の上、立体でクリア！
+en:
+two boys for four girls: clear them two at a time; the simplest way:
+
+the top Momo down and up again opens a hole, drop her in; the bottom Momo up, onto the dropped one, then down: a 2×2;
+
+the Natsumis a 2×2 the same way; Saya and Lemon, swap one each skilfully;
+
+finally clear on top of the Momos and Natsumis, in 3D

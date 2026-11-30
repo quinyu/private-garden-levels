@@ -27,3 +27,28 @@ a b c d e        trampoline
 g h i j          girl7
 l m n o p q r s  lesbian
 z                male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+左側のジャンプ台を一旦右に移動して、上の壁伝いにさやを
+移動して４消し！
+↓
+
+↓
+右上のさやを↓。左上のさやを→。
+一番上のジャンプ台を→に落とす。（男の子の１マスあけて右隣になる）
+
+さっき落としたジャンプ台を使って左側のジャンプ台を右側に。
+レズの上に乗るので一つ→に移動してから上に落とす。
+次にまた同じようにジャンプ台を使って→にジャンプ。
+
+・・・仕上げはさやをぴょんぴょんっ！で４消し。
+en:
+Move the left jump pads over to the right for now, move the Sayas along the upper wall, and four-clear! ↓
+
+↓ The top-right Saya ↓. The top-left Saya →. Drop the topmost jump pad → (into the pit). (It ends up right of the boy, one square away from him.)
+
+Next, use the jump pad you just dropped to send the left jump pads to the right. It lands on the lesbian tiles, so move it one cell → and then drop it upward. Next, jump → using the jump pads again, the same way.
+
+…The finishing touch: hop-hop the Sayas along and four-clear!

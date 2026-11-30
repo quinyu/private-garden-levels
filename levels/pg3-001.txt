@@ -65,3 +65,12 @@ x A  girl1
 z  gay
 F  bomb3
 K  bomb1
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+サービス問題！基本操作だよ～。ノーヒントで大丈夫だね。
+クリアすると文字がでるよ。
+「愛してる」とかって書いてあるかも。ドキドキ(-_-;)
+en:
+A freebie! It's just the basic moves~. You'll be fine without a hint, right? Clear it and the lettering will appear. Maybe it'll say 'I love you' or something. Heart pounding (-_-;)

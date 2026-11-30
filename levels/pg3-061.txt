@@ -25,3 +25,11 @@ b d f g  girl2
 c  car
 a e h i j  gay
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+残念だけど２×２では消せないよ。
+うまい立体消しを考えて。
+en:
+Sorry, but you can't clear it with a 2×2. Think up a clever 3D clear.

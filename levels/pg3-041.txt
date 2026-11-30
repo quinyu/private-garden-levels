@@ -20,3 +20,11 @@ legend
 a b e f  girl6
 m        male
 c d      iceball
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+５×５マスの世界だから簡単そうだね。
+ところがぁぁぁぁ。
+en:
+It's a world of just 5×5 squares, so it looks easy, doesn't it? Buuuut…

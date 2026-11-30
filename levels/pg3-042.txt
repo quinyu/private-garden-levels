@@ -27,3 +27,18 @@ a b c d e        trampoline
 g h i j          girl7
 l m n o p q r s  lesbian
 z                male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+さやは縦２を２つで移動。
+移動のルートは↓、←、↑、←。
+とりあえず、下中央のレズの上にジャンプ台を置いてストッパーにして
+
+そのストッパーはまた上で使うわけ。
+上の氷床の向こう側にジャンプ台が４つ並ぶよ。
+最後は男の子の上で４消し。
+en:
+Move the Sayas as two vertical twos (upright pairs). Their route: ↓, ←, ↑, ←. To start, put a jump pad on the lesbian tile at the bottom centre and use it as a stopper,
+
+and that stopper gets used again up top. Four jump pads will line up on the far side of the upper ice floor. Last, a four-clear on top of the boy.

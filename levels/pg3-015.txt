@@ -29,3 +29,30 @@ m  male
 a b c d  girl2
 e f g h  girl4
 i j  ball
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+女の子を全て横２にしよう。
+女の子側の玉を上に転がすと穴に落ちてしまうので、その前に落ちる一つ手前で
+
+止まるよう女の子をストッパーにする。
+玉を上、右へ転がし穴に落とし床にする。
+
+枇杷を玉で作った床の右側へ落とす。
+もう一つの枇杷を、その上側へ落とし２×２にする。
+
+桃も枇杷の右側の穴に落として２×２を作るが、
+男の子を丁度良く落とせるように。
+
+男の子の方はどうすれば良いかわかるよね
+en:
+Make all the girls lying pairs (horizontal twos). If you roll the ball on the girls' side upwards it drops into the hole, so before that, for it to stop one cell short of falling in,
+
+use a girl as a stopper. Roll the ball up, then right, so it drops into the hole and becomes floor.
+
+Drop a Biwa (pair) into the hole on the right of the floor the ball made. Drop the other Biwa (pair) in above it, making a 2×2.
+
+Drop the Momos too into the hole on the right of the Biwas, making a 2×2, but so that the boy can be dropped in just right.
+
+As for the boy, you know what to do, right?

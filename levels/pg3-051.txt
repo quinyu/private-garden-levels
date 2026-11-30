@@ -36,3 +36,21 @@ c    car
 k    iceball
 p q  trampoline
 z    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+はぁ～ってなぁ～～？（゜.゜）？
+女の子は縦２で運ぼう。
+
+ええっと、縦２はどうやって作るかな。
+車をストッパーにして、左の女の子をジャンプ台で飛ばそう。
+下のジャンプ台は最後にちゅるっと行くためのストッパーに使おう。
+
+氷玉と女の子の動かす順番を間違えないでね。
+en:
+Huh, what's this~~? Let's carry the girls as a vertical two.
+
+Um, how do we make the vertical two? Use the car as a stopper, and throw the left girl with the jump pad. Use the lower jump pad as the stopper for slipping in at the end.
+
+Don't get the order of moving the ice ball and the girls wrong.

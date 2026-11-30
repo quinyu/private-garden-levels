@@ -27,3 +27,16 @@ a b c d e f g  girl8
 k              ball
 p q r          trampoline
 z              male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+２×２の女の子と横２の女の子２セットにして
+男の子はジャンプしたら女の子のド真ん中に着地してクリア
+ジャンプ台を横２の女の子の左の延長線上にうまく持っていけばOK
+
+玉は手前の壊れた床の修復に使う。
+en:
+Make the girls into a 2×2 and two sets of horizontal twos. The boy, when he jumps, lands right in the dead centre of the girls and clears them. It's fine if you bring the jump pads neatly onto the line extending left from the horizontal-two girls.
+
+Use the ball to repair the broken floor in front.

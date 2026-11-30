@@ -36,3 +36,27 @@ e f       girl4
 g h       girl6
 k l       girl7
 c d i j   male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+左右は簡単ですね。
+問題は上下。
+
+さや２個とも↑。
+左側さやを→。
+右側さやと夏実の３個を↓。
+
+左側夏実を←で落とす。
+右側夏実を←で落とし消す。
+さやも同じように。
+
+あとは楽勝！
+en:
+Left and right are easy, aren't they. The problem is top and bottom.
+
+Both Sayas ↑. The left Saya →. The right Saya and the Natsumis, those three, ↓.
+
+Drop the left Natsumi with ←. Drop the right Natsumi with ← and clear. The Sayas the same way.
+
+The rest is a breeze!

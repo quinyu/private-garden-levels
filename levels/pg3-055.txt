@@ -28,3 +28,16 @@ legend
 a b c d    girl2
 p q r s t  lesbian
 m          male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+左下で消せば
+タテ２の上下立体消し。
+レズブロックで固まっていても消せるんだよ。
+
+右下で消せば４消し～。
+en:
+If you clear at the bottom left, it's a three-dimensional clear of vertical twos, one above and one below. You can clear them even while they're frozen by the lesbian blocks.
+
+If you clear at the bottom right, it's a 4-clear~.

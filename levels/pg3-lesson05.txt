@@ -30,3 +30,40 @@ k l g  ball
 b c h  iceball
 e i  girl2
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その５■
+割れる床(割れる氷床)を試しましょう。
+中央の列で説明します。床にヒビが入っているもの、これが割れる床です。
+
+この床は、１度通るとヒビが大きくなり、２度通ると抜けて穴になって
+しまいます。
+では、やってみましょう。
+
+跳び箱を左に、穴に落ちるまで動かします。ヒビ割れが大きく
+なりましたね。
+続けて玉を左に動かしてみましょう。
+
+ゴロゴロっと動いた後は、床が抜けてしまいましたね。別にこれが玉
+だったからではありません。なんでもこうなります。
+つまり、割れる床（割れる氷床）上は、動かす前に注意が必要な訳ですね。
+
+ちなみに、この状態からクリアするためには、女の子ブロックを面右側に
+移動しましょう。穴だらけになっちゃいましたが、横長の女の子ブロックは
+ある程度の所まで進めます。穴に落とした所で４ブロックにして、男の子を
+
+つれてくればクリアですね。
+en:
+■ Private Garden basic course, part 5 ■ Let's try breakable floor (and breakable ice). I'll explain using the middle row. Floor with cracks in it is breakable floor.
+
+Pass over it once and the cracks grow; pass over it twice and it gives way and becomes a hole. Now let's try it.
+
+Move the vaulting box left until it falls into a hole. The cracks have grown, see? Next, try moving the ball left.
+
+Once it has rolled along, the floor gives way. That isn't because it was a ball: anything does this. So on breakable floor (and breakable ice), take care before you move.
+
+By the way, to clear from this state, move the girl blocks to the right side of the stage. It's full of holes, but horizontal girl blocks can get some way along. Make a 4-block where you've dropped them into a hole,
+
+bring the boy over, and it's cleared.

@@ -19,3 +19,35 @@ pieces
 legend
 a b  girl2
 m    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その６
+ ワープゾーンを利用しましょう。
+ …
+
+赤く穴があいているところ、これがワープゾーンです。ワープゾーンは
+２つ一組になっています。ワープですから、片側から入れると、もう片側に
+出てくるわけです。
+
+ただし注意が必要！  ワープの入り方（入った方向）によって、出る方向も
+決まってくるということです。
+この面の場合、男の子を左に移動し、氷床を通過して、ワープに入ると、
+
+左側、出口のワープ穴の左側に飛び出るわけです。
+…
+ここまで読んで、早速男の子を動かしてしまうと、女の子が残ってしまい
+
+ますね。
+飛び出る方向を予想して、女の子ブロックは４ブロックにしておきましょう。
+en:
+Private Garden basic course, part 6: Let's use the warp zones...
+
+The places with red holes in them are warp zones. Warp zones come in pairs. Since they're warps, put something into one side and it comes out of the other.
+
+But be careful! The way you enter a warp (the direction you go in) decides the direction you come out. On this level, if you move the boy left, he passes over the ice floor, goes into the warp,
+
+and pops out on the left side, to the left of the exit warp hole... If you've read this far and move the boy straight away, the girls will be left over and...
+
+...won't they. Work out which way he'll pop out, and have the girl blocks made into a block of 4 beforehand.

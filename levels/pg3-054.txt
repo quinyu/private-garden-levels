@@ -20,3 +20,11 @@ legend
 a b c  girl2
 m      male
 p q    trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+タテ2、ヨコ2の立体消し。
+両方ジャンプで飛ばしちゃうと…あれれっ。
+en:
+A three-dimensional clear of a vertical two and a horizontal two. If you throw both of them with the jumps... huh? Oops.

@@ -30,3 +30,22 @@ legend
 a b d  girl3
 c      car
 m      male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+応用テクニック講座その３
+ 回して回して運んでいこう。
+ パトカーを一つ右に動かして、女の子をその右側で止める。
+
+次にパトカーを下から右に回して、女の子の右側で止める。
+そして、女の子を下から右に回して、パトカーの右で止めると・・。
+ほーら、真ん中から上に持っていける、良い所で止ったよね。
+
+これでOKさ。ヨカッタヨカッタ。
+en:
+Applied-technique lesson, part 3. Let's carry it along by going round and round. Move the patrol car one cell right, and stop the girl on its right side.
+
+Next, take the patrol car round from below to the right, and stop it on the girl's right side. Then take the girl round from below to the right and stop her on the patrol car's right side… See? Now she can be taken up from the middle; she stopped in a good place.
+
+That does it. Good, good.

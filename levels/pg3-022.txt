@@ -38,3 +38,11 @@ legend
 m    male
 a b c d  girl2
 l    lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+下側の２個で横２を作ろう。
+それで左右に移動して上側の２個をおろす。
+en:
+make a horizontal two of the bottom two; then, moving it left and right, bring the top two down

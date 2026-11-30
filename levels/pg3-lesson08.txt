@@ -38,3 +38,41 @@ m n o p q r              male
 s t u v                  girl4
 w x                      girl1
 y                        trampoline
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その８■
+『ジャンプ台』
+PG３から登場したジャンプ台は、
+
+床などの上にあるときは障害物と同じように動かせますが、
+穴に落ちるとジャンプ台になります。
+
+ジャンプ台に乗った方向と逆の方向の５マス先へ飛びます。
+４マス分ジャンプするってことね。
+
+飛んでいる間は他のブロックにぶつかるか壁にぶつからないと落ちません。
+また、飛んでいる間はくっ付く条件になってもくっ付きません。
+
+着地地点（５マス先）が床なら止まり、氷だと滑り、ジャンプ台だと
+続けて飛びます。
+
+では、実際にやってましょう。
+
+あと、２マス分のブロックはジャンプ台で飛びません。
+横２の女の子（蜜柑）で試してね。
+en:
+■ Private Garden basic course, part 8 ■ "Jump pads" The jump pads, new in PG3,
+
+can be moved like obstacles while they stand on floor and the like. Once one falls into a hole, it becomes a jump pad.
+
+A piece that gets onto a jump pad flies to the cell 5 cells away, on the side opposite the one it came on from. In other words, it jumps over 4 cells.
+
+While flying, it doesn't come down unless it hits another block or a wall. Also, while flying it doesn't stick to anything, even where it otherwise would.
+
+If the landing cell (5 cells away) is floor, it stops there. If it's ice, it slides on. If it's another jump pad, it flies on again.
+
+Now, let's actually try it.
+
+Also, a block two cells in size doesn't fly on a jump pad. Try it with the girl lying two cells wide (Mikan).

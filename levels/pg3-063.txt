@@ -27,3 +27,16 @@ pieces
 legend
 a b c d  girl3
 m  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+まずは、下のクルミと右のクルミで縦２を作ろう。
+ここでは、動かす順番を気をつけて。
+じゃないと男の子の上に穴が開いちゃうよ。
+
+もう一組縦２を作り、立体縦２で消しちゃおう。
+en:
+First, make an upright two out of the bottom Kurumi and the right one. Here, mind the order in which you move them, otherwise a hole opens above the boy.
+
+Make one more upright two, and clear them with a 3D vertical two.

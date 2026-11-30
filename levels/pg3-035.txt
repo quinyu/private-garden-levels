@@ -26,3 +26,12 @@ m         male
 g h       gay
 s         girl1
 c         car
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+車は左側の割れる氷間の左側の穴に落とす。
+ジャンプ台は左側の割れる氷の上側に落とす。
+兄貴も男の子もジャンプ！
+en:
+Drop the car into the hole to the left of the breakable ice on the left side. Drop the jump pad on the upper side of the breakable ice on the left. The aniki and the boy both jump!

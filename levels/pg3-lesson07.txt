@@ -40,3 +40,33 @@ m n  girl8
 o p  gay
 q  male
 r  girl1
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■プライベートガーデン基本講座 その７■
+『レズブロック』
+今回３で登場したこのブロックはレズ同士や女の子ブロックとくっつくと
+
+固まって動かなくなり、固まったら離すことが出来ません。
+固まったブロックに、更に女の子ブロックやレズブロックが触れると
+それも固まってしまうんです。
+
+さわるだけでどんどん連鎖して固まるので気をつけてね。
+でも、男の子や兄貴には影響しないよ。
+
+固まった女の子ブロックに男の子ブロックが触れれば、
+触れた女の子だけ消えるよ。
+
+この面は夏実を横２にして、右へ滑らす。
+その次に男の子を右へ滑らせる。
+en:
+■ Private Garden basic course, part 7 ■ "Lesbian block" This block, new in game 3, freezes when it sticks to another lesbian or to a girl block.
+
+Once frozen it can't move, and frozen blocks can't be pulled apart. If another girl block or lesbian block touches a frozen block, it freezes too.
+
+Just touching spreads the freezing in a chain, so be careful. It doesn't affect boys or aniki, though.
+
+If a boy block touches a frozen girl block, only the girl he touched vanishes.
+
+For this stage: make the Natsumis a horizontal two and slide them right. Then slide the boy right.

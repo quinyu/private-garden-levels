@@ -19,3 +19,18 @@ pieces
 legend
 a b  girl2
 m    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その２
+ 氷の床の上は、つるつる滑ります。何かにぶつかるまでは、止まりません。
+ 動かす前には、何処まで滑ってしまうか考えましょう。…
+
+また、穴になっている所でも、穴の大きさ以上の大きさのブロックであれば
+移動はできます。
+さ、いってみよー！
+en:
+Private Garden basic course, part 2: On ice, things slide smoothly and don't stop until they hit something. Before you move a piece, think about how far it will slide.
+
+Also, a block larger than a hole can move across it. Now, let's go!

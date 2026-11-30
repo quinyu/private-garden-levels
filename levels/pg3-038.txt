@@ -38,3 +38,11 @@ legend
 s  girl6
 m  male
 a b c d e f g h i j  iceball
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+やたら玉を転がすとかえってできないよ。
+最初に転がす玉が決め手。
+en:
+If you roll the balls around carelessly, you'll only end up unable to do it. The first ball you roll is the decisive one.

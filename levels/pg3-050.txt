@@ -27,3 +27,22 @@ pieces
 legend
 a b c d e  girl8
 m          male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+見た目カンタン。やってみると難しそうで、でもやっぱカンタン？
+下の女の子を↑に、右の女の子を←に移動して
+くっついていない２×２を作ろう。
+
+そこから組み方は複数あるけど、
+最短だと３手で組んで、４手目でクリア。
+２×２の右下の女の子は全然動かさないよ。
+
+上の女の子を横２にすると、美しい形でクリアなのだ。
+en:
+Looks easy. Try it and it seems hard, but in the end it's easy after all? Move the bottom girl ↑ and the right girl ←, and make a 2×2 that isn't stuck together.
+
+From there, there are several ways to put it together, but the shortest is 3 moves to assemble it and the 4th move clears. The bottom-right girl of the 2×2 never moves at all.
+
+Make the top girls a horizontal two, and you clear it in a beautiful shape.

@@ -22,3 +22,52 @@ c    car
 d    ball
 e    iceball
 m    male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+プライベートガーデン基本講座  その４
+ いろんな障害物を動かしてみましょう。
+ …
+
+まずは普通の障害物（この場合は半漁人の形）これは普通のブロックです。
+普通に動かせ、女の子男の子にも影響を及ぼしません。
+左に動かしてみましょう。氷床の上を滑って、穴に落ちました。穴に落ちると
+
+その上を乗って動かせるようになります。橋になるわけですね。
+…
+次に玉のブロック。球状ですから、下の床がなんであれ、ころころ転がり
+
+ます。転がったら、何かにぶつかるまで、または穴に落ちるまでは、動き
+続けます。
+左に動かしてみましょう。氷の上を通り、さっき落とした障害物の上を通り
+
+穴に落ちて床になりました。グレーの玉は、穴に落ちると普通の床になるの
+です。
+…
+
+最後に、氷の玉です。動きは、今説明した玉と同様です。ただ、ちがう所は
+穴に落ちると氷の床になってしまうところです。
+…
+
+さ、行ってみよー。
+…
+おっと、この面の場合は、女の子の横２ブロックを、半分床からはみ出させて
+
+浮かせた所で４ブロックにしないと、男の子がとどきませんよー。
+en:
+Private Garden basic course, part 4: Let's move all kinds of obstacles.
+
+First, an ordinary obstacle (here shaped like a merman). It's an ordinary block: it moves normally and has no effect on girls or boys. Try moving it left. It slid over the ice floor and fell into the hole. Once it's in a hole,
+
+things can move across on top of it. It becomes a bridge, you see. Next, the ball block. Being round, it rolls along whatever the floor beneath it.
+
+Once it rolls, it keeps moving until it hits something or falls into a hole. Try moving it left. It passes over the ice, passes over the obstacle you dropped a moment ago...
+
+...and it fell into a hole and became floor. A grey ball that falls into a hole becomes ordinary floor...
+
+Finally, the ice ball. It moves just like the ball I just explained. The difference is that when it falls into a hole, it becomes ice floor...
+
+Now, off you go!... Oops: on this level, you have to make the girls' horizontal 2 blocks stick halfway out over the edge of the floor,
+
+and make the block of 4 where they hang in the air, or the boy won't reach them.

@@ -33,3 +33,20 @@ a f  car
 b c  girl1
 d e  girl4
 m n  male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+これは簡単、かな？
+左上のパトカーは上側へ、右下のパトカーは下側へ落とそう。
+
+左側の蜜柑を上側へ動かしパトカーの上に乗せる。
+右側の桃を下側へ動かしパトカーの上に載せる。
+
+もぉ～わかったね。(^o^)ノ
+en:
+This one's easy... I think? Drop the top-left patrol car off the top side, and the bottom-right one off the bottom side.
+
+Move the left Mikan to the top side and onto the patrol car; the right Momo to the bottom side and onto the patrol car.
+
+Now you've got it, right?

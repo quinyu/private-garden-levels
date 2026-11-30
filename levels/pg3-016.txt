@@ -26,3 +26,17 @@ a b  girl3
 c d  girl5
 e f  girl4
 l  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+桃は横２。花梨は縦２。胡桃は横２。
+最初に桃を横２にして桃をストッパーにして
+胡桃、花梨の順でくっつける。
+
+花梨のストッパーになった位置で桃を↑に落とすと
+胡桃、花梨を落とす位置がわかるよね～。
+en:
+The Momos a lying pair. The Karins an upright pair. The Kurumis a lying pair. First make the Momos a lying pair, then, with the Momos as the stopper, stick the Kurumis together, then the Karins, in that order.
+
+Drop the Momos ↑ from where they served as the Karins' stopper, and you'll see where to drop the Kurumis and the Karins~.

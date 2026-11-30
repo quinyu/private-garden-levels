@@ -20,3 +20,12 @@ legend
 m  male
 a b c d  girl3
 g h  gay
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+４消しはできないよ。
+最初に胡桃を穴に落としちゃおう。
+あとは兄貴をくっつけてどこかに穴を開けるんだよ。
+en:
+you can't make a four-clear; first drop a Kurumi into the hole; after that bring the big brothers [the gay tiles] together and open a hole somewhere

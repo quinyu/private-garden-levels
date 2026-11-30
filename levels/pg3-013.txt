@@ -31,3 +31,11 @@ a b c d  girl2
 m  male
 i j k  iceball
 l n  lesbian
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+氷玉２コを上手にまわしてね。
+消すポイントはレズブロックのとこ
+en:
+Send the two ice balls round skilfully. The place to clear them is where the lesbian blocks are.

@@ -18,3 +18,28 @@ legend
 b g      girl2
 c d e f  girl3
 m        male
+
+hint
+source: the user's screenshots, read line by line after pg3-071
+ja:
+■応用テクニック講座  その１■
+◎まず、上列の左の胡桃を、一つ↓に下げてみよう。
+  胡桃ブロックは、動いた結果、右にも左にもくっ付ける相手があって、
+
+  どっちを優先してくっ付いたら良いかが分からない場合、くっ付かないんです。
+◎次に下列の左の胡桃を、一つ←に動かしてみよう。
+  残された形がくっ付ける形でもくっ付かないんです。
+
+  これは、動かしたブロックに注目して判定が行われるからなんです。
+◎今度は左の胡桃を↑、上列右の胡桃を←。
+  左上の胡桃を←、下列右の胡桃を←、右上の胡桃を←…
+
+こうやって、くっ付かないように運んで行くのも、一つのテクニックだね。
+en:
+■ Applied technique course, part 1 ■ First, move the left Kurumi of the upper row one step ↓. After moving, it has a partner to stick to on both its right and its left.
+
+When it can't tell which one to stick to first, it doesn't stick. Next, move the left Kurumi of the lower row one step ←. Even if the shape left behind is one that could stick, it doesn't stick.
+
+That's because the check looks at the block that was moved. Now: the left Kurumi ↑, the upper row's right Kurumi ←, the upper-left Kurumi ←, the lower row's right Kurumi ←, the upper-right Kurumi ←, and so on.
+
+Carrying them along like this, so that they don't stick, is a technique of its own.
