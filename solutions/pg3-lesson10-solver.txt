@@ -1,0 +1,12 @@
+# level pg3-lesson10, board e460d017ae5cd110
+# 10 moves, proven shortest by A* within the default search (21,256 positions; seven searches the same moves, --relax another 10); checked rules only; the lesson's sticking rules (no sticking with two possible partners; only the moved block sticks): the Biwa F1 up to F2, the Kurumis E2 and C2 down into pairs D1-E1 and B1-C1 (C1 between the single B1 and the pair D1-E1: only B1 a partner), the Biwa A2 along rank 2 to E2 into a pair E2-F2, the pair B1-C1 up to B2-C2, the boy D4 down the corridor onto D2 among all three pairs
+G 6 1 U
+K 5 2 D
+K 3 2 D
+G 1 2 R
+G 2 2 R
+G 3 2 R
+G 4 2 R
+K 2 1 U
+M 4 4 D
+M 4 3 D
