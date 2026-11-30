@@ -1,0 +1,3 @@
+# level pg2-lesson08, board a5dbe94b68f0cea8
+# 1 move, proven shortest (two areas that never meet, the left rooms joined by the warps needing no move; the right one 1 by A* within the default search, 5 positions; all seven searches the same move); checked rules only; the boy L10 down the ice column onto L5 against the lying Biwa pair L4-M4: both gone; the hint's warp and crushed-ice demonstrations not needed
+M 12 10 D
