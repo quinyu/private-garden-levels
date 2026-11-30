@@ -1,0 +1,16 @@
+# level pg2-lesson04, board 3613ab23481a2a2f
+# 14 moves, proven shortest by the default search's rounds (4,126,599 positions, 25 s; all nine searches 14, each proven, five move sets); checked rules only; exactly the hint: the merman (a car), the grey ball and the ice ball left in turn over the ice into G3, F3 (floor) and E3 (ice); the boy along that road into the pit D3; the pair A4-B4 to C4-D4, half over the pit D4; the pair A2-B2 up and right onto C3-D3, on the fallen boy: a square C3-D4 hanging over the pits as it lands, all gone
+C 11 3 L
+B 12 3 L
+I 13 3 L
+M 14 3 L
+M 13 3 L
+M 12 3 L
+M 11 3 L
+M 7 3 L
+M 6 3 L
+G 1 4 R
+G 2 4 R
+G 1 2 U
+G 1 3 R
+G 2 3 R
