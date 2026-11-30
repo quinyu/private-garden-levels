@@ -1,0 +1,15 @@
+# level pg2-lesson10, board b215dab721b82232
+# 13 moves, proven shortest by A* within the default search (13,505 positions; all nine searches the same moves); checked rules only; exactly the hint: the upright pair A1-A2 up into the pits A3-A4 under the boy, the Kurumi F2 right over the ice to H2, the Kurumi L4 down and left onto the ice, sticking to her on H3 (an upright pair H2-H3, stopped there), carried up to H6-H7, left to C6-C7 and down into the pits C3-C4, the boy A5 right and down into B4 between the two fallen pairs
+K 1 2 U
+K 1 3 U
+K 6 2 R
+K 12 4 D
+K 12 3 L
+K 11 3 L
+K 8 3 U
+K 8 7 L
+K 3 7 D
+K 3 6 D
+K 3 5 D
+M 1 5 R
+M 2 5 D
