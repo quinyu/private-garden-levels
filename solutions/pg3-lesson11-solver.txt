@@ -1,0 +1,7 @@
+# level pg3-lesson11, board c6217570e2c1ecd9
+# 5 moves, proven shortest by A* within the default search (60 positions; all nine searches the same moves); checked rules only; exactly the hint: the Biwa B5 right over the ice of rank 5 sticks to the Biwa F6 and stops on F5 (an upright pair F5-F6), down column F to F2-F3 held up by the ice F3, right along the ice of rank 3 to L2-L3 held up by the sunk pair's top at L2, down onto the sunk pair at L1-L2, left into the pits K1-K2 beside it and the boy J1: all gone
+G 2 5 R
+G 6 6 D
+G 6 3 R
+G 12 3 D
+G 12 2 L
