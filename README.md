@@ -27,11 +27,15 @@ Sections, each under its own heading line, rows written from the top of the boar
 - `pieces`: each piece its own letter on every cell it covers, `.` elsewhere. A piece wholly over pits is down in
   them (fallen); one with any block on ground is held up by it.
 - `fallen` (pg2-114, pg3-001): a second grid like `pieces`, for a piece lying in a pit under another.
-- `legend`: piece letters to kinds: `girl1` to `girl8` (one a colour), `male`, `car`, `ball`, `iceball`, `gay`, `lesbian` (a lesbian tile; `frozen-lesbian` one frozen)
-  (a gay tile), `trampoline` (Private Garden 3, pg3-004: a standing trampoline, a box that moves as a car and is a
+- `legend`: piece letters to kinds: `girl1` to `girl8` (one a colour), `male`, `car`, `ball`, `iceball`, `gay` (a
+  gay tile), `lesbian` (a lesbian tile; `frozen-lesbian` one frozen), `trampoline` (Private Garden 3, pg3-004: a standing trampoline, a box that moves as a car and is a
   trampoline once moved into a pit), `bomb1` to `bomb35` (Private Garden 3: a bomb showing that count, written in moves files by the count, 1 to 9, then `a` to `z` for 10 to 35; it counts down with each of its
   own moves, and showing 1 it goes one cell, on ice or not, and explodes there, leaving a pit; into a pit, whatever its
   count, it explodes at once, the pit staying a pit).
+- `hint` (Private Garden 2 and 3; Private Garden 1 has none): the designers' hint, for people, always the last
+  section: nothing after its heading is part of the board. A `source:` line (where the text comes from and whether it
+  was checked against the game's screenshot), then `ja:` and the Japanese as in the game, line for line, then `en:`
+  and an English translation. Files are UTF-8.
 
 Girl colours: girl1 brown-haired (in Private Garden 2 Mikan, orange frame), girl2 blonde (Biwa, cyan), girl3
 dark-haired (Kurumi, green), girl4 pink-haired (Momo, pink), girl5 tanned (Karin, pale yellow); in Private Garden 3
