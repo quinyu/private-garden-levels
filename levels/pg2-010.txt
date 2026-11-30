@@ -30,3 +30,18 @@ m        male
 k        ball
 i        iceball
 e        car
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+女の子は動かせないので、男を運ぶしかないね。
+まず、氷の玉を左に転がすとワープを通って男の下に出て、玉は氷の床に
+なったでしょ。その下の、氷の玉が通ったので穴が開いたところには、
+
+パトカーを落とします。
+あとは男を運ぶだけ。
+ん゛～～、ヒントと言うより答えっぽいなぁ。
+en:
+The girls can't be moved, so the only thing to do is carry the man over. First, roll the ice ball to the left: it goes through the warp, comes out below the man, and becomes ice floor, right? Below that, where the ice ball passing through opened up a hole,
+
+drop the patrol car. After that, all that's left is to carry the man over. Hnnn~~, that's more of an answer than a hint.
