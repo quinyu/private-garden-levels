@@ -23,3 +23,18 @@ a b d  girl2
 f g  girl5
 m n p q r  male
 w x y  gay
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+黄色の女の子ブロックは縦２にして、上下の壁の間の縦２の大きさの穴に落とし
+て、
+左の床と氷のところで２×２のブロックを作る。
+
+まず、男は下に集める。
+一つは割れた氷の上を滑らせて、その上の兄貴を消す。
+残りの兄貴も兄貴同士で消して、男を運ぼう。
+en:
+Make the yellow girl blocks a vertical two and drop it into the hole, the size of a vertical two, between the upper and lower walls, and make a 2×2 block at the floor and ice on the left.
+
+First, gather the men at the bottom. Slide one over the broken ice to clear the big brother (gay tile) above it. Clear the remaining big brothers against each other too, and carry the man over.
