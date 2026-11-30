@@ -1,0 +1,28 @@
+ground
+ ########## 
+#OOOO__OOOO#
+#OOOO__OOOO#
+#O___OO___O#
+#O_OO..OO_O#
+#O_OOO.OO_O#
+#O________O#
+#OOOO__OOOO#
+#OOOO__OOOO#
+ ########## 
+
+pieces
+............
+......a.....
+............
+..b..cc..d..
+.....m......
+.....n......
+..e......f..
+............
+......g.....
+............
+
+legend
+a d e g  girl5
+b c f    girl2
+m n      male
