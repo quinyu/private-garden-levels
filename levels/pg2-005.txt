@@ -19,3 +19,12 @@ a b c d e f j k l n o  iceball
 g h i s t u v  gay
 p q r  girl2
 m  male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+兄貴は兄貴同士でくっつくと消えて、床に穴が開いてしまいます。
+その性質を利用して兄貴をどんどん消しましょう。
+兄貴は男とくっ付いても消えちゃうから、男は消さないようにね。
+en:
+When big brothers (the gay tiles) touch each other, they disappear and leave a hole in the floor. Use that to clear the big brothers one after another. A big brother also disappears when it touches the man, so be careful not to lose the man, okay?
