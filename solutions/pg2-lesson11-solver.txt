@@ -1,0 +1,16 @@
+# level pg2-lesson11, board 2983dc364909353a
+# 14 moves, proven shortest by A* within the default search (1,393 positions; all seven searches the same moves); checked rules only; the hint's going round and round, the last round in another way: the car B2 one right to C2, the Kurumi J2 left against it onto D2, the car round below by C1, I1 and I2 and left against her onto E2; then the car down to E1 out of her way, she glides right to I2, the car back up to E2, she glides left against it onto F2, up the stem to F10 and right to H10, a square H9-I10 with H9 and the pair I9-I10, the boy K10 left onto J10
+C 2 2 R
+K 10 2 L
+K 9 2 L
+C 3 2 D
+C 3 1 R
+C 9 1 U
+C 9 2 L
+C 5 2 D
+K 4 2 R
+C 5 1 U
+K 9 2 L
+K 6 2 U
+K 6 10 R
+M 11 10 L
