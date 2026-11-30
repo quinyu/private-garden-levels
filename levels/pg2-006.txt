@@ -22,3 +22,11 @@ legend
 a c d f  girl2
 m  male
 b e  ball
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+玉は、面の中央上下の女の子のすぐ横の穴に落としてね。
+あとは、面の中央の穴で２×２の女の子を作ればいいんだよ。
+en:
+Drop the balls into the holes right beside the girls at the top and bottom of the middle of the stage. After that, all you have to do is make a 2×2 of the girls in the hole in the middle of the stage.
