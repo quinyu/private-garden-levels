@@ -1,0 +1,10 @@
+# level pg2-lesson07, board f87dbff268fbf155
+# 8 moves, proven shortest (three rooms that never meet, solved one by one: the right room 8 by A* within the default search, 759 positions, the other two 0; all nine searches the same moves); checked rules only; the hint's way in the right room: the gay tile L5 down onto L4 beside K4 (both gone, pits), the gay tile N3 up to N4 out of the way, the Biwa K5 walked right to M5, down to M3, right to N3 and down onto N2 beside the boy N1
+H 12 5 D
+H 14 3 U
+G 11 5 R
+G 12 5 R
+G 13 5 D
+G 13 4 D
+G 13 3 R
+G 14 3 D
