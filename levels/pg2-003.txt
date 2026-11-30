@@ -26,3 +26,36 @@ legend
 a b c d  girl2
 m        male
 k l      ball
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+ちょっと難しかったかな？
+玉は右上の女の子のすぐ下の穴と、左下の女の子のすぐ上の穴に落とします。
+消すポイントは右上の女の子のところと、落とした玉が床になったところに、
+
+２×２を作る。
+ここまでのヒントでできるかなぁ？…だめだって人はこの先、もう少し詳しく
+ヒント書いてます。
+
+まず、左上の女の子を左のワープに入れると、右下で横２が出来るでしょ？
+その横２で、右のワープにふたをします。
+すると左の玉は、左下の女の子のすぐ上の穴に落とせるでしょ？
+
+そしたら、左下の女の子で上のワープにふたをします。
+次に右下の横２の女の子を右に退かして、玉を右上の女の子のすぐ下の穴に
+落とします。
+
+右上の女の子を横２の女の子をうまく使って右のワープの右に移動させます。
+左でふたになってる女の子とくっ付けて、２×２を作ろう。
+ほとんど、答えになってしまったぁ。
+en:
+Was that one a bit hard? Drop the balls into the hole just below the top-right girl and the hole just above the bottom-left girl. Where to clear them: at the top-right girl and where a dropped ball has become floor,
+
+make a 2×2. Can you do it with the hint so far? …For anyone who can't, I've written a slightly more detailed hint from here on.
+
+First, put the top-left girl into the left warp, and a horizontal two forms at the bottom right, right? Put a lid on the right warp with that horizontal two. Then the left ball can be dropped into the hole just above the bottom-left girl, right?
+
+Then put a lid on the upper warp with the bottom-left girl. Next, move the bottom-right horizontal-two girls out of the way to the right, and drop the ball into the hole just below the top-right girl.
+
+Using the horizontal-two girls cleverly, move the top-right girl to the right of the right warp. Stick her to the girl acting as the lid on the left, and make a 2×2. Oops, that's nearly the whole answer.
