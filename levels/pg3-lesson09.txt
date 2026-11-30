@@ -9,7 +9,7 @@ ground
         #OOOOOOOOOOO#   
 #########OOOOOOOOOOO####
 #OOOOOOOOOOOOOOOOOOOOOO#
-#_^OOOO^_______^OOOO^_.#
+#_^OOOO^_______^OOOO^__#
 #OOOOOOOOOOOOOOOOOOOOOO#
 ########################
 
