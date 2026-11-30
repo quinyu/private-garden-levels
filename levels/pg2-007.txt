@@ -22,3 +22,16 @@ legend
 a b c d  girl2
 m  male
 k  ball
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+玉はヒビの入った床の左横に落とします。
+右の女の子は横２にして、左に運んで、左のヒビの入った床の上の穴に
+女の子を落とします。
+
+そこで、２×２を作ってね。
+en:
+Drop the ball just left of the cracked floor. Make the girls on the right a horizontal two, carry it to the left, and drop the girls into the hole above the cracked floor on the left.
+
+Make a 2×2 there.
