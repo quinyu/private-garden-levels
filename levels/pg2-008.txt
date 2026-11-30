@@ -22,3 +22,24 @@ legend
 a b e f  girl2
 m  male
 c d  car
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+女の子の２×２を作る場所は、男の２コ下のところの穴。
+ちょうど、２×２開いてるでしょ。
+パトカーは、２コとも左の女の子を運ぶのに必要だよ。
+
+まず、上のパトカーを↓。次に、上の女の子を↓、↓、←。（穴に落ちるよね？
+）
+滑らしたパトカーを元に戻す。
+
+下のパトカーを↑。下の女の子を↑。女の子の上のパトカーを←。
+上のパトカーを、↓、←。女の子を←。
+あとは、簡単かな？
+en:
+The place to make the girls' 2×2 is the hole two cells below the man. It's open exactly 2×2, see? Both patrol cars are needed to carry the left girls.
+
+First, the upper patrol car ↓. Next, the upper girl ↓, ↓, ←. (She falls into the hole, right?) Put the patrol car you slid back where it was.
+
+The lower patrol car ↑. The lower girl ↑. The patrol car above the girl ←. The upper patrol car ↓, ←. The girl ←. The rest is easy, right?
