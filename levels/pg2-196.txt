@@ -31,3 +31,10 @@ a b c d  girl2
 e  male
 f g  gay
 h  car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左の兄貴の下のところにパトカーを持ってくる。その為には、兄貴同士で消える性質を利用して、床に穴を開けて、そこにパトカーを落として通路を作る。そこで、女の子を横2にする。それから、一番左へ移動すれば…。もう出来るでしょ？
+en:
+Bring the patrol car below the left brother; for that, use the brothers' vanishing when they meet to open a hole in the floor, drop the patrol car into it and make a passage; then make the girls a horizontal two; then if you move it all the way left… you can do it now

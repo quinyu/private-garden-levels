@@ -26,3 +26,10 @@ legend
 a b c d  girl1
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+玉を右に転がすと女の子にぶつかるので、そこで玉をすぐ上の穴に落とします。左側の女の子は2つとも右に滑らします。左上の女の子はワープを通って右下で横2になるでしょ。その横2を上に滑らせて、穴に落とします。床になった玉の上にある女の子は下に滑らせて、横2にします。その横2は落ちてる横2の上んとこに落とします。
+en:
+Roll the ball right, it hits a girl, drop it into the hole just above; slide both left girls right; the top-left one goes through the warp and makes a horizontal two at the bottom right; slide that two up into a hole; slide the girl above the ball, now floor, down into a horizontal two; drop that two above the fallen one

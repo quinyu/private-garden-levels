@@ -26,3 +26,10 @@ legend
 a b c d  girl2
 e f g  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左の方で4ケシ。左にある女の子を落とし、動くブロックを回して、そのブロックと右下のブロックで縦に橋を渡して、右下の女の子を出します。真ん中の女の子は縦2にして、左のブロックを回す時、ストッパーとして使います。
+en:
+A clear of four on the left; drop the girl on the left, bring the moving block round, and with it and the bottom-right block lay a vertical bridge to get the bottom-right girl out; make the middle girls an upright two and use them as a stopper when bringing the left block round

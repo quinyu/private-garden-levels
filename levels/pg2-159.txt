@@ -30,3 +30,10 @@ legend
 a b c d e f g h i  ball
 r s t  girl2
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左下、玉が縦に3つ並んでいるところが出発地点。1つ目は上に向かって移動、壁に、2つ目3つ目は、配置されている玉にぶつけながら、時計回りで中心に向かって移動すれば解決。でも…。
+en:
+The starting point is the bottom left, where three balls stand in a column; the first moves upward, to the wall; the second and third, bumping against the balls already placed, move clockwise towards the centre, and it's solved. But…

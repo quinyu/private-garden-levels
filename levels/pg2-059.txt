@@ -27,3 +27,10 @@ a e      girl1
 b d f g  girl2
 c h      car
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+色んなケシ方があるけど、穴の中とその上での4ブロックと2ブロックの立体同時ケシが基本。男の子ブロックが行ける場所が限られているので、何処で組むかを、そこから考えよう。
+en:
+There are many ways to clear it, but the basis is a stacked simultaneous clear of a 4-block and a 2-block, in a pit and on top of it; the boy block can reach only a few places, so work out from there where to put them together

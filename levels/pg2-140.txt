@@ -26,3 +26,10 @@ b e      girl1
 c d      girl2
 f g h i j  iceball
 k        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは女の子縦ブロックの右側の穴スペース。氷玉を順に運んできて、1コマの女の子ブロックは縦と横にして穴に落とす。氷玉なので、途中縦ブロックを壁にするテクニックが必要です。
+en:
+The place to clear them is the hole space to the right of the girls' upright block; bring the ice balls over one by one, make the one-cell girl blocks into an upright pair and a lying pair and drop them into the hole; since they're ice balls, you need the technique of using an upright block as a wall partway

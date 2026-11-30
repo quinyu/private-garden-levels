@@ -31,3 +31,12 @@ a c e f  girl3
 b d  girl5
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左側のブロックを全部ワープに入れます。まず、玉、次は上の緑の女の子を入れます。右に出たら上へ移動。床になってるトコに置いておく。
+次は、下の緑の女の子。右に出たら、縦2にして左へ滑らせて、穴に落とす。この穴で、緑の女の子を２×２にします。次は黄色の女の子を穴に、縦2にしてさっきの穴に落ちた縦2の所へ。でも、
+黄色の女の子は穴に落とさないように避けといてね。
+en:
+Put all the left blocks into the warp, first the ball, then the upper green girl; out on the right, move them up and leave them where it's floor; next the lower green girl: out on the right, make a vertical two, slide it left and drop it into the hole; make the green girls a 2x2 in this hole; next the yellow girls, as a vertical two, to where the vertical two fell in; but keep them from falling into the hole

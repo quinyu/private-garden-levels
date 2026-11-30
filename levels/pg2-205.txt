@@ -22,3 +22,10 @@ b c d  car
 e f g h i  gay
 j k  girl2
 l  girl2
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ポイントは、左にある兄貴を、すぐ右上の穴に落とし、その上に跳び箱を置く。対象の所にある兄貴は、すぐ左下に落とす。←この上に女の子を置いておく。真中に埋まってるどちらかの兄貴ブロックは、右下にある兄貴で消そう。そこに跳び箱を埋めて男ブロックが移動する道にしてね。あとは男ブロックを、右へ移動させてね。
+en:
+Drop the left 兄貴 into the hole up and right of it and put a vaulting box on it; drop the symmetric one into the hole down and left of it and keep a girl on it; clear one of the buried middle ones with the bottom-right 兄貴, bury a box there as the boy's road; then just move the boy right

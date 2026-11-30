@@ -17,3 +17,10 @@ a b c d e  girl2
 f  gay
 g  car
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープゾーンは出口を塞ぐと床と同じ性質になるよ。また、ワープ出口の隣にブロックを置いとけば、ワープから出てきたブロックは、出口の上で止まるよ。※右のワープゾーンの所にブロックが2個行っちゃったら失敗だよ。さあ、まずは女の子を横2にしてワープを使い、パトカーを右の穴へ落とそう。穴にはパトカーと兄貴を落として、その上を女の子が右に移動する為の道にしよう。氷は割って、女の子を上手く配置してね。
+en:
+A warp whose exit is blocked behaves like floor; with a block next to a warp's exit, a block coming out stops on the exit; two blocks at the right warp and you fail. First make the girls a horizontal two and use the warp, drop the police car into the hole on the right; drop the police car and the 兄貴 into the holes as the girls' road right; break the ice and place the girls well

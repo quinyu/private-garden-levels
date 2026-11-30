@@ -21,3 +21,10 @@ a b c                  girl2
 d e                    girl5
 f g                    gay
 h                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+このマップの床は、すべて壊れる床になってます。
+en:
+All the floor in this map is breakable floor

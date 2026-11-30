@@ -26,3 +26,10 @@ legend
 a b c d                girl2
 e f g h i j k l n o p q r s  iceball
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上の穴の中で4ケシ。右上隅に4が作れるように、玉の数を調整しよう。女の子は縦2で運んで吉。
+en:
+A four-clear inside the hole at the top right; adjust the number of balls so that a four can be made in the top-right corner; carrying the girls as upright pairs works well

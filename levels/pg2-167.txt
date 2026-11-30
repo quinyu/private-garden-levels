@@ -16,3 +16,10 @@ legend
 a b c d  girl2
 e f g h  girl3
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープは出口を埋めてしまえば、もう片側はただの床になってしまう。この場合女の子横長ブロックを作って、右側のワープ穴の上に配置。そうすれば左側のワープ穴を行き来できるようになる。
+en:
+Once a warp's exit is blocked, the other side becomes just ordinary floor; here, make a lying girl block and put it on the right warp; then you can move back and forth across the left warp

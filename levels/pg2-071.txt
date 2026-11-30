@@ -28,3 +28,10 @@ a b c d e f            girl5
 q r s t u v w x        gay
 y z A                  male
 B                      car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴ブロックを使って床を消したらブルーの女の子ブロックを２×２にしてあげます。後は男の子ブロックをワープさせて北にある女の子ブロック、南、真ん中の順番で消しましょう。
+en:
+Use the gay tiles to erase floor, then make the blue girl blocks into 2×2s; after that, warp the boy blocks and clear the girl blocks in the north, then the south, then the middle

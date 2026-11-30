@@ -22,3 +22,10 @@ legend
 a b c d  girl3
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+玉は右に転がすよ。(穴に落ちた玉は床と同じ性質になります。)女の子ブロックは横2にします。左側の横2を男に触れないように、落とした玉の右側の穴に落としましょう。そこの穴のところで2×2の女の子を作ります。
+en:
+Roll the ball right (a ball fallen into a hole acts as floor); make the girl blocks horizontal twos; drop the left two into the hole right of the dropped ball without touching the boy; make the 2x2 at that hole

@@ -26,3 +26,10 @@ legend
 a b c d e  girl1
 m  male
 g h  gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上の女の子を左に滑らすと、左上の女の子と横2になるので、それを下に滑らせる。左下の女の子にぶつかって止まるので右に滑らす。また、女の子にぶつかったら下に滑らす。次に、一番上の女の子を下に滑らす。左下の女の子を右に滑らすと、横2が出来る。それを、右に滑らせればOK。これって、ヒントじゃないかも、答えかもぉ。(汗) この答えと違う解き方もあるから、やってみてね。
+en:
+Slide the top-right girl left: a horizontal two with the top-left girl; slide it down, it stops against the bottom-left girl; slide it right, and when it hits a girl, down; then the topmost girl down; the bottom-left girl right makes a horizontal two; slide that right and it's done; maybe not a hint but the answer (sweat); there is also a way different from this answer, try it

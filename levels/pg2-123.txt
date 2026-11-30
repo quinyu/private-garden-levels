@@ -32,3 +32,10 @@ e i l r                girl1
 f h o q                girl2
 g j k p                girl3
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子1コにつき、4のダブル。2コ目の男の子は、最上段しか動けないので穴の中と、その上での立体ダブルの4ケシになります。と、言うことは1回目は、最上段と、一列空けてその下でのダブルになります。
+en:
+Each boy clears a double of fours; the second boy can only move along the top row, so his is a three-dimensional double four-clear: one four in the hole and one on top of it; that means the first clear is a double on the top row and on the row one below the gap

@@ -16,3 +16,10 @@ legend
 a b f g  girl2
 c d  gay
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子を穴に落して、その上で4ケシ。4ブロックになるタイミングと、男の子に触れるタイミングが同時になるように。男の子と兄貴が、並ばない様に注意。
+en:
+Drop the boy into the hole and clear four on top of him; time it so the girls become a block of four at the same moment they touch the boy; take care that the boy and the 'aniki' (big brother: the gay tiles) don't end up side by side

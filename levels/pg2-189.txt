@@ -26,3 +26,10 @@ legend
 a g  girl2
 c d e f  ball
 b  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+横2の女の子を左下の玉の横まで移動させる。次に、右上の玉をワープに入れると、男が右に出れる様に橋を作れるでしょ。
+en:
+Move the horizontal-two girl to beside the bottom-left ball; next, if you put the top-right ball into the warp, you can make a bridge so that the man can get out to the right, won't you?

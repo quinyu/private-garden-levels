@@ -32,3 +32,10 @@ b c f g        girl3
 i j k l n o p  ball
 q              car
 m              male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ロスなく玉を床に変えるのがポイント。消す場所は、男の子を真下に降ろしてきた穴の広場、立体同時消しで。左上から移動させる際、くれぐれも2ブロックにくっつけてしまわないように注意しよう。
+en:
+The key is to turn the balls into floor without waste; the place to clear them is the open area of holes the boy reaches when you bring him straight down, with a three-dimensional simultaneous clear; when you move them from the top left, take great care not to let them stick together into 2-blocks

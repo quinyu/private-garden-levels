@@ -26,3 +26,10 @@ b c  girl3
 d  girl5
 e f  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは画面左側の女の子4ブロック周辺の同時消し。縦長ブロックと障害物をワープ穴に配置してワープゾーンを無効にしてしまおう。縦長は最後まで4ブロックにせずにおくのがポイント。
+en:
+The place to clear them is a simultaneous clear around the girls' 4-block on the left of the screen; place the upright block and an obstacle on the warp holes, and put the warp zone out of action; the key is to keep the upright block from becoming a 4-block until the very end

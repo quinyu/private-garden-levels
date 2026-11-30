@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 i j                    gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子を、男の子の所に運んでの4ケシ。一番上にいる女の子と兄貴を、真ん中の通路上で入れ替える事と、右下の女の子の隣に兄貴を落とすのがポイント。最後の所は、縦2で運び込もう。
+en:
+A four-clear made by carrying the girls to where the boy is; the key points: swap the topmost girl and big brother in the middle passage, and drop big brother next to the girl at the bottom right; for the last part, carry them in as an upright pair

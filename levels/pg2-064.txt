@@ -28,3 +28,10 @@ a b c    girl5
 k l      car
 m n      male
 p q      iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷玉を使って氷の道を長くしてあげましょう。そして女の子ブロックを上で固めて下から男の子ブロックを落として消しましょう。
+en:
+Use the ice balls to make the ice road longer; then pack the girl blocks together up top, and clear them by dropping the boy blocks in from below

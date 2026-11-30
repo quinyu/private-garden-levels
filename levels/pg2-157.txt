@@ -19,3 +19,10 @@ a b c d  girl2
 e f  girl3
 g h i  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+4ブロックの上に2ブロックの立体同時消し。消すポイントはど真ん中。一手動かすごとに穴になってしまうので、早めに4ブロックを穴の下で作って、そこを足場にしよう。
+en:
+A three-dimensional simultaneous clear, a 2-block on top of a 4-block; the place to clear them is right in the middle; every move turns the ground under the piece into a hole, so make the 4-block early, down in the holes, and use it as a foothold

@@ -23,3 +23,10 @@ a b c d  girl1
 h  male
 f  ball
 g  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男はすぐ右の穴に落として、その上で、女の子の2×2を作ればいいんだよ。右下の女の子は右に動かしてから、右上の女の子を下に移動させて、縦2にします。その縦2を←↑の順に動かしてから、左側の女の子も縦2にして移動させてね。
+en:
+Drop the boy into the hole right next to him and make the girls' 2×2 on top of him; move the bottom-right girl right, then the top-right girl down to make a vertical two; move that two ← then ↑, then make the left girls a vertical two too and move it over

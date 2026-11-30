@@ -26,3 +26,10 @@ legend
 a b c d  girl3
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、右下の玉はすぐ左の穴に落としましょう。女の子は、縦2を作ります。右の縦2は床の右端から割れた氷のトコに下半分を移動させて、右に滑らせると割れた氷の上を滑って、男に触れる前に穴に落ちるでしょ。残った1コは割れた氷の上を↓、→で床に止まるので、そこで↑に滑らせます。男に注意ね。
+en:
+First drop the bottom-right ball into the hole just left of it; make the girls vertical twos; move the right one from the floor's right end so its lower half is on the broken ice, slide it right: it slides over the broken ice and falls into a hole before touching the man; the remaining one goes ↓, → over the broken ice and stops on the floor, then slide it ↑; mind the man

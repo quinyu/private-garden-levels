@@ -26,3 +26,12 @@ legend
 a b  girl2
 m  male
 k l  car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男は上側の隙間から女の子のところに行くのが早いです。そのために女の子の所に移動を邪魔する障害物は上側の隙間に落とします。障害物は女の子をうまく使って運ぼう！
+男を隙間の上に持ってくるには、反時計回りぃ～！！
+en:
+The quickest way for the boy to reach the girls is through the upper gap; so drop the obstacles that block the way to the girls into the upper gap; use the girls cleverly to carry the obstacles!
+To get the boy above the gap: counter-clockwiiise~!!

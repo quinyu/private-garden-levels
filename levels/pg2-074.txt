@@ -34,3 +34,10 @@ j k l                  girl5
 m n o p q r s t u v    gay
 w x                    male
 y                      car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴で穴を掘って、穴の中で4ケシのダブルを2回。兄貴はちょうどしかいないので、兄貴の3ケシを使うと即罰ゲーム？とにかく、隣り合うブロックには細心の注意を払おう。なお、出すときにもちょっと注意。
+en:
+Dig holes with the gay tiles and clear four twice at once in them, two times; there are just enough gay tiles, so you use their triple clear, a punishment game for them?; mind the blocks that end up side by side; take a little care bringing them out

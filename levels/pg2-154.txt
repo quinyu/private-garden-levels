@@ -31,3 +31,10 @@ a c d  girl3
 b e f  girl5
 i j k  ball
 m      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは市松模様に並んだ女の子の島の真上4コマのところ。穴の中でペアブロックを作ってから玉を、男の子を利用して運び、右側の壁に張り付いている女の子ブロックを救出しよう。
+en:
+The place to clear them is the four cells directly above the island of girls laid out in a checkerboard pattern; after making a pair block inside the hole, carry the ball, using the boy, and rescue the girl block stuck to the right-hand wall

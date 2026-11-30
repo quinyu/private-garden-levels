@@ -26,3 +26,10 @@ legend
 a d f g                girl2
 b c e h                girl3
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右は縦2と横2のL字で、左はその上下反転形での複合ケシ。先に右の男の子を出さないと、手詰まりになるので注意。
+en:
+On the right, an L made of an upright pair and a lying pair; on the left, the same L turned upside down: compound clears; be careful: if you don't get the right boy out first, you'll be stuck

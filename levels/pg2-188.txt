@@ -27,3 +27,10 @@ c d  girl2
 e h  car
 a f g  iceball
 b  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、下側の左の玉を右へ転がします。次に左のパトカーを氷の床のすぐ左側で止めて、氷の玉を動かして真ん中に氷の通路を作ります。次に右のパトカーを一番上まで滑らして、左上の氷の玉を右へ転がしておけば男を下へ移動できる。
+en:
+First, roll the left ball of the lower side to the right; next, stop the left patrol car just to the left of the ice floor, and move the ice ball to make an ice passage in the middle; next, slide the right patrol car all the way to the top, and once you've rolled the top-left ice ball to the right, you can move the man down

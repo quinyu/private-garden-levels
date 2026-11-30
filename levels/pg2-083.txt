@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e f                    gay
 g                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+今度は男の子が上にあります。上で4ケシです。兄貴でバイパスを作ったら、男の子は逃がしておいて、2ブロックでの止めと、くっ付きの止めを利用して4ブロックを作りましょう。
+en:
+This time the boy is up on top, so the four-clear happens up there; once you've made a bypass with the gay tiles, get the boy out of the way, and build the four blocks using a two-block stopper and the stop from sticking together

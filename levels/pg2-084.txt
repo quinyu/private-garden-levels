@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e f g                  gay
 h                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右の穴の中で、落としておいた男の子の横に4ブロックを作って消します。右にある兄貴と女の子は上に落として、男の子は右に滑らせて落とします。1コのライン替え、縦2との入れ替えに左上の兄貴が大活躍。
+en:
+Down in the hole on the right, make four blocks beside the boy you dropped in earlier, and clear them; drop the gay tile and the girl on the right upwards into the holes, and slide the boy right so he drops in; the top-left gay tile does a lot of the work, moving a single onto another line and swapping places with an upright two

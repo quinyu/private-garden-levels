@@ -22,3 +22,10 @@ legend
 a b c d    girl2
 e f g h i  ball
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは真ん中の穴の中、ぎりぎり上の左壁寄り。左島に並んでいる玉を普通に並べただけだと届かないため、女の子横ブロックを作り、そこに反射させて一本道の通路を作ろう。
+en:
+The place to clear them is inside the hole in the middle, right at the top, against its left wall; just lining up the balls standing in a row on the left island the ordinary way won't reach, so make a lying girl block, bounce the balls off it, and build a single straight passage

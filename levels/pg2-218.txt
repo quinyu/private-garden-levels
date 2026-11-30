@@ -30,3 +30,10 @@ legend
 a b c d  girl3
 m  male
 k  car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子ブロックは左右とも、ひびの入った床の上で横2にします。左右の横2をパトカーに当てて、パトカーを上に滑らせて男を運んでくれば…… まあ、これでもOKですが、4消し(女の子を2×2にしてから消すこと)も出来るので、トライしてみてね。ちょっと難しいけどね。ウキョッ。
+en:
+Make the girls, left and right, horizontal twos on the cracked floor; hit both twos against the patrol car, slide the car up and bring the man over…; that works, but a 4-clear (a 2x2 first) is possible too, a little difficult

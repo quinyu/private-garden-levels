@@ -31,3 +31,10 @@ a b c d                girl2
 i j                    iceball
 k l n                  car
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+下の女の子を横2にして、そのまま上に持っていった穴の中で4ケシ。玉を、左と右、2回使うあたりがポイント。
+en:
+Make the bottom girls into a lying pair, carry it straight up, and do the four-clear in the hole; the key is using the balls twice, the left one and the right one

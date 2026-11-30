@@ -28,3 +28,10 @@ legend
 a b c d  girl2
 k        ball
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴の中で4ケシ。ワープで運べるのは1ブロックのみ。後は×2を作って、玉の橋で運んでやろう。
+en:
+Four cleared in the pit; only one block goes through the warp; make pairs for the rest and carry them over the ball's bridge

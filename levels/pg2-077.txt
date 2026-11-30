@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e f g h                iceball
 i                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の上で4ケシ。今度は、男の子の上に玉を上1つ置いておいて、女の子を止めないとダメ。最後にその玉で橋を作って、最後の女の子ブロックが、男の子の上に乗るのと、4ブロックになるのが同時になるように。
+en:
+The four-clear on top of the boy; this time you have to leave one ball sitting on top of the boy to stop the girls; at the end make a bridge with that ball, so that the last girl block climbing onto the boy and becoming four blocks happen at the same moment

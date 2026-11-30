@@ -23,3 +23,10 @@ pieces
 legend
 a b c d  girl2
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは画面中央、男の子ブロックの左右どちらかのスペース。床に穴をあけて4ブロックを作る。女の子は当然横ブロックにしておかないとだめ。滑る床上を、くっつけて止めるテクニックを使おう。
+en:
+Clear them in the centre of the screen, in the space left or right of the boy block; open a hole in the floor and make a four-block; the girls must of course be made lying pairs first; use the trick of stopping them on the slippery floor by sticking them together

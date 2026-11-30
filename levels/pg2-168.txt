@@ -28,3 +28,10 @@ e f g h  girl2
 i j l n  iceball
 k  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ポイントは4つの氷玉を左右にのびた氷床（上下2本とも）の右端、左端の穴に落とすこと。それができれば、女の子縦ブロックができるので、後は好きなところで同時消しをしよう。
+en:
+The key is to drop the four ice balls into the holes at the right and left ends of the ice floors stretching left to right (both of them, top and bottom); once that's done, the girls can make upright blocks, and then make a simultaneous clear wherever you like

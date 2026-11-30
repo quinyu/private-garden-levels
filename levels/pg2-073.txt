@@ -31,3 +31,10 @@ a b c d                girl2
 e f                    gay
 g h                    iceball
 i                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子を左下の穴に落として4ケシ。女の子は横2から4にします。男の子を落とすために下げた玉を上げて、最初の横2を中央で作るのがポイント。
+en:
+Drop the boy into the hole at the bottom left and clear four at once; the girls go from a lying pair to four; the key is to move back up the ball you moved down to drop the boy, and to make the first lying pair in the centre

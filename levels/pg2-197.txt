@@ -28,3 +28,10 @@ d  male
 e f  iceball
 g h  ball
 i  gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男を右側のワープから入れると、左のワープから上へ滑って穴に落ちるので、その右の穴の中に女の子の2×2を作ればOKっす。もちろん、男を落とすより先に、2×2を作るんだよ。
+en:
+Send the boy in through the right-hand warp: he comes out of the left warp, slides up and falls into the hole, so make the girls' 2×2 in the hole to the right of it; of course make the 2×2 before dropping the boy

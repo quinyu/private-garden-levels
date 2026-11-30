@@ -26,3 +26,10 @@ legend
 a b      girl2
 c d e    iceball
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左右の氷玉をそれぞれ、↓と↑に落とします。左の女の子を左のワープの隣に移動させたらば、右の女の子を右のワープから、左にワープさせます。
+en:
+Drop the left and right ice balls, down and up respectively; once you've moved the left girl next to the left warp, warp the right girl from the right warp, to the left

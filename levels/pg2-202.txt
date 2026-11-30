@@ -21,3 +21,10 @@ a  girl5
 b  girl2
 c d  gay
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴ブロックは、兄貴同士くっつくと消えて床に穴が開くんです。その性質を利用して女の子ブロックに隣接したとこに、落ちる所を作ればOKっすね。
+en:
+When the brother blocks touch each other they vanish and open holes in the floor; use that to make a place to fall right next to the girl blocks

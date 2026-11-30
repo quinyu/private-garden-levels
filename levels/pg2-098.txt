@@ -29,3 +29,10 @@ a b c d                girl2
 e f g h                girl3
 i j                    gay
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右は右、左は左で、それぞれワープの上で4ケシ。2ブロックはワープの上で止まる事を、上手に利用しましょう。
+en:
+Right with right, left with left: a four-clear on top of each warp; make good use of the fact that a two-block piece stops on top of a warp

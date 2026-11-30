@@ -27,3 +27,10 @@ i j                    girl1
 k l                    girl5
 p q                    gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+中央の＋の左下で4、その左に兄貴で縦に穴を掘って、縦2の立体縦ずらし。その左に4で、男の子を上から流し込んで、いっぺんに消します。
+en:
+A four at the lower left of the central '+'; to its left, dig a vertical hole with the big brothers (the gay tiles) and stack an upright pair in it, offset vertically, in three dimensions; to the left of that, another four; then slide the boy in from above and clear everything at once

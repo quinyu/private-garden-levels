@@ -26,3 +26,10 @@ legend
 b c e f  girl1
 d  girl2
 a  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右側と左側の女の子ブロックは縦2にします。それから右側の縦2を中央の女の子の右にくっつけます。左の縦2は、↑、→の順に移動させ、右の女の子を↑に移動すれば、２×２になるでしょ。
+en:
+Make the girl blocks on the right side and on the left side into vertical twos; then put the right vertical two against the right of the girl in the centre; move the left vertical two ↑, then →, and if you move the right girl ↑, it'll make a 2×2, won't it?

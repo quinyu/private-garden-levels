@@ -28,3 +28,10 @@ legend
 p b e    girl2
 a c d f  girl3
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上に全部運んで4ケシのダブル。全部バラで運ぶように心がけましょう。はじめからある縦2で上手く止めたり位置決めしたり‥。くっ付くと止まる事も上手に利用しましょう。
+en:
+Carry everything to the top right for a double four-clear; try to carry them all over as singles; use the vertical two that's there from the start to stop them neatly and set their positions; and make good use of a girl stopping when she sticks to another

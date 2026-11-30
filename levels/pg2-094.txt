@@ -19,3 +19,10 @@ a b c d                girl2
 e f g h                girl3
 i j k l                gay
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左は左、右は右で、横2の立体ダブルケシ。
+en:
+Left on the left, right on the right: a three-dimensional double clear with lying pairs

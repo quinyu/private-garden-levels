@@ -33,3 +33,10 @@ g                      girl2
 h                      girl3
 j                      girl5
 k                      girl1
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+4人の男の子をそれぞれ乗せて消します。上の2つを消すために、上の壁の隙間に、動くブロックを入れる必要が・・。男の子ブロックを一旦最上段まで運びましょう。
+en:
+Clear them by putting each of the four boys on top of one; to clear the upper two, you need to put a movable block into the gap in the upper wall...; carry the boy blocks up to the top row first

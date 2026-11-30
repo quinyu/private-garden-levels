@@ -28,3 +28,10 @@ b c d e  girl2
 f g h i j k l  car
 m  male
 n o p q r s t u v w x y z A B C D E F G H I J K L M N P Q  gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴の海に男の子が通れる通路を作る。左島上の3個の兄貴を、跳び箱で橋を作りながら効率よく運び、落とし、消滅させよう。最終的に同時消しになるため、上もしくは下寄りに橋を作った方がよい。
+en:
+Make a passage through the sea of aniki (the gay tiles) that the boy can get through; carry the three aniki on the left island efficiently while building a bridge with the vaulting boxes, drop them in and make them vanish; since it ends in a simultaneous clear, it's better to build the bridge toward the top or the bottom

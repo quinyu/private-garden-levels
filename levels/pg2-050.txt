@@ -31,3 +31,10 @@ a b c d  girl5
 e f g h  girl2
 k        car
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴の中でダブルの4ケシ。左の3ブロックを、入れる順番さえ間違えなければ、さほど難しくない筈。
+en:
+A double four-clear in the pit; as long as you put the three blocks on the left in, in the right order, it shouldn't be that hard

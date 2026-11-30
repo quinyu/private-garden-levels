@@ -31,3 +31,10 @@ a b c d e f g  iceball
 h i j k  girl2
 l n  girl5
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子は移動できそうにないので、なるべく女の子を男の子に近づけるようにして配置しよう。上方ぽつんと1個ある玉に、他の玉を反射させて下に落とすを繰り返す。滑るので注意。
+en:
+The boy doesn't look as if he can move, so place the girls as close to him as you can; bounce the other balls off the one ball sitting alone at the top and drop them down, again and again; mind the slipping

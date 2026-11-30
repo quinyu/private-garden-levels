@@ -31,3 +31,10 @@ i  girl2
 h  male
 a r t u  ball
 b c d e f g j k l m n o p q s  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子は右寄せで下に落し、その隣に男の子を落して消します。道は下回りが正解。玉は全部使わないと届きません。男の子はストッパーにして、曲がり角は滑らない床にして、最後に運びます。男の子と玉の最後の入れ替えがミソ。
+en:
+Bring the girl over to the right and drop her into a pit, then drop the boy in beside her to clear her; the way round the bottom is the right road; you won't get there unless you use every ball; use the boy as a stopper, make the corners non-slippery floor, and bring him over last; the trick is the last swap of the boy and a ball

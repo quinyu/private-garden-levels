@@ -23,3 +23,10 @@ a c e g                girl1
 b d f h                girl2
 i j                    gay
 k l                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+フツーの床の一番右端と、その左斜め上でのダブルの4ケシ。まず、左の氷の上で、上手に縦2を作りましょう。それをケシポイントに運びます。男の子1コは、兄貴の穴塞ぎと、男の子を止めるのに犠牲となってもらいます。
+en:
+A double four-clear, at the right-hand end of the ordinary floor and diagonally up and to the left of it; first, make an upright two neatly on the ice on the left, and carry it to the clearing point; one of the boys is sacrificed: he plugs the gay tiles' hole and stops the other boy

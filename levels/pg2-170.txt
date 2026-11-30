@@ -24,3 +24,10 @@ legend
 a b c d e f  girl2
 g h i j k l n p  iceball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の隣に玉を4コ入れて、その隣の穴の中で横2、その上1コずらしで4の立体複合ケシ。玉4コはそのまま穴に流し込み、残りの4コは、横2で止めて、右から穴へ。横2は1コずらしで止める所がポイント。
+en:
+Put four balls in next to the boy, and in the hole next to them a lying two with another lying two on top shifted by one: a three-dimensional compound clear of four; four balls just roll straight into the hole, the other four are stopped by a lying two and go into the hole from the right; the key is stopping the lying two shifted by one

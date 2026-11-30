@@ -25,3 +25,10 @@ pieces
 legend
 a b  girl2
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ノーヒントです。割れる床を使ってこんな事もできるゾー。と、スタッフが遊んでしまった面。開発の雰囲気をお届けします。
+en:
+No hint: 'look what you can do with breaking floor!', a level the staff made for fun; a taste of how things were during development

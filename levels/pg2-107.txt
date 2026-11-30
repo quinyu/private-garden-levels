@@ -28,3 +28,10 @@ legend
 a b c d                girl3
 e f g h                girl2
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左右とも4ブロックがはまる穴の中で4ケシ。右の穴は横2を2コ、左は1コ横2で埋め込みます。左は1コ空いた状態で、最後の横2を止めるのに1コ1横2にしておきます。その1コを止めるために、もう片方の横2が必要…
+en:
+On both the left and the right, a four-clear inside a hole that four blocks fit into; the right hole filled with two lying pairs, the left with a single and a lying pair; the left kept with one cell empty: to stop the last lying pair it is set up as a single and a lying pair; to stop that single, the other lying pair is needed…

@@ -22,3 +22,10 @@ legend
 a b c d  girl2
 e f g h i j k l  iceball
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子ブロックは動かさずに、女の子を集めて4ケシ。女の子は、左の2コでタテ2、右の2コは最後に4に。
+en:
+Without moving the boy block, gather the girls and make a four-clear; as for the girls, make an upright two with the two on the left; the two on the right make it four at the end

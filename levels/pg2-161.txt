@@ -31,3 +31,10 @@ a b c d  car
 e f g h  girl2
 i j k l  girl3
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子ブロックの下のスペースで4ブロック2個の同時消し。画面上方のパトカーを下につれてくるためには、男の子をワープさせて逃がし、縦長の女の子ブロックでうまく氷床をコントロールしよう。
+en:
+Clear two four-blocks at once in the space below the boy block; to bring the patrol cars at the top down, warp the boy away, and use an upright girl block to control the ice floor well

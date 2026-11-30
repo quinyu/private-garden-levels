@@ -22,3 +22,10 @@ legend
 a b c d  girl3
 e f g h i j  iceball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子は「右側2個と左側2個」と考え、その間の穴2コマを氷玉で埋めるようにする。縦（もしくは横）にしてしまえば楽勝。左上と右下の女の子を大きく動かすのがポイント。
+en:
+Think of the girls as two on the right and two on the left, and fill the two pit cells between them with ice balls; once you've made them upright (or lying) it's an easy win; the key is to move the top-left and bottom-right girls a long way

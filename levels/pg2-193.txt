@@ -26,3 +26,10 @@ legend
 a b e g  girl2
 c d  car
 f  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは、先に男ブロックを穴に落として、女の子を後からくっ付けて消します。まず、男は←↑で左上に落とします。落とした左側で2×2を作ります。次に、下の女の子は横2にします。右上の女の子は、ワープを上から通して左上の女の子とくっ付けるんですが、左のワープから出た女の子は、下へ滑ってしまいます。左上に持って行くには、右下のワープを横2の女の子で塞げばOK。
+en:
+The key: drop the boy block into a hole first and bring the girls to him afterwards; first drop the boy into the top left with ←↑; make the 2×2 on the left of where you dropped him; next make the bottom girls a horizontal two; the top-right girl goes through the warp from above to join the top-left girl, but a girl coming out of the left warp slides on down; to get her to the top left, block the bottom-right warp with the horizontal two

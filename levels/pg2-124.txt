@@ -32,3 +32,10 @@ e f g h                girl2
 k l q s                girl1
 p r t u                girl5
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷床側で4のダブル。反対側で、やっぱり4のダブル。氷床側は、男の子が行けるポイントが限られているので、4を組む位置に注意。ワープを含めて、ワープを右上にした4と、その1コずらし右上で4がオススメ。
+en:
+A double of fours on the ice side; on the other side, again a double of fours; on the ice side the places the boy can reach are few, so be careful where you build the fours; counting the warp in, I recommend a four with the warp as its top-right cell, and another four one cell further up and to the right

@@ -26,3 +26,10 @@ legend
 a b c d  girl1
 e f g h  girl5
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左から右へ運ぶのが基本。でも、全部バラで運べるほど床は硬くない。と、言うことで、黄色の女の子は横2の状態で運びましょう。あとは、どこで消すかがポイント。自らの手で、あらかじめ・・○×△□・・
+en:
+Carry them from left to right; the floor won't bear them all one by one, so carry the yellow girls as a lying pair; then the point is where to clear them; with your own hands, beforehand...

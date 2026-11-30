@@ -30,3 +30,10 @@ legend
 a b d e  girl2
 c  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは「H」字の右側中央あたり。左側の女の子は横ブロックにしてから中央通路を通す。クリアすると、すべての床が抜ける事になる。
+en:
+The place to clear is around the middle of the right side of the H; make the left girls a lying block before taking them through the central passage; when you clear it, every floor cell will have broken through

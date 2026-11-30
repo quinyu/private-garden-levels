@@ -22,3 +22,10 @@ legend
 a b c d                girl2
 e f g h                girl3
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+全部左に運んで、穴の中でダブルの4ケシ。男の子以外、全部運ぶまでは、くっ付けたり、穴に入れたりしないのがミソ。最後の女の子1コをワープさせるのに、一旦、右に戻したりもするのだ。
+en:
+Carry everything to the left and make a double four-clear in the hole; the trick: until everything but the boy is carried over, don't stick anything together or put anything into a hole; to warp the last single girl you even move her back to the right once

@@ -21,3 +21,10 @@ pieces
 legend
 a b c d  girl2
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の左隣で穴の中に4を作って消します。女の子は横2にして吉。右の2コで作った横2で、ぱりぱりと穴を空けましょう。4になるタイミングと、男の子に隣接するタイミングが同時になるように注意。
+en:
+Make a four in the hole just left of the boy and clear it; the girls are best made into horizontal twos; crack a hole open with the horizontal two made from the two on the right; take care that the moment they become a four and the moment they come next to the boy are the same

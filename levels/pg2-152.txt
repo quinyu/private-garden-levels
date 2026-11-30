@@ -29,3 +29,10 @@ a e g j    girl2
 b d h i    girl3
 c f        car
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは右下の広場、同時消し。左上の女の子群は、一つは上の通路を、残り3個は下の通路で移動。ただし、最後に移動させる女の子ブロックは、同じ模様にし、通路内で横ブロックにくっつけて移動しなければいけない。
+en:
+The place to clear them: the open area at the bottom right, a simultaneous clear; of the group of girls at the top left, one goes by the upper passage and the other three by the lower passage; however, the girl blocks moved last must be put in the same pattern, and inside the passage you have to stick them into a horizontal block and move them that way

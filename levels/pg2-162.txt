@@ -29,3 +29,10 @@ a b c d  ball
 e f  girl1
 g h i j  girl2
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは男の子ブロックの上の玉の、左右にある4コマ分のスペースで同時消し。左右の女の子ブロックは横ブロックにしなければいけないので、玉を動かす前に左右の通常床に移動しておこう。
+en:
+Clear them all at once in the four-cell spaces left and right of the ball above the boy block; the left and right girl blocks have to be made lying pairs, so move them onto the ordinary floor on the left and right before you move the balls

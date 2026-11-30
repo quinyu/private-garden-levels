@@ -24,3 +24,10 @@ legend
 a b c d                girl2
 e f g h                girl3
 i j k                  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子ブロックは、左上の3×3の中から出さずに、穴の中とその上で、4ブロックの立体ケシのパターンが作れます。男の子2コはダミーでした・・
+en:
+Without taking the girl blocks out of the 3x3 at the top left, you can make the pattern of three-dimensional four-block clears, in the hole and on top of it; two of the boys are decoys ...

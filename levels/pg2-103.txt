@@ -22,3 +22,10 @@ legend
 a b c d                girl2
 i                      iceball
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+埋まっている男の子の周囲の氷を割って、穴の中で4ケシ。4ブロックになるのと、男の子に隣接するのが同時になるように注意すれば可。いろんなケシ方があるけど、玉は使わなくても出来るハズ。
+en:
+Break the ice around the buried boy and do a four-clear in the hole; take care that the four become a block at the same moment they touch the boy; there are many ways to clear them, but it should be doable without the ball

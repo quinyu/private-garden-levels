@@ -30,3 +30,10 @@ legend
 a b c d e f g                  girl2
 h i j k l n o p q r s t u v    gay
 x y z                          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+各部分でそれぞれに処理しよう。注意点は兄貴を同時に、残さず消してしまう事と、兄貴を消すと穴になることを忘れないこと。左の縦長の島は、上方で4ブロック消しができる。
+en:
+Deal with each part separately; the points to watch: clear the aniki (the gay tiles) all at the same time, leaving none behind, and don't forget that clearing them leaves holes; on the tall island on the left, a four-block clear can be made near the top

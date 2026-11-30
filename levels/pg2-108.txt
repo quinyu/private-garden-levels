@@ -28,3 +28,10 @@ legend
 a b c d                girl3
 e f g h                girl2
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+下は下、上は上で男の子の上でそれぞれ4ケシ。4ブロックになるのと男の子に乗るタイミングが、同時になる事だけ気を付ければOK。
+en:
+The bottom ones at the bottom, the top ones at the top: each a four-clear on top of a boy; just take care that becoming a four-block and getting onto the boy happen at the same time

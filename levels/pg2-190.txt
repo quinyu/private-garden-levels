@@ -30,3 +30,10 @@ legend
 b d f  girl2
 a c  car
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+障害物の使い方がポイント。右下の障害物は左上のワープ（氷の通路の左のトコ）に入れて、それから女の子に挟まれてる障害物を、上に滑らせればOK。
+en:
+How you use the obstacles is the key: put the bottom-right obstacle into the top-left warp (the spot at the left end of the ice passage), then slide the obstacle sandwiched between the girls upwards, and that's it

@@ -28,3 +28,10 @@ legend
 a b f    girl2
 c d e g  girl3
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子ブロックは4個と3個。左サイドでくっつけてしまわないように一つずつ右側へワープさせよう。最初に4ブロックをワープ出口で完成させてしまえば、その上を移動できるので簡単。
+en:
+The girl blocks are four and three; warp them over to the right side one at a time, so that they don't stick together on the left side; if you first complete the four-block at the warp exit, you can move across on top of it, which makes it easy

@@ -31,3 +31,10 @@ k  girl3
 a c  iceball
 b d  ball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since; the English translated after pg3-071 (the row had only a summary)
+ja:
+まず男を右下のワープから右。上の玉を溝に。溝に落ちた床の上に男。下の玉を左へ。（ワープを通過左上へ）男を下方2マス。上の玉をワープへ。男をワープの右の氷の右に。左上の玉2個をワープへ。灰色玉はワープの上。氷玉を上の溝へ。灰色玉を右へ。左上の玉をワープへ。灰色玉はワープの上。氷玉を上の溝へ。男を右に1マス。灰色の玉を右上に落とす。
+en:
+First, the man from the bottom-right warp, to the right. The upper ball into the ditch. The man onto the floor fallen into the ditch. The lower ball to the left (through the warp, to the upper left). The man two cells down. The upper ball into the warp. The man to the right of the ice right of the warp. The two balls at the upper left into the warp. The grey ball onto the warp. The ice ball into the upper ditch. The grey ball to the right. The upper-left ball into the warp. The grey ball onto the warp. The ice ball into the upper ditch. The man one cell right. Drop the grey ball to the upper right.

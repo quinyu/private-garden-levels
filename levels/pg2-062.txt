@@ -29,3 +29,10 @@ a b c d  girl2
 e f g h  car
 i j k l  gay
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+作っといて言うのも何だが、難解面になってしまった・・。全部のブロックはワープを使って、左のシマから真ん中に渡します。上側のパトカーは、作業中は全部使い、最後に兄貴と入れ替えるのがミソ。
+en:
+I made it myself, so I shouldn't say so, but it turned out a hard level...; every block is carried from the left island to the middle using the warp; use all the police cars at the top while you work, and the key is to swap them with the 'aniki' at the end

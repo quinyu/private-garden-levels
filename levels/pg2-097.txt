@@ -32,3 +32,10 @@ e f g h                girl3
 i j                    gay
 k l n p                car
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左、もしくは右の下の穴の上に、横2の穴を空けて、下4上4の立体ダブルケシ。縦2を2コ出した後、次の縦2は出口下で止めておいて、動かせるブロックを1コ運んで来て、中に入れておきましょう。そして兄貴の出番。
+en:
+Above the hole at the bottom left or right, open a hole two wide, and make a three-dimensional double clear, four below, four above; after bringing out two upright pairs, stop the next upright pair under the exit, then bring one movable block over and put it inside; then it's big brother's (the gay tiles') turn

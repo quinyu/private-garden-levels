@@ -31,3 +31,10 @@ a b c d    girl2
 m          male
 e f g h i  gay
 j k l      iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープの下の穴の中で4ケシ。玉で橋を作るのだが、最後に男の子が通ることを考えると、ワープの出口を塞いでおく必要が有ります。
+en:
+A four-clear in the pit below the warp; you make a bridge with the balls, but since the boy passes last, the warp's exit must be blocked

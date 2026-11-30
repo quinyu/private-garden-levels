@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e                      girl3
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+緑の女の子を、そのまま上げて穴に落としたところに男の子を乗せたとき全てが消せるよう4ブロックを配置する複合ケシ。真ん中2コで縦2を作って、一番下の女の子を運んでくるのに使いましょう。
+en:
+A compound clear: place the four blocks so that, when you raise the green girl straight up, drop her into the hole and put the boy on her, everything is cleared; make an upright pair of the middle two and use it to bring the bottom girl over

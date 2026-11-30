@@ -26,3 +26,12 @@ k  girl5
 g h  gay
 m  male
 p q r  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴は穴の中の横2の上の列で消します。そうすると、穴の中の横2と2×2の女の子を作れるスペースが出来るでしょ。次に右の女の子をストッパーにして、玉をひとつだけワープの右から入れます。
+玉が氷の床になったところに、左上の女の子を置いておきます。あとは、ストッパーになった女の子と男をワープの右から入れてね。ワープを出たところで、女の子を横2にして、穴の中の横2と2×2を
+つくってね。
+en:
+Clear the aniki in the row above the horizontal two in the hole, a space to make a 2x2 with it; with the right girl as a stopper, put one ball into the warp from its right; place the top-left girl where the ball has become ice floor; put the stopper girl and the boy into the warp from its right; out of it, make the girl a horizontal two and a 2x2 with the one in the hole

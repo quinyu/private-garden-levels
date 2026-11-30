@@ -22,3 +22,10 @@ legend
 a b c d                girl2
 h i j                  gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷に埋まっている男の子の左下に穴を掘って、穴の中で4、男の子を乗せましょう。兄貴が必要数しかないので、3コケシの必要があります。作業は真ん中2コの女の子で縦2を作って吉。
+en:
+Dig a hole down-left of the boy buried in the ice, make the four in the hole and get the boy on top; there are only as many big brothers as needed, so you'll have to clear three at once; it works best to start by making an upright pair of the two middle girls

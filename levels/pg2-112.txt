@@ -28,3 +28,10 @@ b d j l                girl2
 c h k q                girl3
 f g i o                girl5
 M N P                  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子が4人、男の子が3コ。ダブル以上で消せば、問題ナシ。基本的に、右のブロックを横2で左に運んでこよう。ひとりは穴の中で消すことになるかも。
+en:
+Four girls, three boys; clear in doubles or better and there's no problem; basically, bring the right-hand blocks over to the left as lying pairs; one of them may end up being cleared inside a hole

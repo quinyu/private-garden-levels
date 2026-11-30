@@ -20,3 +20,10 @@ legend
 a b c d  girl2
 e  male
 f  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+だーいヒントぉー！！女の子ブロックは、穴に落として並べるのがポイント。あとは、男ブロックをうまく運んでね。
+en:
+A biiig hiiint!! the key is to drop the girl blocks into the holes and line them up; then carry the boy block over skilfully

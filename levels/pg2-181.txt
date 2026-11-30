@@ -21,3 +21,10 @@ b c  girl2
 a  iceball
 d  ball
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子は穴に落として、2×2を作ろう。右側の玉も男ブロックを女の子のところに運べるように落とそう。ちなみに、氷の玉は穴に落ちると氷の床になって、石の玉は穴に落ちると普通の床になるんだよ。
+en:
+Drop the girls into the hole and make a 2×2; drop the balls on the right too, so that you can carry the boy block over to the girls; by the way, an ice ball that falls into a hole becomes ice floor, and a stone ball becomes ordinary floor

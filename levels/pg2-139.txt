@@ -27,3 +27,10 @@ a d j k  girl2
 b c i l  girl1
 e g h    car
 f        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左側の女の子を右側に移動。その際、縦ブロックにする方が、圧倒的に移動させやすい。真ん中を通る氷の床の上か下に4ブロックを作り、それを足がかりに、その上でずらして4ブロック、同時消しのパターン。
+en:
+Move the girls on the left over to the right; making them into upright blocks makes them far easier to move; make a four above or below the ice floor that runs through the middle, use it as a foothold, and on top of it make another four, shifted; both cleared at once

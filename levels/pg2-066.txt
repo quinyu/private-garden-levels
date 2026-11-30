@@ -30,3 +30,10 @@ legend
 a b c d  girl2
 e f g h i j k l n o p  iceball
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+真ん中上の女の子の左上で4ケシ。左下の女の子は、下を回して持って行きます。縦2を作って、橋のパーツを節約するのがミソ。
+en:
+The four-clear is up and to the left of the girl at the top middle; the girl at the bottom left is brought round by way of the bottom; the key is to make an upright two, so you save on bridge parts

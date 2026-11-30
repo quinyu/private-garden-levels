@@ -21,3 +21,10 @@ pieces
 legend
 a b c d  girl2
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上の女の子を左(ワープの右の床)へ移動させます。次に、左下の女の子を左上の女の子の下から上にワープ。くっついて横2の女の子ができます。この状態で、左上の女の子を右に滑らせてから……もう、簡単ですね。
+en:
+Move the top-right girl left, onto the floor right of the warp; next, warp the bottom-left girl from the bottom up, under the top-left girl; she sticks and you get a horizontal two; in this state slide the top-left girl to the right, and then… it's easy

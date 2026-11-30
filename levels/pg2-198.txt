@@ -30,3 +30,10 @@ legend
 a b c  girl2
 d  male
 e f g h  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、玉を1個、氷の通路を移動させて、右に落とします。玉は床になるので、次は、横2にした女の子を右へ移動させて、残りの玉もつめて行きます。全部つめたら、一番左の玉は残しておいて、玉2個を上へ持って行く。後は女の子を通せば… 道は見えましたか？
+en:
+First roll one ball along the ice passage and drop it on the right; the ball becomes floor, so next move the girls, made a horizontal two, to the right and pack the other balls in too; once all are packed, leave the leftmost ball and take two balls up; then just let the girls through… can you see the way?

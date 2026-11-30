@@ -25,3 +25,11 @@ pieces
 legend
 a b c d  girl3
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右の女の子は縦2にします。そこから縦2を左に運びます。（ワープは縦や横に長いブロックは入れないんだよ。）更に滑らせて穴に落としましょう。その穴のトコで、２×２を作ればOK。
+左の女の子もワープで右に運んで、あとはさっきと同じ手順で運んでね。
+en:
+Make the right girls a vertical two and carry it left (warps don't take long blocks, upright or lying); slide it on and drop it into a hole; make the 2x2 at that hole; carry the left girls to the right through the warp too, then the same way

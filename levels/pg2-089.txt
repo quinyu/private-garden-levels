@@ -19,3 +19,10 @@ a b c d                girl2
 e f g h                girl3
 i j k l                gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷の左から2列目最上段に2×2の穴を空けて、そこでダブルの立体4ケシ。男の子は左上の隅にどかしておいて、残りで上手に運びましょう。
+en:
+Open a 2x2 hole at the top of the second column from the left of the ice, and do a double three-dimensional four-clear there; move the boy aside into the top-left corner, and carry the rest there skilfully

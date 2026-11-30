@@ -29,3 +29,10 @@ e f g h                girl2
 a b c d                girl3
 i                      male
 j k l m n o p q        car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左のワープ周辺の穴の中と、その上で、立体ダブルの4ケシ。ぜーんぶ左に運んでしまって吉。2ブロックでワープを塞いでおいて、その隙に右のワープを動かせるブロックで塞ぐあたりがミソ。
+en:
+A three-dimensional double four-clear, down in the holes round the left warp and on top of them; best to carry everything over to the left; the trick is to block the warp with a two-block piece and, while it's blocked, block the right warp with a movable block

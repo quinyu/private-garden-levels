@@ -23,3 +23,10 @@ a c d e  girl2
 b  ball
 f  iceball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは、左側の穴の中です。そこで、2×2を作って消す。まず、左側の女の子は、穴に落としましょう。それから石の玉を左へ転がして穴に落とします。右側は、氷の玉を右に転がして、穴に落とします。後は、男と女の子をワープを使って、左側に運ぶだけ。
+en:
+The place to clear is inside the hole on the left: make a 2×2 there and clear it; first drop the left girls into the hole, then roll the stone ball left into a hole; on the right, roll the ice ball right into a hole; after that just carry the man and the girl to the left side with the warp

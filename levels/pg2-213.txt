@@ -16,3 +16,10 @@ legend
 a b c d  girl1
 e  girl5
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープの左側の女の子3つは全部ワープに入れます。すると、右のワープの上で女の子が横2になるでしょ？この状態だと左のワープは床と同じ性質になってるんですが。そこで、ワープ右の女の子2個をワープの左側に持っていき、右のワープの上の女の子を退かせば残りの2個も、右のワープの所に行くでしょ。男を移動させるのも同じようにワープの左側に運んでからワープに入れてね。
+en:
+Put all three girls left of the warp into it; they become a horizontal two on the right warp, and then the left warp is just floor; bring the two girls right of the warp to its left side, move the girls off the right warp, and the other two go through too; the boy likewise, carried to the warp's left side and then sent in

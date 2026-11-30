@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e f g h                ball
 i                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+と、言うわけでこれはノーヒントでやってみよう。
+en:
+And so, let's try this one without a hint

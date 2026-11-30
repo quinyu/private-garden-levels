@@ -30,3 +30,10 @@ legend
 a b k l  girl2
 c d e g h i j  car
 f  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは男の子がいる島。四隅に広がっている女の子を左右で、上下にくっつけ縦ブロック2つにし、障害物に反射させるように真ん中の島に導き入れよう。男の子を障害物を使って逃がしておく事を忘れずに。
+en:
+The place to clear them is the island where the boy is; take the girls spread out in the four corners and, on the left and on the right, join them top to bottom into two upright blocks, then guide those into the middle island as if bouncing them off the obstacles; don't forget to use the obstacles to get the boy out of the way first

@@ -22,3 +22,10 @@ legend
 a b                    girl2
 i j k l                gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+埋まっている男の子の隣に、兄貴で4穴掘って4ケシ。4ブロックになるのと、男の子に隣接するのが同時になるためには、男の子と1列ズレたラインから穴を掘って吉。
+en:
+Next to the buried boy, dig four holes with big brother and do a four-clear; for the four to become a block at the same moment they touch the boy, dig the holes from a line one column off from the boy

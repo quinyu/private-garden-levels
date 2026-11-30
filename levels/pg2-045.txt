@@ -16,3 +16,10 @@ legend
 a b c              girl2
 g h i j k l n o p  gay
 m                  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右での縦2階段ケシ。いったん女の子を外に出して、縦2の横に、縦に穴を掘ろう。兄貴の数が奇数なので、最後は兄貴ごと消すことになります。
+en:
+A vertical-pair staircase clear on the right; first take a girl out, then dig a hole vertically beside the vertical pair; the gay tiles are odd in number, so the last clear takes one along

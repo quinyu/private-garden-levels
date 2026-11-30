@@ -30,3 +30,10 @@ legend
 a b c d  girl3
 e f g    girl2
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴を使った立体複合ケシ。下から持っていったブロックに、上にあるブロックをくっ付けて持ってくるのが基本。一番右のラインは持ってこれないので、最後に残ったブロックは、左2ラインに止めるのがポイント。
+en:
+A three-dimensional combined clear using the pits; take a block up from below, stick the one up there onto it and bring them down; the rightmost lane can't bring them down, so stop the last block in the left two lanes

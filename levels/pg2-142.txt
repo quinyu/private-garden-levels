@@ -32,3 +32,10 @@ b g l q  girl2
 a i j r  girl3
 d e n o  girl5
 h k  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+四方向に広がった部屋の左右で4ブロック2個の同時消し。滑る床に注意しながらワープ穴を上下左右から使う。男の子ブロックを移動してしまうと、部屋同士の通路ができるので、動かしやすくなるぞ。
+en:
+In the rooms spreading out in four directions, clear two blocks of four at once, on the left and on the right; use the warp holes from above, below, left and right, minding the slippery floor; once you move the boy blocks, passages open up between the rooms, so things get easier to move

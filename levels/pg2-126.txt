@@ -33,3 +33,10 @@ k n      girl2
 p q      girl3
 m r      male
 s t u v  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+それぞれ男の子の横の穴の中と、その上で半コずらしの4ケシダブル。玉で橋を架けて、右へ左へ、上へ下への大忙し。女の子は縦2で作業して吉。
+en:
+For each boy, a double four-clear, in the hole beside him and on top of it, offset by half a block; build bridges with the balls, and it's a mad rush right and left, up and down; the girls are best worked as vertical twos

@@ -31,3 +31,12 @@ a b c d  girl3
 g h i j k  gay
 m  male
 p q r s  car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子は縦2にして、横に並んでる兄貴の上の穴の中で２×２を作ります。左上のパトカーは右へ移動させ、兄貴の隣の穴に落としましょう。右上で男をワープの上側から入れられるように、
+一番左下のパトカーも使います。ワープを通して右上に運んできましょう。男を移動させる時、通路に埋まってる兄貴が邪魔をしてます。右の兄貴で対処して、兄貴の上のパトカーで通路を作りましょう。
+後は、男を運ぶだけ。
+en:
+Make the girls vertical twos and a 2x2 in the hole above the aniki side by side; move the top-left car right and drop it into the hole next to the aniki; so that the boy can enter the warp from its upper side at the top right, use the bottom-left car too, through the warp to the top right; the aniki buried in the passage is in the boy's way: deal with it using the right aniki and make a passage with the car above it; then just carry the boy

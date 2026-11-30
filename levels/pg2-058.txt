@@ -24,3 +24,10 @@ legend
 a b d e  girl2
 c f      car
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷の上で4ケシ。上のブロックは全部ワープで運びます。これは簡単だね。
+en:
+A four-clear on the ice; the blocks at the top are all carried over by warp; this one's easy

@@ -21,3 +21,10 @@ a b c d                girl2
 e f g h                girl3
 i j k l m n o p        iceball
 q                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右の女の子が溜まっているエリアで、穴を空けてダブルの立体4ケシ。男の子を運んでくるためには、中央のラインに止めなくてはなりません。一番左の玉と、左から3番目の玉を下に降ろすと・・
+en:
+In the area on the right where the girls are gathered, open a hole and do a double three-dimensional four-clear; to bring the boy there, you have to stop him on the centre line; if you bring the leftmost ball and the third ball from the left down ...

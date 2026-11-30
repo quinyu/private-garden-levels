@@ -23,3 +23,10 @@ b c  girl2
 d e g h  girl3
 a f  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは右側の島。男の子を右島まで運ぶために、障害物ブロックを左ワープ穴の上と右の穴に落とす。女の子を一つ、左側にワープさせる事がポイントとなる。
+en:
+The place to clear them is the island on the right; to carry the boy over to the right island, drop the obstacle blocks into the holes above and to the right of the left warp hole; the key is to warp one girl over to the left side

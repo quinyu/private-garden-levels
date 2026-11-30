@@ -17,3 +17,10 @@ a b c  girl2
 d e f  girl5
 m n    male
 g      car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+パトカーをうまく使って男の子ブロックがワープゾーンから出てくる時のストッパー代わりにしましょう。
+en:
+Make good use of the police car: use it as a stopper for when the boy block comes out of the warp zone

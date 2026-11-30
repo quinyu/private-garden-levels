@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e                      ball
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+中央の穴やや右寄りの、穴の中で4ケシ。下の女の子の縦2でワープを塞いで、玉をワープ上を通過させて橋にするのがポイント。
+en:
+A four-clear inside the hole, in the central pit a little right of the middle; the key point: block the warp with the bottom girls as an upright pair, and send the ball across the warp so that it becomes a bridge

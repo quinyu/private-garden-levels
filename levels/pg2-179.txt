@@ -31,3 +31,10 @@ c d h j  girl2
 a g  girl3
 b e i  car
 f  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消しのポイントは、割れる氷の辺りです。男が落ちれば消えるようにします。まず、左下のワープポイントは女の子を2にして上に置いときます。それから、右上のワープから運べるように準備してね。
+en:
+The clear is around the breaking ice; set it up so that the boy only has to fall in for them to vanish; first, at the bottom-left warp point, make the girls a two and leave it on top; then get ready so you can carry the girls in from the top-right warp

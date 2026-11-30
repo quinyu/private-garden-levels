@@ -22,3 +22,10 @@ legend
 a  girl2
 b c d e  iceball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープで女の子を運び、穴の中に落して、その隣に男の子を運んで消します。調子に乗って、女の子の前に玉なんかワープさせると、届かなくなります。ヒッカケなのでした。
+en:
+Carry the girl by the warp, drop her into the hole, and bring the boy beside her to clear; get carried away and warp a ball ahead of the girl, and she can't reach any more: that was the trap

@@ -29,3 +29,10 @@ pieces
 legend
 a b c  girl1
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+画面中央の穴のところで、女の子の2×2を作ります。そのあと、男をワープに通してから女の子にくっ付けましょう。
+en:
+At the hole in the middle of the screen, make the girls into a 2×2; then send the boy through the warp and attach him to the girls

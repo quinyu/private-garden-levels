@@ -29,3 +29,10 @@ pieces
 legend
 a b c d  girl2
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右下の氷の床に、小さいヒビと大きいヒビが入ってるでしょ？そこの小さいヒビ(縦)の入ってるところに穴を開け、その穴で2×2を作り、男を右へ滑らせればOK。まず、右上の女の子を左下の女の子にくっ付けて、縦2にしてから右下に移動。次に、その上の女の子を↓に、左の女の子を→。後は、氷の床を割って、2×2を作る。
+en:
+On the bottom-right ice there are small cracks and big cracks; open a hole where the small (vertical) crack is, make a 2×2 in that hole and slide the boy right; first stick the top-right girl to the bottom-left girl as a vertical two and move it to the bottom right; next the girl above it ↓ and the left girl →; after that break the ice floor and make the 2×2

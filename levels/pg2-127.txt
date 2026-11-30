@@ -30,3 +30,10 @@ legend
 q  girl2
 m  male
 b c d e f g h i j k l n o p r s  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子は下から4段目(壁含む)を曲がります。玉はピッタリしかない上、動かす順番を間違えると手詰まりになるので注意して。
+en:
+The boy turns at the fourth row from the bottom (counting the wall); there are exactly as many balls as needed, and if you move them in the wrong order you'll be stuck, so be careful

@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e f g h                gay
 i                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+またまた、男の子の上で4ケシ。兄貴でバイパスを作って、氷の上でもくっ付くと止まる事を利用して、2ブロックを作りましょう。そして、男の子の上に乗るのと、4ブロックになるのが同時になるように位置決め。
+en:
+Once again, the four-clear on top of the boy; make a bypass with the gay tiles, and use the fact that pieces stop when they stick together, even on ice, to make a two-block piece; then line up climbing onto the boy and becoming four blocks at the same moment

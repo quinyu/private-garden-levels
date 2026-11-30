@@ -26,3 +26,10 @@ legend
 a b c  girl2
 d  car
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、障害物をすぐ左に落とす。消すポイントは、落とした障害物のところで2×2の女の子を作る。右側の女の子ブロックは縦2にしてから、左へ移動してね。
+en:
+First, drop the obstacle just to the left; the point to clear at: make a 2×2 of girls where you dropped the obstacle; make the right-side girl blocks into a vertical two first, then move it left

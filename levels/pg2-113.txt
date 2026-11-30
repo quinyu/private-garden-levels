@@ -26,3 +26,10 @@ legend
 a b c d                girl3
 e f g h                girl2
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子を運んで、それぞれ4ケシ。横2で運んでくれば、特に考える所はないハズ。
+en:
+Carry the girls over and clear four of each; bring them as lying pairs and there shouldn't be anything in particular to think about

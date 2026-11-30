@@ -18,3 +18,10 @@ legend
 b d f h                girl2
 a c e g                girl3
 i                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+中央上の穴の中で、ダブルの4ケシ。男の子は、上に行って右に行って穴に落ちて消すカンジ。必要な所は、わざわざ穴を空ける必要があるカモ。
+en:
+A double four-clear down in the hole at the top centre; the boy goes up, then right, and drops into the hole to clear them, something like that; where it's needed, you may have to go out of your way to open holes

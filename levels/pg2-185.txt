@@ -22,3 +22,10 @@ legend
 a b f  girl2
 c d  iceball
 e  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、下の氷の玉を右に落としておく。そして、男をひびの入った床（下方）の上に運んできます。そうしたら、氷の玉を↓、←の順に移動させます。左上の女の子を右に動かせば、下で、横2になるでしょ。それを、落ちてる女の子にくっつけて２×２にしてね。
+en:
+First drop the lower ice ball off to the right; then bring the boy onto the cracked floor (the lower one); once that's done, move the ice ball ↓, then ←; move the top-left girl right and she'll make a horizontal two down below, won't she? stick that onto the fallen girl to make a 2×2

@@ -30,3 +30,10 @@ legend
 a b c d  girl2
 e f  car
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まずは、上の女の子を横2にする。左側のパトカーはすぐ左側に落とし、その上に右側の女の子を持ってくるように先ほどの横2を取りまわすようにする。2個の横2を作ったら、下ワープゾーンに接する所で4にすればグッド！
+en:
+First make the upper girls a horizontal two; drop the left police car into the hole just to its left and move that two round so the right-hand girl comes onto it; once two horizontal twos are made, make a four where it touches the lower warp zone

@@ -19,3 +19,10 @@ a b c d                girl2
 e f g h                girl3
 i j k l                gay
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右下隅に兄貴で穴を掘って、その中で4と、その隣で半浮かしの4でダブル。とりあえず、2コ穴に落とした後、横2を半浮かしを利用して左に出しては入れ替え、出しては入れ替えして、縦2と兄貴の位置調整するのがミソ。
+en:
+Dig a hole in the bottom-right corner with big brother, and make a double: a four in the hole and a half-raised four beside it; for a start, drop two girls into the hole, then use the half-raised trick to bring a lying pair out to the left and swap, bring it out and swap again, adjusting the positions of the upright pair and big brother

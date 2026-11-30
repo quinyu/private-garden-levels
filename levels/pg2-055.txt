@@ -25,3 +25,10 @@ a b  girl2
 m    male
 g h  gay
 i    iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+一番左の穴の中でケシ。一人で来れない娘は、迎えにいってあげましょう。出口のないワープは・・。
+en:
+The clear is in the leftmost pit; the girl who can't come on her own, go and fetch her; a warp with no exit...

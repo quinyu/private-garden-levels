@@ -42,3 +42,10 @@ a b c d e f g h i j k    car
 p q r s t              gay
 u v                    girl2
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の手前に埋まっている兄貴を消すために、その周囲で兄貴の3ケシをする必要があります。動かせるブロックとの入れ替えをがんばって。男の子の上に、一つ乗せておくのがポイント。
+en:
+To clear the big brother buried in front of the boy, you need to clear three big brothers at once around it; work hard at swapping places with the blocks you can move; the key point is to keep one placed on top of the boy

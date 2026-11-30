@@ -29,3 +29,13 @@ a b c  girl2
 m  male
 k  car
 d e f g h i j l n o p q  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、左下の玉を←、↑、→、↓の順に転がす。次にその玉をストッパーとして、右から3個、←へ転がす。そうすると横に4個並んでるでしょ？
+次に、右の床の左下に玉を持ってくる。その玉をストッパーとして、4個並んでる玉を全部→に転がします。それから一番左だけ残して玉を穴に落としましょう。
+これじゃぁ、答えじゃん。(おいおい…)
+en:
+First roll the bottom-left ball ←, ↑, →, ↓ in that order; next, with that ball as a stopper, roll three from the right ←; then there are four in a row, see? next bring a ball to the bottom-left of the right floor; with it as a stopper roll all four → ; then drop the balls into the holes, leaving only the leftmost one
+That's practically the answer (hey, hey...)

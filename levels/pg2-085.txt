@@ -21,3 +21,10 @@ b                      girl1
 a                      girl2
 c d                    gay
 e                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+変なところで兄貴を消すと、手詰まりになってしまいます。うまく、女の子の間に、一つだけ穴を空けましょう。穴に落ちた女の子は、兄貴にとって硬い床であるところがポイント。
+en:
+If you get rid of the gay tiles in the wrong place, you'll be stuck; open up just one hole, neatly, between the girls; the key point is that, to a gay tile, a girl fallen into a hole is solid floor

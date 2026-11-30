@@ -26,3 +26,10 @@ legend
 a b c e  girl2
 d f  iceball
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+面の真ん中が消すポイントだよ。まず、左側からやってみよう。下にある女の子を、ひとつ上に移動。そこで、左の女の子を移動させてきて、縦2を作る。更に、玉も左にひとつ移動。縦2の女の子を、↑1、→1、↑の順に動かす。最後は滑って止まるのでそこに氷の玉を移動させて、右に落とそう。次に右側。玉の上の氷の床で、女の子の縦2を作る。次に男を一番右に退避させて縦2を上に移動させよ。玉を左に落とせば、真ん中で2×2が出来る。
+en:
+The middle of the screen is where to clear; first the left side: move the girl at the bottom up one, bring the left girl over and make an upright two; also move the ball one to the left; move the upright two ↑1, →1, then ↑; at the end it slides and stops, so move the ice ball there and drop it to the right; next the right side: make an upright two of the girls on the ice floor above the ball; move the man out of the way to the far right and move the upright two up; drop the ball to the left, and a 2×2 forms in the middle

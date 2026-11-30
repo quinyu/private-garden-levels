@@ -26,3 +26,10 @@ legend
 a b c d  girl1
 h  male
 f  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子は左右それぞれ縦2にしましょう。玉は、男の右横に転がしてから下に転がし穴に落とす。玉は穴に落ちると床と同じ性質になります。その床になった玉の所に右の縦2の女の子を乗せます。乗せたら1マス下方向へ動かします。それで左の縦2を運んで来れます。
+en:
+Make the girls a vertical two on each side; roll the ball to the boy's right, then down into the hole, where it becomes floor; put the right vertical two on it, move it one cell down, and the left vertical two can be brought over

@@ -28,3 +28,10 @@ legend
 a b c d  girl2
 e f g h  girl1
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左の女の子ブロックを持ってきて、穴の中でダブルの4ケシ。左の女の子ブロックは、氷に沿ってタテ2で運びます。それを止めるのは右上の女の子のヨコ2。
+en:
+Bring the left girl blocks over and do a double four-clear in the pit; carry the left girl blocks along the ice as upright twos; what stops them is the top-right girls' lying two

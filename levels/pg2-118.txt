@@ -32,3 +32,10 @@ e f g h                girl1
 i j k l                girl3
 m n o p                girl2
 s t u v                male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+4つの男の子の上で、それぞれ4を作って消しましょう。全部準備ができる前に消してしまわないように、氷床上でも、くっ付けて止る事と、くっ付けた2ブロックを上手く利用して。
+en:
+Make a four on each of the four boys and clear them; to avoid clearing any before everything is ready, make good use of two things: blocks that stick together stop, even on ice, and the two-block pieces that sticking makes

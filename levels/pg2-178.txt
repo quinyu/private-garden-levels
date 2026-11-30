@@ -33,3 +33,10 @@ g  male
 h k  girl2
 i  girl2
 j  girl3
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消しのポイントは、中央の兄貴が落ちてるところ。その兄貴を消す前に、女の子をズラして並べてから兄貴を消す。上にある玉を上手く使って両端の女の子を横2にしよう。 それで、兄貴を出してさっきの兄貴をけすんだよ。使った玉もまた、上に出して使えるよ。
+en:
+The point of the clear is where the aniki (the gay tiles) have fallen in the centre; before clearing those aniki, shift the girls and line them up, then clear the aniki; make good use of the balls at the top to turn the girls at both ends into lying twos. Then you bring out an aniki and clear the earlier aniki with it; the balls you've used can be brought back up and used again, too

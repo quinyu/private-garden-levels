@@ -29,3 +29,10 @@ c                      girl5
 d e f g h i            iceball
 j k                    gay
 l m                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴に落ちた女の子の上にあるものは、下の女の子が消えると、穴に落ちます。あらかじめ、氷玉を並べておいて下側の女の子を消すルートの用意をしておきましょう。
+en:
+Anything standing on a girl who has fallen into a hole drops into the hole when the girl under it is cleared; line up the ice balls beforehand, so that a route is ready for clearing the girl on the lower side

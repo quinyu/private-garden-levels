@@ -31,3 +31,10 @@ a b  car
 c f g h  girl2
 d e  girl5
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは画面中央の穴。横ブロックを穴の中で4ブロックに、残る女の子ブロックは縦ブロックにし、先に落とした4ブロックを足場に、ずらしたところで4ブロック。男の子は真下に下げればよいようです。
+en:
+The place to clear is the hole in the middle of the screen; make the lying blocks a block of four down in the hole, the remaining girl blocks upright, and with the four dropped first as a foothold make a block of four shifted over from it; the boy, it seems, just needs to go straight down

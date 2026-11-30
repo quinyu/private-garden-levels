@@ -30,3 +30,10 @@ legend
 a                    girl5
 b                    girl2
 c d e f g h i j m n  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+作業面のように見えますが、雪崩式に片側を消してしまうと、男の子ブロックが足りなくなってしまいます。その一瞬だけよく考えて。
+en:
+It looks like a grind, but if you clear one side in an avalanche, you run short of boy blocks; think hard at just that one moment

@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e                      iceball
 f                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+発想の転換が必要。男の子の右の穴の中で4ケシ。最後の1コが、男の子の隣の穴に落ちるのと、4ブロックになるのが、同時になるように。玉は、やっぱり男の子の上で、女の子を止めるのに使います。
+en:
+You need to turn your thinking around: the four-clear down in the hole right of the boy; the last one drops into the hole next to the boy as the four blocks come together; the ball, again, sits on the boy to stop the girls

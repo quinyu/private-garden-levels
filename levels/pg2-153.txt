@@ -23,3 +23,10 @@ a b        girl2
 c d f g    girl3
 e          car
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+最終的に男の子を移動させた方が簡単。と、いうわけで、右ワープ出口の左側の穴スペースで立体同時消しの状態を作る。右ワープ穴から投げ入れる橋渡し役の障害物ブロックは、出口を考慮してワープ穴に入れよう。
+en:
+It's easier to move the boy at the end; so: in the hole space to the left of the right warp's exit, set up a three-dimensional simultaneous clear; the obstacle block that serves as the bridge, thrown in through the right warp hole, should be put into the warp hole with its exit in mind

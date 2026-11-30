@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 e                      male
 f                      car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴に落ちている、動かせるブロックの上の穴の中で4ケシ。男の子が、通り過ぎないように、わざと穴を空けてやるのがミソ。
+en:
+Clear four in the hole, on top of the movable block that has fallen into the hole; the trick is to open a hole on purpose, so the boy doesn't slide past

@@ -25,3 +25,10 @@ a b c d  girl2
 e  iceball
 f  male
 g h i j k  gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男ブロックは左からワープゾーンに入れるのがポイント。その為に、兄貴と玉を上手く使って、玉を左の茶色の床に運んでね。ワープ出口の兄貴ブロックは消してからだよ。
+en:
+The key is to send the boy block into the warp zone from the left; for that, use the gay tile and the ball well and carry the ball onto the brown floor on the left; but clear the gay tile block at the warp's exit first

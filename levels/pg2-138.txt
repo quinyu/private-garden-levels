@@ -16,3 +16,10 @@ legend
 b d e g  girl2
 a c f h  car
 i        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まずは邪魔な障害物ブロックを、上下ワープ穴の左右にあいている穴におとし、そこを足場に女の子を移動しよう。ワープ穴の出口にブロックを配置し、ワープ後のブロックが飛び出る方向をコントロールするのがコツ。
+en:
+First drop the obstacle blocks that are in the way into the holes left and right of the upper and lower warps, and move the girls using them as footholds; the knack is to place a block at a warp's exit to control the direction a block flies out in after warping

@@ -30,3 +30,10 @@ legend
 b f k m  girl2
 h  male
 a c d e g i j l  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左上の女の子の隣の穴の中で4ケシ。と言うことで、玉3コの橋が必要。女の子を運びます。ワープの上下が滑らない床なのを利用して、縦2を作り、ワープを塞ぐのに使いましょう。塞いで、反対も塞いで、どけて通す‥のワザ。
+en:
+A four-clear in the hole next to the top-left girl, so a bridge of three balls is needed; carry the girls over; use the fact that the cells above and below the warp are floor that doesn't slide: make an upright two and use it to block the warp; block it, block the other one too, move it aside and let it through

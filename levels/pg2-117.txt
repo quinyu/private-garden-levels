@@ -31,3 +31,10 @@ a b c d                girl3
 e f g h                girl2
 m n                    male
 j k                    girl5
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左のワープの下の空き地で4と縦2の複合ケシ。右のワープ上で4ケシ。上にある女の子は、ワープさせると、ワープ上で止まる事を利用して、男の子1コと入れ替えをしよう。
+en:
+In the open ground below the left warp, a compound clear of a four and an upright pair; a four-clear on the right warp; for the girl at the top, use the fact that when you send her through the warp she stops on the warp, to swap places with one of the boys

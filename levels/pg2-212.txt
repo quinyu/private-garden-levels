@@ -27,3 +27,10 @@ a b  girl1
 h  male
 f  ball
 g  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上の石の玉は、左のワープに入れましょう。すると左端で床になるので、その上のあたりで、女の子を2×2にしときます。氷の玉を男の左側に移動、そこから上に転がせば、男も女の子のとこに移動できるでしょ。
+en:
+Put the stone ball at the top right into the left warp; it then becomes floor at the left end, so make the girls a 2×2 somewhere above it; move the ice ball to the boy's left and roll it up from there, and the boy can get over to the girls too

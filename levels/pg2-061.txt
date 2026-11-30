@@ -30,3 +30,10 @@ e        car
 f        ball
 g h      gay
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴の中で4ケシ。内側にワープで出すには、内側から入れなければなりません。ボールと横2で橋を作り、中の女の子を一つ外に出します(出すときワザ必要)。パトカーを入れて最後の女の子を出したら、それにくっつけて外の女の子は引き込みます。
+en:
+A four-clear in the pit; for a piece to come out of the warp on the inner side, it has to go in from the inner side; make a bridge with the ball and a lying two, and bring one of the girls in the middle out (getting her out takes a trick); once you've put the police car in and brought the last girl out, the girls outside are joined onto her and pulled in

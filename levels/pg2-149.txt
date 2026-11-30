@@ -17,3 +17,10 @@ b d        girl2
 k l n o    girl3
 a c e f    car
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+消すポイントは画面中央の穴部分に4ブロック分の穴をあけて、さらにその上に4ブロックの同時消しを行う。最低限の移動で女の子を移動しよう。ちなみにうまくやれば、左側の障害物2個は使わなくてもクリアできる。
+en:
+The place to clear them: open a hole four blocks in size in the hole part in the middle of the screen, and on top of it make a simultaneous clear of four more blocks; move the girls with as few moves as possible; by the way, done well, the level can be cleared without using the two obstacles on the left

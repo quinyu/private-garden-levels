@@ -26,3 +26,10 @@ legend
 a c f h                girl2
 b d e g                girl3
 m n                    male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+上の穴の所で半浮きの4と、その左下で4のダブル。左下の男の子はヒッカケでした。
+en:
+At the hole at the top, a half-floating four, and down-left of it another four: a double; the boy at the bottom left was a decoy

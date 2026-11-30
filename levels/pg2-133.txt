@@ -23,3 +23,10 @@ c f h  gay
 d  male
 e  car
 i  girl2
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴をマップ中心にある氷の床の上で縦3っ同時消しして、そのまわりに女の子ブロックを固めて男の子ブロックを左から滑らせて消しましょう。
+en:
+Clear the big brothers three in a column at once on the ice at the map's centre, then gather the girl blocks round it and slide the boy in from the left to clear them

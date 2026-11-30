@@ -22,3 +22,11 @@ legend
 a b c  girl2
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+しょっぱなから、難しかったですか？…では、消すポイントですが、右のワープの下のところの穴に女の子を落として、女の子の２×２を作って消します。
+でも、女の子は、1つだけ落とさずに、玉を下からワープに入れるためのストッパーとして使ってから２×２を作ってね。
+en:
+Drop the girls into the hole below the right warp and make a 2x2 there; but keep one from falling: first use her as a stopper so the ball can go into the warp from below, then make the 2x2

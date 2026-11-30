@@ -30,3 +30,10 @@ legend
 a b c d    girl2
 e          car
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右上ワープの出口を考え、左下ワープ入り口は、上から入れることに。ただし、そのまま入れると穴に落ちてしまうので、右下にある女の子を滑る床の途中に配置、くっつきで滑りを止めよう。跳び箱は左上の女の子救出に使用しよう。
+en:
+Thinking about where the top-right warp lets out, send her into the bottom-left warp's entrance from above; but if you just send her in as she is, she'll fall into the hole, so place the girl at the bottom right partway along the sliding floor and stop the slide by sticking; use the vaulting box to rescue the girl at the top left

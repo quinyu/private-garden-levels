@@ -30,3 +30,10 @@ legend
 a b c d  girl2
 e  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の上の穴の中で4ケシ。上の女の子は縦2で運んでいきます。ワープするより、くっつく事が優先される上のを利用して、ワープ上と、その下に置いた動くブロック上で縦2を作ります。
+en:
+A clear of four in the hole above the boy; the upper girls are carried as upright twos; sticking takes priority over warping: use it to make an upright two on the warp and on the moving block placed below it

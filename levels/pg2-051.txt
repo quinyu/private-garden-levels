@@ -28,3 +28,10 @@ legend
 a b c d k  car
 e f g h    girl2
 m          male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子ブロックと、その側の女の子を運んでくる4ケシです。ワープの出口をふさいだり、出てくる先を止めといたり、動くブロックを運びましょう。
+en:
+A four-clear where you bring over the boy block and the girl beside him; block the warp's exit or put a stopper where it comes out, and carry the moving blocks

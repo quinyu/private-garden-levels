@@ -30,3 +30,10 @@ legend
 a b c d  girl2
 e        car
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右のワープから数えて3，4枚目の氷と、その下での4ケシ。男の子をワープで別世界に運んでいって、4ブロックを作ります。そのために、左の女の子と、パトカーは両方とも運ばないとだめです。てことは・・。
+en:
+A four-clear on the 3rd and 4th ice from the right warp and below them; carry the boy through the warp to the other world and make a block of four; for that both the girls on the left and the police car must be carried; which means...

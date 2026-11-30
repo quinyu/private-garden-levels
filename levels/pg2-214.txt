@@ -27,3 +27,10 @@ a  girl1
 h  male
 d e  iceball
 b c f g i j  gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左下の玉は、すぐ下の穴に落とす。右下の兄貴は、右に移動させて落ちてる兄貴にくっ付ける。兄貴同士で消えて穴が開くでしょ。その穴に、右上の玉を落としてね。右の男をストッパーとして、上手く使えば玉を穴に持って行けるよ。
+en:
+Drop the bottom-left ball into the hole below it; move the bottom-right big brother right onto the fallen one; they vanish and a hole opens; drop the top-right ball into it, the boy on the right its stopper

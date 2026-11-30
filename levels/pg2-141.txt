@@ -22,3 +22,10 @@ legend
 a b d e f g i  iceball
 c h  girl2
 k  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+順番に氷玉を運び、壁の切れ目のところで次の氷玉の壁にするように配置。各部屋の中で、回転させるようにするのがポイント。
+en:
+Bring the ice balls over in order, placing each one at a gap in the wall so that it becomes the wall for the next ice ball; the key is to make them turn round inside each room

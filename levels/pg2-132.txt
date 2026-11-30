@@ -35,3 +35,10 @@ p q r s    girl1
 u v w x    girl5
 A B C D    girl2
 y z        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴ブロックは、男で消します。消したところは床になる玉を置きます。左の女の子ブロックをワープへ運び、ストッパー代わりにして、ワープの縦横に道を作ります。
+en:
+The gay block is cleared with a boy; where it was, put the ball that turns into floor; carry the girl blocks on the left to the warp, use them as stoppers, and make roads along the warp's column and row

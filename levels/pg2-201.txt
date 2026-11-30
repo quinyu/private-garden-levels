@@ -21,3 +21,10 @@ a b c d  girl5
 e f g h  girl2
 i  male
 j k l  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右下の玉を左に落としてから、男ブロックをその上に退避させよう。女の子は、全部横にくっ付けて移動させる。消すポイントは、右の穴です。女の子は上下にズラして配置。
+en:
+Drop the bottom-right ball to the left, then move the boy block onto it out of the way; move the girls all stuck together side by side; the clearing point is the hole on the right; place the girls staggered up and down

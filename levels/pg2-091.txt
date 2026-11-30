@@ -21,3 +21,10 @@ a                      girl2
 b                      girl3
 c d e f                iceball
 g                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+一番左のボールは上をまわして、左上隅に置くのがポイント。男の子を中央のラインに止めたら、左にあるボールで穴を塞ぎます。ボール1コは使わない所がミソ。
+en:
+The key is to send the leftmost ball round over the top and leave it in the top-left corner; once the boy is stopped on the centre line, plug the hole with the ball on the left; the trick is that one ball isn't used at all

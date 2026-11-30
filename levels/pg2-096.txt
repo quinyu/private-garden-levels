@@ -30,3 +30,10 @@ legend
 a b c d                girl2
 k l m n o p            car
 q                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子は真下の穴に落として、その上で4ブロックを作って4ケシ。男の子を落とす前に、左の動かせるブロックを全部出して、男の子の隣の穴に落としておきます。その後、女の子を出すために、1コ上に戻す所がミソ。
+en:
+Drop the boy into the hole straight below him, then make a block of four on top of him for a four-clear; before you drop him, take all the movable blocks on the left out and drop them into the holes next to the boy; the trick, after that, is to move one back up so the girls can get out

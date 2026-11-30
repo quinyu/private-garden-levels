@@ -18,3 +18,10 @@ legend
 a b c d                girl2
 e f g h i j k l m n o p q r s t  car
 u                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の上で4ケシ。横2にして運んで行けばオッケー。4ブロックになるのと、男の子に隣接するタイミングが同じになるように、位置だけ注意。
+en:
+A four-clear on top of the boy; carry them as lying pairs and you're fine; just mind the positions, so that the moment they become a four-block is the same as the moment they come next to the boy

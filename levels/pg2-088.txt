@@ -24,3 +24,10 @@ legend
 a b c d                girl2
 e                      gay
 f                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子のすぐ左がケシポイント。氷上でも、ブロックがくっ付くと止まることを利用して、まず、縦2を作ります。あとは、この縦2を使って、残りのブロックも縦2にして、最終的にケシポイントで4にして吉。
+en:
+The clearing point is right to the left of the boy; using the fact that blocks stop when they stick together, even on ice, first make an upright two; then use that upright two to turn the remaining blocks into an upright two as well, and finally bring them together as four at the clearing point

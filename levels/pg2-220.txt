@@ -18,3 +18,10 @@ legend
 a b c  girl3
 m  male
 p q r  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+下の列の氷の玉を、左の穴に落としてワープにつながる通路にします。次に、上の列の氷の玉2個をワープに通すと、左上の通路になるでしょ。これで、右側の女の子を左に運べます。女の子の下の所に2×2の穴が開いてるので、その穴で2×2の女の子を作ります。
+en:
+Drop the lower row's ice ball into the hole on the left, a passage to the warp; send the upper row's two ice balls through the warp, the top-left passage; then the right girl can be carried left; there's a 2x2 hole below the girls: make the 2x2 of girls in it

@@ -34,3 +34,10 @@ n p q  girl3
 m r    male
 s t    gay
 u      car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴の中で4ケシのダブルを2回。下の女の子を4にして、その上を通してほかの女の子も4にしてあげましょう。最後に兄貴で中央の島に1マスだけ穴を空けるのがミソ。女の子の上で兄貴がくっ付いていても下の女の子は‥。
+en:
+Two double four-clears in the hole; make the girls below a four, and send the other girls across over it to make fours too; the trick is, at the end, to open a hole of just one cell in the central island with the big brothers [the gay tiles]; even if the big brothers stick together on top of girls, the girls below…

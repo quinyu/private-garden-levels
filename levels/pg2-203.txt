@@ -20,3 +20,10 @@ legend
 a b c d  girl2
 e f g  iceball
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子ブロックは縦にして移動させるのがポイント。その女の子を移動させる為に氷のボールで真中に道を作ってあげてね。
+en:
+The key is to move the girl blocks as vertical pieces; to let them through, make a road through the middle with the ice balls

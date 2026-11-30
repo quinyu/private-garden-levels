@@ -19,3 +19,12 @@ a b c  girl3
 g h  gay
 m  male
 p  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴同士がくっ付くと床に穴を開けて消えるんだよ。この面は、その性質を利用して解きます。穴に落ちてる女の子の上の列の所に穴を開けて、女の子が穴の中で２×２に
+出来ればいいんだよ。まず、下の兄貴を→(床の上)、↑(横2のトコ)、←(横2の顔のトコ)、↑、の順で移動させといて、左上の兄貴を横2の女の子の上の列の床のトコへ
+ここで、穴を開ければ…もう解けるでしょ。
+en:
+Two aniki touching open holes in the floor and vanish; the level is solved with that: open holes in the row above the girl fallen into the hole, so the girls make a 2x2 in it; first move the lower aniki → (onto the floor), ↑ (where the horizontal two is), ← (where its face is), ↑, then the top-left aniki to the floor spot in the row above the horizontal-two girl; open the hole there and you can solve it

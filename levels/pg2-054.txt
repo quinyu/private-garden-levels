@@ -30,3 +30,10 @@ legend
 a b c d  girl2
 m        male
 i j      iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右の女の子ブロックを、左に連れてきて4ケシだ。
+en:
+Bring the girl blocks on the right over to the left, and it's a four-clear

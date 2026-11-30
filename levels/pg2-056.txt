@@ -27,3 +27,10 @@ a b d  girl2
 m      male
 c      car
 g h    gay
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+出口のないワープは蜜の味。
+en:
+A warp with no exit tastes of honey

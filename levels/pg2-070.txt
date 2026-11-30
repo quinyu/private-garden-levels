@@ -26,3 +26,10 @@ h i j k  girl2
 n o  girl5
 m  male
 p q r s t u  iceball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+氷玉をうまく使って男の子ブロックを右まで運んでください。氷玉が6個あるのに注意してください。
+en:
+Use the ice balls well to carry the boy block over to the right; note that there are 6 ice balls

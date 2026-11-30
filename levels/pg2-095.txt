@@ -31,3 +31,10 @@ a b c d                girl2
 i j                    gay
 k l                    car
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子がいる所に、運んできて4ケシ。兄貴は交差点でくっ付けて、穴を塞げば、止って曲がれるようになるよ。
+en:
+Bring them to where the boy is and clear four; make the big brothers [the gay tiles] meet at the crossroads: once the hole is plugged, you'll be able to stop and turn there

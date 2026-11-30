@@ -26,3 +26,10 @@ legend
 a b c d  girl2
 e f g h  iceball
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+穴の中で横2を2コの変則ケシ。下のタマを使って、右の女の子と横2を作って、上の女の子を上手に運んでこよう。
+en:
+An unusual clear of two lying twos in the pit; use the ball at the bottom to make a lying two with the girl on the right, and skilfully bring the girl at the top over

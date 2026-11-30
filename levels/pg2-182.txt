@@ -26,3 +26,10 @@ legend
 a b  girl2
 c  car
 d  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左下の女の子は、左に1つずらせば左上の床まで運べるので、そこで2×2を作ろう。右下の男はワープを使って左側へ運ぶんだよ。
+en:
+Shift the girl at the bottom left one cell to the left and you can carry her up to the floor at the top left, so make a 2×2 there; the man at the bottom right is carried over to the left side using the warp

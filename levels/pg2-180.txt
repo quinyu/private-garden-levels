@@ -30,3 +30,10 @@ legend
 b c f  girl2
 d e  car
 a  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右下の障害物は下のワープ穴の右（つまり上ワープ穴の下）の穴に落としましょう。上の障害物は……です。ワープを上下左右に使いこなしましょう。
+en:
+Drop the bottom-right obstacle into the hole to the right of the lower warp hole (that is, the hole below the upper warp hole); the upper obstacle is… (left unsaid); master using the warps up, down, left and right

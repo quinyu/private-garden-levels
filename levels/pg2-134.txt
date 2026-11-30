@@ -27,3 +27,10 @@ a j  girl3
 b c h i  girl2
 d g  girl5
 e f  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+青の女の子ブロックをうまく2×2にしないように、マップ真ん中で動かしてください。解くパターンは、いくつかあります。
+en:
+Move the blue girl blocks in the middle of the map, taking care not to let them make a 2x2; there are several ways to solve it

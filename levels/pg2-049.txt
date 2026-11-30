@@ -31,3 +31,10 @@ a b c d  girl5
 e f g h  girl2
 k        car
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+左のシマにあるブロックは全部運ばないとダメです。男の子はロボットを使って、女の子たちは右のシマにあるブロックで拾い出します。
+en:
+Every block on the left island must be carried out; the boy uses the robot, and the girls are fished out with the right island's blocks

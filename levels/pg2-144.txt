@@ -31,3 +31,10 @@ d e  girl2
 f g h  girl3
 c  car
 a b  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+まず、横長ブロックを、左ワープ穴上で4ブロックにして、消してします。邪魔なワープブロックを消滅させてしまうテクニック。あとはゆっくり縦長ブロックコンビを消そう。（ワープゾーンを消滅させなくってもクリアは可能です）
+en:
+First, make the lying blocks into a four on top of the left warp hole and clear it away: a technique for getting rid of the warp block that's in the way; after that, clear the upright-block combination at your leisure; the level can also be cleared without destroying the warp zone

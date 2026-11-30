@@ -23,3 +23,10 @@ a b c d  girl1
 e f g h  girl2
 i j k  car
 m  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+無駄に動かす前に、女の子を横、もしくは縦の形にしておけば、穴は恐るるに足らず。男の子を壁沿いに、女の子4ブロック群を、パトカーを足がかりに、両中央に配置するとクリアしやすい。
+en:
+Before moving anything needlessly, put the girls into lying or upright shapes; then the holes are nothing to fear. It's easier to clear if you place the boy along the wall, and the four-block girl groups in both middles, using the patrol cars as footholds

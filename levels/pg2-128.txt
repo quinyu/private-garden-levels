@@ -32,3 +32,10 @@ e f      girl3
 g n r s  girl2
 h k p q  girl5
 m        male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+一番下にある穴を利用して、穴の中で4、上で4×2と横2の複合ケシ。
+en:
+Using the hole at the very bottom: a compound clear, a four in the hole and, on top, two fours and a horizontal two

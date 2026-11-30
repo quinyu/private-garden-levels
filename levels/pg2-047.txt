@@ -31,3 +31,10 @@ a b c  girl5
 q      girl2
 e f    car
 m      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右の小部屋で立体ダブルの4ケシ。全部ワープで運びます。ワープ塞ぎのテクニックを活用して。
+en:
+A three-dimensional double four-clear in the small right room; carry them all through the warp; use the warp-blocking technique

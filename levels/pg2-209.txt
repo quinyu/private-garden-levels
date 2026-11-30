@@ -29,3 +29,10 @@ pieces
 legend
 a b c d  girl1
 h  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+右下の女の子ブロックを上のワープへ入れる。すると、左上で縦2になる。それを、右に滑らせ穴のところで2×2を作る。
+en:
+Put the bottom-right girl into the upper warp; she then makes a vertical two at the top left; slide it right and make a 2×2 at the hole

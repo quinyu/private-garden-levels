@@ -30,3 +30,12 @@ legend
 a b c d  girl2
 m  male
 p q r s  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+コアラの顔を作ってみました。かわいいっすか？かわいいですよね？ね？えっ？ヒント？…あぁっ！ヒントよね。(汗)まず、目を…いや、玉を2個を、右耳の穴に横に並べて落としましょう。
+そうすれば、右の女の子は縦2にすれば穴を渡って額に来れるので、左も同じように玉を穴に落とせばいいのです。
+縦2の女の子をうまく使って玉を左の穴に落としてね。
+en:
+I tried making a koala's face; cute, isn't it? ... first drop the eyes... I mean, two of the balls side by side into the hole in the right ear; then the right girls, made a vertical two, can cross the hole and come to the forehead; on the left, just drop balls into the hole the same way; make good use of the vertical-two girls to drop the balls into the left hole

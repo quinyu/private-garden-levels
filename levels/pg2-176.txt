@@ -27,3 +27,10 @@ a e j n  girl2
 c f g l  girl3
 b d h k m  car
 i  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+ワープを挟んで上下穴の中で、4のダブル。男の子が、ワープ上を通過して穴に落ちて消すカンジ。縦2で運ぶのが基本。初手は、右下の女の子をワープさせて、下に降ろして縦2にして、左におとすのがイイかも。
+en:
+A double of four in the holes above and below, with the warp between them; the boy passes over the warp, falls into the hole and clears them, something like that; carrying the girls as upright twos is the basic idea; for the first move, it might be good to warp the bottom-right girl, bring her down to make an upright two, and drop it to the left

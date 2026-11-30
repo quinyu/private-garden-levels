@@ -25,3 +25,12 @@ pieces
 legend
 a b p  girl2
 m n  male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+くっついていない女の子で、横×2の女の子を作ります。これをワープの下まで滑らせたら、次に縦×2の女の子を、横×2の女の子で止まるように滑らせましょう。
+男の子がワープから出てきたときにクリアできるように女の子を配置するのがポイントです。
+en:
+With the girl who isn't stuck to anyone, make a horizontal x2 girl; once you've slid it down to below the warp, slide the vertical x2 girl so that it stops against the horizontal one
+The point is to place the girls so that the boy clears them as he comes out of the warp

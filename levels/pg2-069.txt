@@ -31,3 +31,10 @@ d e f  girl3
 i j    gay
 m      male
 k l n  car
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+兄貴を使って北にあるワープゾーンをけしましょう。最後は2×2ブロックを3個同時消しでクリアー。
+en:
+Use the big brother to erase the warp zone in the north; at the end, clear three 2x2 blocks at once

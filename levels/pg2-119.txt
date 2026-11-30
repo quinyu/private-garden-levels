@@ -18,3 +18,10 @@ legend
 a b c d                girl3
 e f g h                girl2
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+女の子がくっ付くかどうかは、動かしたブロックに注目して、動いた結果、くっ付く相手が1つだけあるかどうかで判定されます。並んでいるけど、くっ付かない状態を利用して、うまく4ブロックを組もう。
+en:
+Whether girls stick together is decided by looking at the block you moved: after its move, does it have exactly one partner to stick to? Use the state where girls stand side by side without sticking, and put the four blocks together cleverly

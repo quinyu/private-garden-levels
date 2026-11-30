@@ -24,3 +24,10 @@ legend
 a b c d                girl3
 e f g h                girl2
 m                      male
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+男の子の右斜め下で4、その右斜め上で4のダブルケシ。男の子は、結局右に1マス動いただけで、全部消すことになります。女の子ブロックは、縦2で動かすのが基本。右下の2つで縦2を作れば、道は見えるはず。
+en:
+A double clear: a four diagonally below-right of the boy, and a four diagonally above-right of that; in the end the boy moves only one cell to the right and clears everything; the basic move is to carry the girl blocks as upright pairs; make an upright pair of the two at the bottom right, and you should see the way

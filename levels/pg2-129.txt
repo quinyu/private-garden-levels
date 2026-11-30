@@ -33,3 +33,10 @@ r        girl5
 s        girl1
 m n      male
 b c d e f g  ball
+
+hint
+source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+ja:
+玉を3コずつ使って、左右それぞれ2つの4ブロックの間に、縦3つの橋を作ります。玉を止めるのに、男の子2個を上手く使って、男の子を男の子で止めて、その男の子で玉を止めるってカンジ。最後まで2コとも使います。
+en:
+Using three balls each, build a vertical bridge three long between the two 4-blocks on the left, and likewise on the right; to stop the balls, make clever use of the two boys: stop a boy with the other boy, then stop a ball with that boy; both are used to the end
