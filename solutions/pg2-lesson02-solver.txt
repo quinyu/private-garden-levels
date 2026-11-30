@@ -1,0 +1,8 @@
+# level pg2-lesson02, board 9a86aac28420fecf
+# 6 moves, proven shortest by A* within the default search (293 positions; all seven searches the same moves); checked rules only; the hint's two points: the Biwa pair A5-B5 right to C5-D5 (half on floor, it stops) and down to C4-D4; the pair H5-I5 left across the pit G5 onto G5-H5, then along the ice of rank 5 to C5-D5 (a square C4-D5 as it lands); the boy E1 up the ice to E4 beside it: all gone
+G 1 5 R
+G 2 5 R
+G 3 5 D
+G 8 5 L
+G 7 5 L
+M 5 1 U
