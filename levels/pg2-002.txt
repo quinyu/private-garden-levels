@@ -29,3 +29,16 @@ g h  gay
 c    car
 i j  iceball
 k l  ball
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+上の女の子は下に滑らせ穴に落とします。下の女の子も落として２×２を
+作ります。
+あとは、男を運ぶ道を作るだけ。結構、簡単？
+
+兄貴は男とくっつくと消えるので、注意です。
+en:
+Slide the top girls down and drop them into the hole. Drop the bottom girls in too, making a 2×2. After that, all that's left is to build a road to bring the man over. Pretty easy, right?
+
+The big brothers (the gay tiles) disappear when they touch the man, so watch out.
