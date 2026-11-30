@@ -29,3 +29,17 @@ pieces
 legend
 a b c d  girl2
 m        male
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+面の中央の穴の中で２×２を作ればＯＫ！って、これはヒントか？
+おいおい、↑これじゃぁ、見たまんまですね。
+もう少し突っ込んで説明すると、女の子は上と右の子で縦２にします。
+
+下と左で縦２にします。で、穴に落としましょう。
+あらあら、↑これじゃぁ、答えかな？
+en:
+Make a 2×2 inside the hole in the middle of the stage and you're done! …Wait, is that even a hint? Come on, ↑ that's just what you can see. To go into it a bit more: of the girls, make the top and the right one a vertical two,
+
+and the bottom and the left one a vertical two. Then drop them into the hole. Oh dear, ↑ isn't that pretty much the answer?
