@@ -1,0 +1,15 @@
+# level pg3-lesson12, board 981d9257a4d57941
+# 13 moves, proven shortest by A* within the default search (950 positions; all seven searches the same moves); checked rules only; the hint's carrying round: the Momo G2 left against the car A2 onto B2, the car round by A1, G1 and G2 back left against her onto C2 and down to C1, the Momo right to G2, the car up to C2, the Momo left against it onto D2 at the stem's foot, up the stem to D10, right onto F10 against the pair G9-G10, over the Momo F9: a square F9-G10; the boy B9 up to B10 and right along rank 10 against it onto E10: all gone
+J 7 2 L
+C 1 2 D
+C 1 1 R
+C 7 1 U
+C 7 2 L
+C 3 2 D
+J 2 2 R
+C 3 1 U
+J 7 2 L
+J 4 2 U
+J 4 10 R
+M 2 9 U
+M 2 10 R
