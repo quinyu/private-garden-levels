@@ -1,0 +1,18 @@
+# level pg3-071, board a5c46479246b9d94
+# 16 moves, proven shortest by --relocate's rounds (3,704,188 positions; seven searches 16, each proven, the same moves; --plan nothing); checked rules only; the Biwa pair sunk in E6-F6 the footing of the first clear: the Biwa I3 up to I5, the Karin I6 left onto the sunk pair at F6, the boy E5 down onto the sunk boy E4 out of the way, the Karin F8 down into an upright pair F6-F7, left to E6-E7 and up to E7-E8, the Biwa B6 right over E6 and F6 to I6 into an upright pair I5-I6, left to F5-F6 and up to F6-F7, the boy up onto the sunk pair at E6 (both pairs and the sunk pair gone); the Karins F1 and B3 an upright pair F3-F4 slid left onto the sunk boy E4. Not the hint's route (26 with the engine's finish)
+G 9 3 U
+N 9 6 L
+M 5 5 D
+N 6 8 D
+N 6 7 L
+N 5 7 U
+G 2 6 R
+G 5 6 R
+G 6 6 R
+G 9 6 L
+G 6 6 U
+M 5 4 U
+M 5 5 U
+N 6 1 U
+N 2 3 R
+N 6 4 L
