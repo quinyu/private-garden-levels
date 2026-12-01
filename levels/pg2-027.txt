@@ -30,3 +30,11 @@ legend
 a b c  girl2
 d e f  ball
 m      male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+右上のエリアに、全部運んで４ケシ。
+ワープ上に止めて、通過させるテクニックが必要。
+en:
+Carry everything into the top-right area and make a four-clear. You need the technique of stopping on the warp and then passing through.
