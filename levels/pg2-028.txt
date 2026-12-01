@@ -29,3 +29,12 @@ a c  girl3
 e    girl2
 b d  gay
 m n  male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+右下で横２のダブル立体ケシ。
+兄貴で穴を掘るのがポイントだけど、女の子の突入準備に兄貴が必要。
+準備ができてから穴を掘ろう。
+en:
+A double 3D clear of horizontal twos at the bottom right. The point is to dig the hole with the big brothers (gay tiles), but the big brothers are also needed to get the girls ready to go in. Dig the hole once that's ready.
