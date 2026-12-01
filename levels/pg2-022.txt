@@ -23,3 +23,12 @@ pieces
 legend
 a b c d  girl2
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中で４ケシが基本ですが、地盤が緩いので、
+左の女の子ブロックを運んでくる際に、
+穴のあき方を考えながら運んでください。
+en:
+A four-clear inside the hole is the basic idea, but the ground is soft, so when you bring the girl blocks over from the left, think about how the holes will open as you carry them.
