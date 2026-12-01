@@ -31,3 +31,12 @@ a b j k      girl2
 c d e f g h  ball
 i            iceball
 m            male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+右下の穴で４ケシ。
+１コだけある氷玉を何処で使うかがポイント。
+×２の性質を上手く生かして吉。
+en:
+A four-clear in the hole at the bottom right. The point is where to use the one and only ice ball. Make good use of what a pair (×2) can do and you'll do well.
