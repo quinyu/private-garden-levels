@@ -27,3 +27,11 @@ c f  girl5
 d e  girl3
 g j  gay
 m    male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+何てことはない、穴を使った複合ケシの練習面。
+兄貴で穴を作って、上手にならべよう。
+en:
+Nothing to it: a practice level for compound clears using a hole. Make a hole with the big brothers (the gay tiles), and line them up skilfully.
