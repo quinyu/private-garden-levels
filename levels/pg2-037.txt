@@ -31,3 +31,12 @@ a d g j  girl2
 b c h i  girl3
 e f      car
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中でダブルの４ケシ。
+男の子ブロックは落とせるポイントが決まっているので、それを考えて
+組むのが基本。
+en:
+A double four-clear in the hole. There are only certain places the boy block can be dropped into, so the basic approach is to build the fours with that in mind.
