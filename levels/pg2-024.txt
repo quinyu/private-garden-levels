@@ -31,3 +31,11 @@ a b c  girl2
 d e    car
 f g h  gay
 m      male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+左端での４ケシ。
+右の女の子ブロックを運びます。
+en:
+A four-clear at the left end. You carry the girl blocks over from the right.
