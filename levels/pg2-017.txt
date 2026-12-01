@@ -26,3 +26,12 @@ legend
 a b c  girl2
 d e    girl3
 m      male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中で複合ケシ。
+右の緑の女の子を左に運んで、横２を作るのが初手。
+それさえ分かれば、後は考えなしにできるハズ。
+en:
+A compound clear in the hole. The first move is to carry the green girl (a Kurumi) on the right over to the left and make a horizontal two. Once you see that, you should be able to do the rest without even thinking.
