@@ -30,3 +30,11 @@ legend
 a b c d  girl3
 e f g h  girl2
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+残念ながら４－４のダブルは無理かも。
+右のブロックは横２で運んできましょう。
+en:
+Unfortunately a 4-4 double (two four-clears at once) may not be possible. Let's bring the blocks on the right over as a horizontal two.
