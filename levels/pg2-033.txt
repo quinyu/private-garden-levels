@@ -30,3 +30,12 @@ legend
 a b c d  girl2
 e f      ball
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+口の穴の中で４ケシ。
+玉運びゲーム。すぐに出せる女の子で、玉を止めながら運ぶのだが、
+ポイントは分け目。縦２か横２か・・やっぱ分け目って位だから・・。
+en:
+A four-clear in the mouth's hole. A ball-carrying game: you carry the balls, stopping them with the girls you can bring out at once, but the point is the parting. A vertical two or a horizontal two... well, since it's called a parting...
