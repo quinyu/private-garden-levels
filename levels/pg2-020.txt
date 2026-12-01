@@ -31,3 +31,11 @@ a b c d       girl2
 g h i j k l   gay
 M             male
 C             car
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+右の穴の中で４ケシ。
+パトカーを上手に使って、中央の兄貴エリアを通過しよう。
+en:
+A four-clear inside the hole on the right. Use the patrol cars skilfully to get through the big-brother (gay tile) area in the middle.
