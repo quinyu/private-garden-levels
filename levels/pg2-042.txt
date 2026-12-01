@@ -30,3 +30,12 @@ legend
 a b c d  girl2
 g h k    gay
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+右の女の子ブロックを左に集めるところからスタート。
+最後の１手までは、崩れる氷床を避け、縦２ブロックを上手く使って、
+上からのルートを中心に考えよう。
+en:
+Start by gathering the girl blocks on the right over to the left. Until the very last move, keep off the crumbling ice; make good use of the vertical two-block and think mainly in terms of routes from above.
