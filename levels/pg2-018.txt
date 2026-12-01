@@ -12,3 +12,10 @@ legend
 a b        girl2
 g h i j k  gay
 m          male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+ノーヒントでいってみよう。
+en:
+Let's go without a hint on this one.
