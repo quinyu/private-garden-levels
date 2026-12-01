@@ -27,3 +27,11 @@ a b  car
 g h  gay
 S    girl2
 m    male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+単なるヒッカケ面でした。
+何も考えずに男の子を持っていけばＯＫなのでした。
+en:
+It was just a trick level. All it took was to bring the boy over without thinking.
