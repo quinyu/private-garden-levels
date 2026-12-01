@@ -25,3 +25,12 @@ pieces
 legend
 a b c d  girl2
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+わかっちゃえば簡単。
+左下の女の子を右下の女の子にくっつけて、タテ２を作るのが初手。
+ほーら、もうわかった。
+en:
+Easy once you've got it. The first move is to stick the bottom-left girl to the bottom-right girl, making a vertical two. See, you've got it now.
