@@ -30,3 +30,12 @@ legend
 a b c d  girl2
 i j      iceball
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+女の子ブロックを運びます。
+ワープに入る向きを調整する必要上、全部はワープで運べない・・。
+て事は、こうして止めて、これはああして運ぼうか・・てな訳になるのです。
+en:
+You carry the girl blocks over. Because you have to adjust the direction they enter the warp from, they can't all be carried through the warp... Which means it comes down to "stop this one like so, carry that one like that...".
