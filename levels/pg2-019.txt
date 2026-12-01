@@ -29,3 +29,10 @@ a b c d e f g h i j k l  gay
 m n o p q r s t u v w x y z A  iceball
 B  girl2
 M  male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+ノーヒントでいってみよー。
+en:
+Let's go without a hint on this one.
