@@ -21,3 +21,10 @@ a b c d      girl1
 e f g h      girl5
 p q r s t u  gay
 m            male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+最後の消し方を考えながら、移動させましょう。
+en:
+Move the pieces while thinking about how you will make the last clear.
