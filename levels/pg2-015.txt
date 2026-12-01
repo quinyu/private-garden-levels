@@ -24,3 +24,11 @@ legend
 a b c d  girl2
 k l      girl3
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中で４と２のダブルケシ。
+男の子をどこに落とすかを考えると、自ずと形は決まるよね。
+en:
+A double clear of a four and a two inside the hole. Once you think about where to drop the boy, the shape decides itself, right?
