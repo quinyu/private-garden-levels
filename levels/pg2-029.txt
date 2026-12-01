@@ -27,3 +27,12 @@ a b h i  girl2
 c d j k  girl3
 e f      car
 g        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+たぶん４ケシは無理。ワープの横の穴を使ってタテ２(下)、ヨコ２(上)、
+そして４の複合ケシ。最後に男の子がワープから出て、跳び箱で
+止って消すのだ。跳び箱が２コあるのはヒッカケだったのだ。スマヌ。
+en:
+A four-clear is probably impossible. Use the hole beside the warp for a compound clear of a vertical two (below), a horizontal two (above) and a four. At the end the boy comes out of the warp, stops against the vaulting box and clears them. The two vaulting boxes were a trick. Sorry.
