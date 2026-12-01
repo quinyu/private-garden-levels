@@ -24,3 +24,11 @@ legend
 a                  girl2
 b c d e f g h i j  gay
 m                  male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+男の子ブロックを、最終的にどう移動させるかを考えて、
+兄貴ブロックを消そう。兄貴同士がくっつくと穴があくので注意。
+en:
+Clear the big-brother (gay tile) blocks with the boy block's final route in mind. Careful: when two big brothers touch, a hole opens.
