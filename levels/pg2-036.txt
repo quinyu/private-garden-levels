@@ -18,3 +18,11 @@ legend
 a b c d g h k  gay
 e f i j        girl2
 m              male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+どこで消すかを考えてから、兄貴には消えてもらいましょう。
+男の子ブロックのルートを確保しながら、兄貴を消すのがミソ。
+en:
+Work out where you'll do the clear first, then have the big brothers (gay tiles) disappear. The key is to get rid of the big brothers while keeping a route open for the boy block.
