@@ -31,3 +31,12 @@ a b c d  girl2
 g h      gay
 k        ball
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+縦２と横２の立体ケシもできるけど、できれば４ケシで。
+もちろん女の子を運んで行くのだ。兄貴と玉を上手に回して、
+女の子を橋の所まで運んで行ければ、後は考えることはないはず。
+en:
+A 3D clear of a vertical two and a horizontal two works too, but a four-clear if you can. Of course, it's the girls you carry over. Send the big brothers (gay tiles) and the balls round skilfully; once you've got the girls to the bridge, there should be nothing left to think about.
