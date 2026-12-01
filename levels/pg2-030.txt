@@ -21,3 +21,12 @@ a        ball
 b c e f  girl2
 d        iceball
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中で４ケシ。
+左から右にワープで女の子を運ぶ。
+縦２の特徴を生かして上手に運んで行こう。
+en:
+A four-clear in the hole. Carry the girls from left to right through the warp. Make good use of what a vertical two can do, and carry them over skilfully.
