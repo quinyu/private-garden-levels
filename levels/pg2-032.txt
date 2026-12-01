@@ -30,3 +30,12 @@ legend
 a c      ball
 b d e f  girl2
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+横２縦２の同時ケシ。
+下にある女の子ブロックで×２を作って、氷の中の女の子や玉を止めるのに
+使います。玉の橋で右から出した女の子は×２で、氷上から出して。
+en:
+A simultaneous clear of a horizontal two and a vertical two. Make a pair (×2) from the girl blocks at the bottom, and use it to stop the girls and balls on the ice. The girl brought out on the right over the ball bridge: make her a pair and bring her out from the ice.
