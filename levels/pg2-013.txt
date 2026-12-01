@@ -27,3 +27,11 @@ a b c  girl2
 d e f  girl3
 m      male
 g h    gay
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+多数立体同時ケシ。イッペンに消せるように並べるのが大変なだけ。
+兄貴で穴を掘って、上手に並べて消そう。
+en:
+A multiple 3D simultaneous clear. The only hard part is lining them up so they can all be cleared in one go. Dig a hole with the big brothers (the gay tiles), line them up skilfully, and clear them.
