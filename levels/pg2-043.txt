@@ -28,3 +28,12 @@ legend
 a b c d  girl2
 e f      car
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴の中で４ケシが基本。跳び箱で止めて、
+もう一つの跳び箱とタテ２を使って、残りの女の子を持って来ます。
+氷床上で回す際に、割れるので注意。手詰まりの危険があります。
+en:
+A four-clear in the hole is the basic idea. Stop them with a vaulting box, then use the other vaulting box and a vertical two to bring the remaining girls over. Careful when you send them round on the ice: it breaks, and you risk getting stuck.
