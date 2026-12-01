@@ -30,3 +30,11 @@ legend
 a    girl2
 b c  iceball
 m    male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+どちらか片方を、穴を塞いで出し、もう片方の穴の中で消します。
+ボールを回して、良い具合にならべてください。
+en:
+Plug the hole to bring one of the two out, and clear them inside the other one's hole. Roll the balls round and line them up just right.
