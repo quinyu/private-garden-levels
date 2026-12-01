@@ -27,3 +27,11 @@ a c f i  girl5
 b d e j  girl2
 g h      car
 m        male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+穴に落としてのダブルの４ケシ。
+穴の縁は崩れていくので、動かし方に注意。
+en:
+A double four-clear made by dropping them into the hole. The edges of the hole crumble away, so be careful how you move things.
