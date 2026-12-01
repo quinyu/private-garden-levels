@@ -23,3 +23,18 @@ a        girl2
 b c d f  girl3
 m        male
 e        car
+
+hint
+source: the user's screenshots, sent after pg3-071, read line by line
+ja:
+パトカー、男の順で、ワープに入れる。
+女の子は、横２にする。右のワープの所に横２の女の子を乗せれば、左の
+ワープの所に男を乗せても、ワープは床と同じ性質になっているので、男は
+
+ワープしない。
+後は、女の子の２×２をすでにある４×４の女の子の右下のところでズラして作
+ればＯＫ。
+en:
+Put the patrol car, then the man, into the warp. Make the girls a horizontal two. If you put the horizontal-two girls on the right warp, then even when you put the man on the left warp, the warp behaves just like floor, so the man
+
+doesn't warp. After that, just make the girls' 2×2 shifted, at the lower right of the "4×4" of girls already there (the Biwa square D5-E6, a 2×2), and you're done.
