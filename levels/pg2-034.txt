@@ -30,3 +30,12 @@ legend
 a d e f g  car
 b c h i    girl2
 m          male
+
+hint
+source: the user's screenshot, sent after pg3-071, read line by line
+ja:
+左の縦長の穴の中で、縦２ダブルの立体ケシ。
+右の女の子２コは縦２で運んでこよう。
+そんなに難しくはないハズ。
+en:
+In the tall hole on the left, a double 3D clear of vertical twos. Bring the two girls on the right over as a vertical two. It shouldn't be that hard.
