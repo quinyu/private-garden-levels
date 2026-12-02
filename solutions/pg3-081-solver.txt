@@ -1,0 +1,13 @@
+# level pg3-081, board 66eb896af4b3ce3a
+# 11 moves, proven shortest by A* within the default search (9,081 positions); all nine searches the same moves; checked rules only (nothing on the board touches an unchecked rule); not the hint's route, against its "a four-clear won't do": a fallen Natsumi square E4-F5 in the holes the crushed ice leaves behind the girls, the boy A6 along rank 6 into the pit F6 above it; the Natsumi K3 down into a lying pair K2-L2, M1 along rank 1 and up file F to F6, the pair along rank 2 to E2-F2 and up to E5-F5, dropped into E4-F4, F6 dropped into F5, J4 along rank 4 onto the fallen pair at F4, up onto the fallen F5 and left into the pit E5: the square
++ 11 3 D
++ 13 1 L
++ 6 1 U
++ 11 2 L
++ 5 2 U
++ 5 5 D
++ 6 6 D
++ 10 4 L
++ 6 4 U
++ 6 5 L
+M 1 6 R

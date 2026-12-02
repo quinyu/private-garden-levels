@@ -1,0 +1,50 @@
+ground
+##########     
+#6666666O##    
+##66666666##   
+ ##66666666##  
+  ##66666666## 
+   ##66666666##
+    ##66666666#
+     ##########
+
+pieces
+...............
+.m.............
+...............
+..........a....
+...........b...
+............c..
+.............d.
+...............
+
+legend
+a b c d  girl8
+m  male
+
+hint
+source: the user's screenshots, read line by line
+ja:
+消す場所は左上あたり。
+女の子の持って行きかたと最後の形がポイント。
+４消しでは無理。
+
+上２個の女の子で横２を作り、下２個の女の子で縦２を作り左上に運びます。
+男の子は最後に１回動かして終わり。
+↓
+
+↓
+上２個の女の子で横２を作り、左に移動。
+下２個の女の子で縦２を作り左に移動。
+
+横２を先に上→右。
+次に縦２を上に上げて左に落とす。
+横２を縦２の上に乗せ、そっからは教えないぃ～っと。
+en:
+The place to clear is around the top left. The key points are how you bring the girls there and the final shape. A four-clear won't do.
+
+Make a horizontal two with the top two girls and a vertical two with the bottom two girls, and carry them to the top left. The boy is moved once, at the end, and that's it. ↓
+
+↓ Make a horizontal two with the top two girls and move it left. Make a vertical two with the bottom two girls and move it left.
+
+First the horizontal two: up, then right. Next, raise the vertical two up and drop it to the left. Put the horizontal two on top of the vertical two. From there on, I'm not telliiing~.
