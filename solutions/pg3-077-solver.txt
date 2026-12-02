@@ -1,0 +1,14 @@
+# level pg3-077, board 5ec888ec143a8fd1
+# 12 moves, proven shortest by A* within the default search (138,309 positions); all ten searches the same moves (the Biwas first; saved in the hint's order, the Kurumis first, the same 12); checked rules only (nothing on the board touches an unchecked rule); exactly the hint, and the same again turned half round for the Biwas: the Kurumi H4 down onto H3 into a lying pair G3-H3, carried right onto the floor J3 (I3-J3), up to I5-J5 beside the boy sunk in I6; L5 left and up into a pair J6-K6, left onto the boy I6: a four-clear I5-J6 on him; the Biwas: G7 up into a pair G8-H8, left onto the floor E8, down to E6-F6, C6 right and down into a pair D5-E5, right onto the boy F5: a four-clear E5-F6
+K 8 4 D
+K 7 3 R
+K 9 3 U
+K 12 5 L
+K 11 5 U
+K 10 6 L
+G 7 7 U
+G 7 8 L
+G 5 8 D
+G 3 6 R
+G 4 6 D
+G 4 5 R
