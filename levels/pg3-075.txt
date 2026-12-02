@@ -1,0 +1,44 @@
+ground
+############
+#__________#
+#_#######__#
+##________##
+#__######__#
+#__________#
+###__#######
+  #.....#   
+  #....O#   
+  #######   
+
+pieces
+............
+.....a......
+.b..........
+.........c..
+............
+...d........
+............
+............
+.......m....
+............
+
+legend
+a b c d  girl3
+m  male
+
+hint
+source: the user's screenshots, read line by line
+ja:
+つるっつるって滑るから胡桃がストッパーにならなきゃね。
+ただくるくる回してても、最後の１コが出ないよぉ～(T_T)ってなるから
+最初に下の胡桃を床に下ろしておこう。↓↓→。
+(最後にまた使うからそこでスタンバイ)
+上から３番目の胡桃は床の入り口左に持ってこよう。
+これは上の２つで横２を作るんだけど、そのストッパーになるよ。
+横２を作る場所は氷床の右下角。
+横２を床に入れたら、最後にストッパーになってた胡桃を迎えに行こう。
+そんで、男の子の上で４消し。
+en:
+It's slippery-slidey, so the Kurumis have to be the stoppers. Even if you just send them round and round, you'll end up wailing 'the last one won't come out~ (T_T)', so first bring the bottom Kurumi down onto the floor: ↓↓→.
+(You'll use her again at the end, so she stands by there.) Bring the third Kurumi from the top to the left of the floor's entrance. The top two are made into a horizontal two, and she becomes its stopper.
+The place to make the horizontal two is the bottom-right corner of the ice field. Once the horizontal two is on the floor, finally go and fetch the Kurumi that had been the stopper. And then: a four-clear on top of the boy.
