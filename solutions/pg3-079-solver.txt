@@ -1,0 +1,24 @@
+# level pg3-079, board f25a8f82a141291a
+# 22 moves by --relax and the dynamic --carry (the same moves in two orders; this one --relax's), not proven (--refine, 84,445,177 positions, and a 40-million --improve round nothing shorter; A* 30 million nothing, 8 moves deep); the default search, --relocate, --plan, --carry, --carry --relocate, the dynamic --carry --relocate, GARDEN_WAY=1 with both and --boxes-as-cars with both nothing; checked rules only; the hint in part: the three gay tiles meet on the sunk Natsumi J6 and open J5, left of the buried Lemon, and K6; the boy last, from below up into J5; but the lesbian tile K8 slid onto the sunk Lemon K5 freezes both and is the stopper cutting the boy's throw from the box in P5 short on L5; the Lemon an upright frozen pair K5-K6, the Natsumi I2 a single fallen in I5
+L 11 8 D
+H 10 8 R
+H 11 8 D
+S 9 8 R
+S 10 8 R
+S 11 8 D
+~ 16 7 D
++ 9 2 U
+~ 3 3 U
+H 1 5 R
+H 9 5 U
+H 9 8 R
+H 10 2 L
+H 9 2 U
+H 9 5 R
+H 10 8 D
+S 11 7 D
+M 18 5 L
+M 12 5 D
+M 12 2 L
+M 11 2 L
+M 10 2 U
