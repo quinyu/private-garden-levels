@@ -1,0 +1,20 @@
+# level pg3-083, board 72cd3ec6cbfd2b05
+# 18 moves by the default search (first 25 after 312,434 positions, tidied 21; 10,991,526 in all), not proven (--refine from all three 18s nothing shorter, about 12.5 million positions each; a 40-million --improve round nothing shorter; A* 30 million nothing); six searches 18 (the default search, --relocate, --carry and the dynamic --carry with and without --relocate), the same moves in three orders; GARDEN_WAY=1 with and without --relocate 22, --plan nothing; checked rules only (survey_unchecked.py: 0 marks over 100,000 positions); the hint in part: the four Mikans cleared together in the top right, the bottom ones a lying pair first, but the boy moves once (up from J4 into the pit J5) and no square: the eight ice balls fill B1, C1, F1, G1 and B5, C5, F5, G5 (ice roads along ranks 1 and 5), the boy up into J5, the Mikan A1 along rank 1 into a pair I1-J1, up onto the sunk lesbian J4 (I4-J4, frozen), the Mikan A6 down to A5 and along rank 5 until she freezes on I5 beside the pair, the Mikan J6 down onto the boy in J5: all four Mikans and the boy gone
+I 4 1 L
+I 5 1 L
+I 8 1 L
+I 9 1 L
+I 2 6 D
+I 3 6 D
+I 6 6 D
+I 7 6 D
+M 10 4 U
+F 1 1 R
+F 4 1 R
+F 5 1 R
+F 8 1 R
+F 9 1 U
+F 9 2 U
+F 1 6 D
+F 1 5 R
+F 10 6 D
