@@ -1,0 +1,44 @@
+ground
+################
+#__._________55#
+###_######_###5#
+  #_##______O55#
+  #O#######_####
+  #O__##____#   
+  #O#######_####
+  #O##______O6##
+###_######_##6##
+##_.________66##
+################
+
+pieces
+................
+................
+................
+......a.b...n...
+................
+.....m..e.......
+................
+......c.d...o...
+................
+................
+................
+
+legend
+a b  girl1
+c d  girl4
+m  male
+e  ball
+n o  lesbian
+
+hint
+source: the user's screenshots, read line by line
+ja:
+最後の形は穴に落ちた縦２蜜柑と縦２桃の立体消し。
+桃の下には玉。
+玉をストッパーにして、先に蜜柑を穴に落とそう。
+桃も玉をストッパーにして運ぶけど、最初に下ろした桃の後に玉、
+そして次の桃と順番があるよ～！
+en:
+The final shape is a 3D clear of an upright Mikan pair and an upright Momo pair, fallen into the hole. Under the Momos, the ball. Use the ball as a stopper and drop the Mikans into the hole first.
+The Momos are carried with the ball as a stopper too, but there's an order: the first Momo you bring down, then the ball, and then the next Momo~!
