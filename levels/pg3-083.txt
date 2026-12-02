@@ -1,0 +1,54 @@
+ground
+############
+#...OO..OO.#
+#.OO66OO66O#
+#O66OO66OOO#
+#.OO66OO66O#
+#O66OO66OO.#
+#.OO..OO...#
+############
+
+pieces
+............
+.abc..de..f.
+............
+..........m.
+............
+............
+.g..hi..jkn.
+............
+
+fallen
+............
+............
+............
+..........l.
+............
+............
+............
+............
+
+legend
+a f g n  girl1
+b c d e h i j k  iceball
+l  lesbian
+m  male
+
+hint
+source: the user's screenshots, read line by line
+ja:
+右上角で４消し。
+男の子は動かさなくてもおーけー。
+↓
+
+↓
+下の蜜柑を先に横２。
+上の一番右の氷玉をストッパーにして↑。
+
+それを最後に→でクリア！
+en:
+A four-clear in the top-right corner. It's OK not to move the boy at all. ↓
+
+↓ First make a horizontal two of the bottom Mikans. Using the rightmost ice ball at the top as a stopper, ↑.
+
+Then, last of all, → it to clear!
