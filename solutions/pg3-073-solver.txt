@@ -1,0 +1,14 @@
+# level pg3-073, board d5f0b23343bce9ed
+# 12 moves by hand on the hint, worked out in four tests in the game (notes/pg3/pg3-073/), played by the user as test 4; proven shortest by A* (18,282,399 positions, 78 s); from the start the default search, --relocate and --carry --relocate nothing in 10 million, --plan stopped; checked rules only; exactly the hint: the bomb C6 up and right blows D7, the gay tile D8 drops in, meeting the gay tile fallen under the Kurumi square's E7; the bomb I9 down twice blows I7, the gay tile H9 right and down twice drops in, meeting the gay tile fallen under the Karin square's H7; the gay tiles G5 and I5 meet at H5 (pits H5, I5); the boy I3 left, up, up into the pit H5 under the Karin: the fallen Biwa square goes with him, and the Momo, Kurumi and Karin squares fall onto the sunk boys D4, F8, G8, all gone
+2 3 6 U
+1 3 7 R
+H 4 8 D
+2 9 9 D
+1 9 8 D
+H 8 9 R
+H 9 9 D
+H 9 8 D
+H 7 5 R
+M 9 3 L
+M 8 3 U
+M 8 4 U
