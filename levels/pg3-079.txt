@@ -1,0 +1,45 @@
+ground
+    ############    
+#####OOOOOOOOOO#####
+#OOOOO........OOOOO#
+#OO_OO________OO_OO#
+#OO_OO____O___OO_OO#
+#__OO____O_O___OO__#
+#OO_OO________OO_OO#
+#OO_OO________OO_OO#
+#OOOOO........OOOOO#
+#####OOOOOOOOOO#####
+    ############    
+
+pieces
+....................
+....................
+.........agl........
+................u...
+..........p.........
+.k.........q......m.
+....................
+...t................
+.........nh.........
+....................
+....................
+
+legend
+a q  girl6
+n p  girl8
+g h k  gay
+l  lesbian
+t u  trampoline
+m  male
+
+hint
+source: the user's screenshots, read line by line
+ja:
+兄貴を３つ使って、埋まってる夏実と檸檬の左側に穴を開けて、
+各女の子の横２を作る。
+穴の開いてる所に男の子を落とせばオッケー。(^。^)d
+男の子は最後は下から上だよ。
+ストッパーを使って中央に持ってくるのがコツ。
+en:
+Use three big brothers (gay tiles) to open holes to the left of the buried Natsumi and Lemon, and make a horizontal two of each girl. Drop the boy into the place where the hole is open and that's it (^o^)d
+At the end, the boy comes from below, upwards. The knack is to bring him to the centre using a stopper.
