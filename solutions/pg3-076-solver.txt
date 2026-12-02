@@ -1,0 +1,27 @@
+# level pg3-076, board fee0f6fc40590529
+# 25 moves, proven shortest by the default search's rounds (2,381,345 positions, 8 s); all eleven searches 25, each proven (--relocate, --plan, --carry, --carry --relocate, the dynamic --carry, both, GARDEN_WAY=1 with the default search and --relocate, --boxes-as-cars, both), two move sets (--plan's the second pair by another way); checked rules only (pg3-076's tests A and B first, as the engine had them, unmarked since); exactly the hint: the box D4 round by A4 and A5 right into the pit E5 (diagonally up-right of where it stood) as a jump pad; the Biwas thrown one at a time from A5 along rank 5, each across the pits onto the ice M5-P5 (a lying pair O5-P5), the lying pair O3-P3 left into the pits K3-L3 beside the boy sunk in J4, the pair O5-P5 down and left onto it, up into K4-L4: a four-clear to the boy's right
+G 1 4 U
+~ 4 4 L
+~ 3 4 L
+~ 2 4 L
+~ 1 4 U
+I 1 2 U
+~ 1 5 R
+G 1 6 D
+G 1 5 R
+I 1 4 U
+G 15 3 L
+G 14 3 L
+G 13 3 L
+G 12 3 L
+G 2 3 U
+G 2 4 L
+G 1 4 U
+G 1 5 R
+G 15 5 D
+G 15 4 D
+G 15 3 L
+G 14 3 L
+G 13 3 L
+G 12 3 L
+G 11 3 U
