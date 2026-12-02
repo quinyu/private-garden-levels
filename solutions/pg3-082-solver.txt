@@ -1,0 +1,23 @@
+# level pg3-082, board a6a8feef81f5ca50
+# 21 moves, proven shortest by A* (23,173,786 positions, 125 s); seven searches this 21 (the default search, --relocate, --relax, --carry and the dynamic --carry with and without --relocate), GARDEN_WAY=1 with and without --relocate another 21, A* a third (those two bring the boy down file C, not A); --refine from it nothing shorter (16,459,932 positions), the second --refine, the 40-million --improve round and --plan stopped once A* had proved it; checked rules only (survey_unchecked.py: 0 marks over 100,000 positions); exactly the hint: the lesbian B11 thrown from D11 and up into the pit L12, B5 thrown from D5 and up onto it (both frozen): the boy's stopper on L11; the boy round by L3 and L11 and thrown from D11 to A11; the lesbians out of file A (A6 down, thrown from D5 to L5 and back to G5, where it freezes beside the frozen lesbian G6: the wall; A10 to B10, A8 to B8, frozen there); the boy down file A, thrown from D5 and cut short onto F5 by the wall, up onto the sunk frozen Mikan pair at F6: the Mikans and the boy gone, the lesbian G6 sinks, the Lemon pair G7-H7 free; the Lemons not straight down: round by F7, F9, rank 9 and file L to K3-L3, left into F3-G3 under the sunk Lemon pair F4-G4: a fallen square F3-G4 above the sunk boy G2
+L 2 11 R
+L 12 11 U
+L 2 5 R
+L 12 5 U
+M 10 3 R
+M 12 3 U
+M 12 11 L
+L 1 6 D
+L 1 5 R
+L 12 5 L
+L 1 10 R
+L 1 8 R
+M 1 11 D
+M 1 5 R
+M 6 5 U
+S 7 7 L
+S 6 7 U
+S 6 8 U
+S 6 9 R
+S 11 9 D
+S 11 3 L
