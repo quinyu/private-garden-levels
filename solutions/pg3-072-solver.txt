@@ -1,0 +1,10 @@
+# level pg3-072, board 887fccf23c8e28fa
+# 8 moves, proven shortest by A* within the default search (2,819 positions); all five searches the same moves (one colour, nothing to carry, no males' way, no boxes); checked rules only; four Kurumis on crushed and cracked ice, the lesbian tile sunk in C3; exactly the hint (no four-clear, the Kurumis an L): A5 right to B5, E1 left to D1 and up into a lying pair C2-D2, A1 right to B1 and up the file B (B1 and B3 breaking, B2 worn) into an upright pair B4-B5, the lying pair left to B2-C2, the upright pair down to B3-B4, over the pit B3 (held by B4), stopped by it: an L; the boy G3 left along the ice onto the sunk lesbian tile C3, touching both pairs
+K 1 5 R
+K 5 1 L
+K 4 1 U
+K 1 1 R
+K 2 1 U
+K 3 2 L
+K 2 5 D
+M 7 3 L

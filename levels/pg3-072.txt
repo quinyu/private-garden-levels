@@ -1,0 +1,32 @@
+ground
+   ###   
+####O#   
+#66#O#   
+##66_####
+ #6O____#
+##556####
+#66#66#  
+#######  
+
+pieces
+.........
+.........
+.a.......
+.........
+...n...m.
+...b.....
+.c...d...
+.........
+
+legend
+a b c d  girl3
+m  male
+n  lesbian
+
+hint
+source: the user's screenshot, read line by line
+ja:
+４消しは出来ないよ～
+最後は胡桃がL字に組まれてクリア。
+en:
+You can't do a four-clear here~ At the end, the Kurumis are put together in an L shape and cleared.
