@@ -1,0 +1,18 @@
+# level pg3-078, board 9ba759b80e311254
+# 16 moves, proven shortest by the default search's rounds (1,187,294 positions, 2 s); --relocate, --carry, --carry --relocate, the dynamic --carry, both, and GARDEN_WAY=1 with the default search and --relocate the same moves (two orders), each proven; --plan stopped after 10 of 32 endings, none built; checked rules only (nothing on the board touches an unchecked rule); the hint in part: a vertical two and a horizontal two overlapping, the boy thrown in last, but not at the breakable ice: the ice ball A1 round to J7 as the stopper, the ice ball G6 into the pit I6 (ice), the Lemon J10 round by A10, A1, J1 to J6 and left into the pit F6 on the sunk Lemon F5 (a fallen upright pair F5-F6), C8 right into a lying pair I8-J8, round by A8, A1, I1 to I6-J6 and left onto E6-F6 over it, the boy O5 left over the pad M5, thrown onto H5, over the crushed ice G5 onto the fallen Lemon at F5
+I 1 1 R
+I 10 1 U
+I 7 6 R
+S 10 10 L
+S 1 10 D
+S 1 1 R
+S 10 1 U
+S 10 6 L
+S 3 8 R
+S 9 8 L
+S 1 8 D
+S 1 1 R
+S 9 1 U
+S 9 6 L
+S 6 6 L
+M 15 5 L
