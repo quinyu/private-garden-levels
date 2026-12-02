@@ -1,0 +1,34 @@
+ground
+##################
+#_OOOOOOOOOOOOOO_#
+#____OOOOO555____#
+#....OOOOOOOOO...#
+#...OOOOOOOOO....#
+#____555OOOOO____#
+#_OOOOOOOOOOOOO_O#
+##################
+
+pieces
+..................
+..................
+..................
+.a..t.....m..o....
+..b.n..........cc.
+.i................
+..................
+..................
+
+legend
+a b c  girl2
+t  trampoline
+i  iceball
+m  male
+n o  lesbian
+
+hint
+source: the user's screenshot, read line by line
+ja:
+ジャンプ台を右斜め上の穴にセット。
+枇杷を一つずつ運んで男の子の右で４消し。
+en:
+Set the jump pad into the hole diagonally up and to the right. Carry the Biwas over one at a time, and do a four-clear to the right of the boy.
