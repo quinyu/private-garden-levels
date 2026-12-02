@@ -1,0 +1,40 @@
+ground
+############      
+#__________#      
+#_OOOOOOOOO#      
+#_O________#      
+#_O_OOOOOO_#######
+#_O_OOO__O_#OOOOO#
+#_O_OOO6_O_OO^__O#
+#_O_OOO__O_#OOOOO#
+#_O_____.O_#######
+#_OOOOOOOO_#      
+#__________#      
+############      
+
+pieces
+..................
+..........a.......
+..................
+...b......c.......
+..................
+.......i..........
+......d........m..
+..................
+..................
+..................
+.j................
+..................
+
+legend
+a b c d  girl6
+i j  iceball
+m  male
+
+hint
+source: the user's screenshot, read line by line
+ja:
+最後は割れる氷のところで檸檬を横２、
+横２の左側で重なるように縦２を配置する。
+en:
+At the end, make a horizontal two of Lemons at the breakable ice, and place a vertical two so that it overlaps the left side of the horizontal two.
