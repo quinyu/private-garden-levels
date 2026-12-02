@@ -1,0 +1,40 @@
+ground
+  #########  
+  #__#O#__#  
+  #_______#  
+  #_______#  
+  ##_OOO_##  
+  #O_OOO_O#  
+  #O_OOO_O#  
+###O_###_O###
+#_____#_____#
+####__#__####
+  #___#___#  
+  #########  
+
+pieces
+.............
+.............
+.............
+.............
+.............
+....m...a....
+.............
+.............
+..........c..
+.....b.......
+....d........
+.............
+
+legend
+a b  girl8
+c d  girl7
+m  male
+
+hint
+source: the user's screenshot, read line by line
+ja:
+右のさやを→。
+右の夏実をさやの左に。
+en:
+Move the right Saya →. Put the right Natsumi to the left of the Saya.
