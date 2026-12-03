@@ -1,0 +1,67 @@
+ground
+##########  
+#322222232# 
+#OOOOOOOO33#
+#OOOOOOOO3O#
+#OOOOOOOO63#
+#OOOOOOOO6O#
+#OOOOOOOOOO#
+#OOOOOOOOO# 
+#OOOO#####  
+#OOOO#      
+#OOO.#      
+#....#      
+######      
+
+pieces
+............
+..d....a.b..
+............
+..........m.
+.........e..
+............
+............
+............
+............
+............
+....t.......
+.pqrs.......
+............
+
+fallen
+............
+............
+............
+..........l.
+........k...
+............
+.........c..
+.........c..
+............
+............
+............
+............
+............
+
+legend
+a b c  girl1
+d  ball
+e  iceball
+k l  lesbian
+m  male
+p q r s  car
+t  trampoline
+
+hint
+source: the user's screenshots, read line by line
+ja:
+４消し。
+ジャンプ台で半漁人を運んで男の子を一旦半漁人の方に避けてから
+女の子を運ぶのがミソ。
+
+女の子は縦２で運ぼう。
+最後はレズの上から下に落としてクリア。
+en:
+A four-clear. The trick is to carry the merman over with the jump pad and first move the boy out of the way, over to the merman's side, and only then carry the girls.
+
+Carry the girls as a vertical two. At the end, drop them from above the lesbian, downwards, to clear.
