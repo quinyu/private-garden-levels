@@ -1,0 +1,14 @@
+# level pg3-085, board 26120bec74c0aab9
+# 12 moves by the default search (first after 502,193 positions; 10,502,198 in all), not proven on the whole level (--refine nothing shorter, 26,607,794 positions; a 40-million --improve round and A* 30 million nothing shorter); proven shortest on a copy without the four mermen and the box (A* within the default search, 855,649 positions); eight searches the same moves (the default search, --relocate, --boxes-as-cars with and without --relocate, --carry and the dynamic --carry with and without --relocate), --plan nothing; checked rules only (survey_unchecked.py: 0 marks over 100,000 positions); the hint in part: a four-clear, the boy out of the way first and the Mikans carried as a vertical two, but the mermen and the box never move, and the last move is the pair ← into the pits H5-H6 beside the Mikan pair sunk in I5-I6, not a drop ↓ from above the lesbian: the Mikan I11 down to I10, the ice ball I8 up against her onto I9 and back into the pit its first move broke (I8 ice now), the boy J9 down to J8, left over the ice onto the lesbian sunk in H8 and down into the pit H7, the Mikan G11 right twice into an upright pair I10-I11, down one, down over the ice onto the sunk pair at I6, down onto I5-I6, left into H5-H6: a fallen square H5-I6 below the boy
+F 9 11 D
+I 9 8 U
+I 9 9 D
+M 10 9 D
+M 10 8 L
+M 8 8 D
+F 7 11 R
+F 8 11 R
+F 9 11 D
+F 9 10 D
+F 9 7 D
+F 9 6 L
