@@ -1,0 +1,72 @@
+ground
+ #####          ##### 
+ #O#O#          #O#O# 
+ #O_O#          #O_O# 
+ #O_O#          #O_O# 
+ #O_O#          #O_O# 
+ #O_O#          #O_O# 
+##O_O############O_O##
+#OO^OOOOOOOOOOOOOO^OO#
+#OO____OOO____OO__O__#
+#OO_OOOOOOOOOOOOOO_OO#
+##O_O############O_O##
+#.....#        #.....#
+#.....#        #.....#
+#.....#        #.....#
+#.....#        #.....#
+#######        #######
+
+pieces
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+.................f.g..
+..a.b...........h.i.j.
+...c............k.l.m.
+..d.e............nop..
+......................
+
+legend
+a b d e  lesbian
+c  male
+f h m p  girl1
+g j k n  girl3
+i o  trampoline
+l  iceball
+
+hint
+source: the user's screenshots, read line by line (the 2s full-width: notes/hint-study/digit_width.py)
+ja:
+消す場所は中央の穴に２×２を作り、その上にズラして２×２を作る。
+右側のクロス中央の穴にはジャンプ台をセットします。
+
+クロスの上側のジャンプ台に玉を止めることができれば、
+その玉をストッパーに女の子を全部左に運べますね。
+
+☆ジャンプ台の上に氷玉を止めるコツ
+まず、ジャンプ台を↑で穴に落としたら
+氷玉、ジャンプ台の順で上側に詰めます。
+
+次に女の子を交互に詰めていき、順々に下側へ移動させれば
+ジャンプ台のところに氷玉を止められるよ。
+
+左側の男の子を右に移動させるのに丁度良い位置に持っていくためには
+レズを全部使い切らないとね。
+en:
+Where to clear: make a 2×2 in the central hole, and on top of it make another 2×2, shifted. Set a jump pad in the hole at the centre of the right-hand cross.
+
+If you can stop a ball on the jump pad at the top of the cross, you can use that ball as a stopper to carry all the girls to the left.
+
+☆ The knack of stopping the ice ball on a jump pad: first, once you've dropped a jump pad into the hole with ↑, push the ice ball and then a jump pad, in that order, up against the top.
+
+Next, push the girls up one after another, alternating, and move them down in turn, and you can stop the ice ball at the jump pad.
+
+To bring the boy on the left to just the right place for moving him right, you'll have to use up all the lesbian tiles.
