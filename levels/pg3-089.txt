@@ -1,0 +1,56 @@
+ground
+###########
+#......OOO#
+#......OOO#
+#......OOO#
+#......OOO#
+#......OOO#
+#......OOO#
+###########
+
+pieces
+...........
+.a.b.c.....
+..d.e.f....
+.g.h.i.....
+..j.k.l....
+...m.n.....
+.op........
+...........
+
+legend
+a b c d e f g h i j k l m n  girl5
+o  car
+p  male
+
+hint
+source: the user's screenshots, read line by line (the 2s full-width: notes/hint-study/digit_width.py)
+ja:
+２×２を３個、横２を１個をうまく組み合わせると同時に消せるよ。
+花梨がごちゃごちゃいるけど全部横２にすると楽だね。
+
+で、どの横２をどこへと説明できないので大雑把な手順を説明するよ。
+まずは穴の中央付近に落として２×２を作る。
+
+その上に右半分が重なるように、右へ一マスずらした２×２を作る。
+落ちてる２×２は左半分がちゃんと見えてるかな。
+
+次は見えてる半分の上側が隠れるように２×２を作る。
+なぁ～んかもう見えてきたかな。
+最後の男の子は床の上からじゃなくて
+
+車の上から女の子に向かうよ。
+en:
+Combine three 2×2s and one horizontal two cleverly and you can clear them all at once. There's a jumble of Karins,
+but it's easy if you make them all horizontal twos.
+
+I can't explain which horizontal two goes where, so I'll give a rough procedure. First, drop them in near the middle
+of the hole and make a 2×2.
+
+On top of it, make a 2×2 shifted one cell to the right, so that it covers the fallen one's right half. Can you still
+see the left half of the fallen 2×2 clearly?
+
+Next, make a 2×2 so that it hides the upper part of the half still showing. Starting to see it coming now? The last
+boy goes for the girls not from on top of the floor but
+
+from on top of the car.
