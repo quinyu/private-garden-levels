@@ -1,0 +1,45 @@
+ground
+         ###   
+  ########O### 
+  #____O#____# 
+  #____O#____# 
+###_____O____##
+#____________O#
+###____OO65__##
+  #____OO65__# 
+ ##____OO65__# 
+ #_____O#____# 
+ #########_### 
+         #_#   
+         ###   
+
+pieces
+...............
+...............
+...a........b..
+.........c.....
+........d......
+.e.............
+...............
+...............
+...............
+..f.........g..
+...............
+..........h....
+...............
+
+legend
+a f  girl7
+b g  girl6
+c  car
+d  lesbian
+e h  male
+
+hint
+source: the user's screenshot, read line by line (the 2s full-width: notes/hint-study/digit_width.py)
+ja:
+さやも檸檬も横２にしないとクリアーできないかもね。
+２ことも横２にしたらレズでフリーズさせておっしまい！
+en:
+You may not be able to clear Saya and Lemon unless you make each of them a horizontal two. Once both are horizontal
+twos, freeze them with the lesbian and that's it, done!
