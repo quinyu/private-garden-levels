@@ -1,0 +1,54 @@
+ground
+  ########  
+ #........# 
+#..####....#
+#.#    #OO.#
+##    ##.O.#
+     #.O..# 
+     #.O^#  
+##    ##..# 
+#.#    #...#
+#..####....#
+#..........#
+ #........# 
+  ########  
+
+pieces
+............
+..a......q..
+.bc.........
+.d......ef..
+.........fr.
+.......g....
+.......g....
+............
+.h........u.
+.jk.......m.
+.il.......n.
+..op....st..
+............
+
+legend
+a b c d  girl3
+e f j  girl4
+g h i  girl5
+k l o p  girl2
+m n  male
+q  bomb5
+r  bomb2
+s  bomb15
+t  bomb13
+u  trampoline
+
+hint
+source: the user's screenshots, read line by line
+ja:
+新アイテム、爆弾とジャンプ台の練習ってとこかな。
+ノーヒントで行こう！
+爆弾はストッパーがあると、数を調整できるよ。
+
+ジャンプ台はストッパーがあれば5コ先じゃなくても止まるよ。
+en:
+New items: call it practice with bombs and jump pads. Let's go with no hint! With a stopper, you can adjust a bomb's count.
+
+With a stopper, a jump pad stops you even if it isn't five cells ahead.
