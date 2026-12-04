@@ -1,0 +1,19 @@
+# level pg3-092, board af900dc316042e15
+# 17 moves by --refine from the searches' 18 (the 17 at 12 s, from the cut after move 10, the rest proven fewest from there; its second pass unfinished at the 15-minute cap), tidied and regrouped; --refine from the 17 nothing shorter (its first pass, 145,809,828 positions, 1,341 s, ended by itself); not proven (a 40-million --improve round nothing shorter, 40,000,018 positions; A* 30 million nothing, 6 moves deep: the estimate is 1 at every position along the 17); seven searches 18, the same moves (the default search, --relocate, --relax, --carry, --carry --relocate, the dynamic --carry with both), --plan nothing; GARDEN_WAY and --boxes-as-cars don't apply; checked rules only (survey_unchecked.py: nothing it could show); the hint's point: the frozen Biwa on the lesbian sunk in G7 cleared before any other frozen girl is used, all four Biwas at once by the right boy M7 (frozen lying pairs G7-H7 and H6-I6, the Biwas sticking or freezing as they come), which frees the Karin F7, the Mikan pair E7-E8 and the Kurumi E6; before it the bottom boy G1 takes a Mikan pair slid from H2-H3 onto G2-G3; after it the top boy G13 a Karin pair slid along ranks 11-12 into G11-G12, and the left boy A7 right into D7 among a Karin pair D8-D9, the Mikan pair E7-E8 and a Kurumi square D5-E6
+F 5 12 D
+F 5 3 R
+F 8 3 L
+G 8 11 D
+G 11 7 D
+G 11 6 L
+G 9 3 U
+M 13 7 L
+N 6 7 U
+N 6 9 L
+N 2 9 R
+K 6 10 D
+K 11 5 L
+K 5 6 L
+N 11 11 L
+N 3 12 R
+M 1 7 R
