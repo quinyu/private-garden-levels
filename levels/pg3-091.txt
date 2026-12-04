@@ -1,0 +1,39 @@
+ground
+ ################# 
+ #O6666666OOOOO_O# 
+ #OO666666OOOOO_O# 
+ #OO666666OOOOO_O# 
+ #55655566OOOOO_O# 
+ #O665O566OOOOO_O# 
+##6____________O###
+#_________OOOOO_OO#
+#6566#########OOOO#
+######       ######
+
+pieces
+...................
+..a..bc........d...
+...................
+..ee...............
+..f................
+...g..h............
+.............i.....
+.........j.........
+..k................
+...................
+
+legend
+b e g  girl2
+c f i k  girl3
+a d  male
+h  lesbian
+j  car
+
+hint
+source: the user's screenshot, read line by line (the 2s full-width: notes/hint-study/digit_width.py; the ４ by its advance)
+ja:
+穴に落ちてるレズブロックの上で２×２を作って、それに枇杷を着けると
+フリーズして４消し・・・ってなんのことかわからないね。
+en:
+Make a 2×2 on top of the lesbian block that has fallen into the hole; attach a Biwa to it and it freezes, a
+four-clear… you've no idea what I'm on about, have you.
