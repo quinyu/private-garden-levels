@@ -1,0 +1,12 @@
+# level pg3-090, board 66ade858c06a3603
+# 10 moves, proven shortest by A* within the default search (60,193 positions); nine searches the same moves (--relocate, --plan, the four --carry searches, GARDEN_WAY=1 with both), --relax another 10 (144,038 positions); checked rules only (nothing on the board touches an unchecked rule: 0 marks over 2,000,000 positions from the start); exactly the hint, each colour a horizontal two frozen through the lesbian tile sunk in H8: the car I9 right to L9 as the stopper, the Lemon L3 up to L8 and left onto the sunk lesbian H8 (frozen there), the Lemon L10 left to I10 and down into a frozen pair H8-I8; the Saya C10 down into a pair B3-C3, right to F3-G3 (held over the pit G3 by F3), up files F-G until frozen on F8-G8 beside the frozen Lemon; the boy A7 right into F7 under the Saya pair, the boy J1 up column J into J8 beside the Lemon pair
+C 9 9 R
+S 12 3 U
+S 12 8 L
+S 12 10 L
+S 9 10 D
+T 3 10 D
+T 2 3 R
+T 6 3 U
+M 1 7 R
+M 10 1 U
