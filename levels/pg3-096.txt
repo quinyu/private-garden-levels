@@ -1,0 +1,67 @@
+ground
+       ######
+########....#
+#...........#
+#.OOOO......#
+#.OO#O......#
+#.OOOOO#OOOO#
+#.OOOOO#OOOO#
+#.OOOOO.....#
+#O.OOOOOOOOO#
+#OOOOOOOOOOO#
+#OOOOO.OOOOO#
+#OOOOO......#
+#############
+
+pieces
+.............
+........abcd.
+........efgh.
+........ijkl.
+........mnop.
+.............
+.............
+......q..rst.
+.............
+......u......
+......v......
+......w....x.
+.............
+
+legend
+a b e f  girl2
+c d g h  girl1
+i j m n  girl4
+k l o p  girl3
+q r s t  girl5
+u x  male
+v w  trampoline
+
+hint
+source: the user's five screenshots, read line by line, enlarged; the arrows counted by pixel
+ja:
+女の子４人の２×２を男の子一つで消すので立体的な組み合わせが必要だよ。
+左側の花梨を←←←←で床に落とす。
+次の花梨は←←←←←↓で床に落とす。
+これは上側の四人の女の子の台にするので、まだ消しちゃだめだよ。
+桃を横２にして左から回って花梨の隣へ落とす。
+次の桃も同様に落とすけど、先に落ちてる桃の下側へ２×２になるように。
+桃と花梨は横に揃った高さ（？）で。
+枇杷は、下半身が桃と花梨を土台にするように２×２。
+桃の下半身に胡桃の頭を乗せて２×２。
+蜜柑はわかるでしょ。
+花梨を２×２になるよう落とすと消えるね。
+ジャンプ台はどこに落とすかはもうわかるわね。
+en:
+The 2×2s of four girls are cleared with a single boy, so you need a three-dimensional combination.
+Drop the left-hand Karin to the floor with ←←←←.
+Drop the next Karin to the floor with ←←←←←↓.
+This one becomes the stand for the four girls above, so don't clear it yet.
+Make the Momos a horizontal two, bring them round from the left, and drop them next to the Karins.
+Drop the next Momos the same way, but so they make a 2×2 below the Momos that fell first.
+The Momos and the Karins side by side, at the same height (?).
+The Biwas: a 2×2 whose lower half rests on the Momos and the Karins as its base.
+Put the Kurumis' heads on the Momos' lower half: a 2×2.
+The Mikans: you can work that one out, right?
+Drop the Karins so they make a 2×2, and it all clears.
+And where to drop the jump pad, you already know by now.
