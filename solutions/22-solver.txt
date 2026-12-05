@@ -3,6 +3,7 @@
 # in compare_runs.py's runs the morning after the A* night (--limit 20000 --fallback-limit 30000); tidied and regrouped, the
 # same moves; a 40-million --improve round from it with the males' and girls' moves added up nothing shorter (40,000,013
 # positions). No unchecked rule (--play, C and Python the same). Replaces the played 27 (22-played.txt).
+# Played in the game by the user, as written.
 G 5 2 R
 F 5 3 D
 G 4 3 R
