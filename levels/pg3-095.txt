@@ -1,0 +1,39 @@
+ground
+####         ######  
+#O.###########OOOO## 
+#O....OOOOOOO#OOOOO##
+#O....OOOOOOOOO.O#OO#
+#O....OOOOOOO..O__O##
+#O....OOOOOOOOO.O#OO#
+#O....OOOOOOO#OOOOO##
+#O.###########OOOO## 
+####         ######  
+
+pieces
+.....................
+..a..................
+..bcde...............
+..fghi...............
+.....................
+..jklm.........n.....
+..opqr...............
+..s..................
+.....................
+
+legend
+e g h i  girl4
+k l m r  girl1
+n  male
+c p  trampoline
+d q  ball
+b f j o  bomb1
+a s  bomb10
+
+hint
+source: the user's screenshot, read line by line, enlarged
+ja:
+女の子はみんな右側へ飛ばさないとクリアーできないね。
+てことは、狭いところでくっつかないよう頑張ってね。
+en:
+You can't clear it unless every girl is thrown over to the right side.
+Which means: do your best not to let them stick together in the narrow space.
