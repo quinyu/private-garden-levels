@@ -1,0 +1,115 @@
+ground
+###################
+#........#........#
+#........#........#
+#.................#
+#.....#.OO.#......#
+#.....#.OO.#......#
+##OOO.O#OO#O.OOOO##
+ ##OOO.OOOOO.OOO## 
+  ##OOOOOOO.OOO##  
+   ##OOOOOOOOO##   
+    ##OOOOOOO##    
+     #########     
+
+pieces
+...................
+.abcdefgh.ijklmnop.
+.abcdefgh.ijklmnop.
+.q...............r.
+.s...............t.
+.u...............v.
+...................
+...................
+...................
+...................
+...................
+...................
+
+legend
+b o  girl1
+e l  girl2
+d m  girl3
+h i  girl4
+c n  girl5
+g j  girl6
+f k  girl7
+a p  girl8
+u v  male
+s t  car
+q r  trampoline
+
+hint
+source: the user's screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py; screen 5's く, drawn as <, a typo of こ, read so)
+ja:
+これってパンツぅ・・・？
+全員勢ぞろい。どのコがお好きぃ？
+
+最後の組み方だけ教えてあげるわね。
+ぞろぞろ移動するだけだから。カンタン。
+↓
+
+↓
+ジャンプ台は左の桃の下に落とす。
+これは最後に男の子が飛ぶの。
+
+その、ジャンプ台の下に２マスあけて女の子（桃）の２×２。
+わかりやすいように名前つけちゃうからね。（どんな女の子でも良いよ）
+ジャンプ台の下延長線上には女の子の右側があるよ。
+
+その下に２×２の胡桃。くの上に重ねて２×２の花梨。
+桃と胡桃の右側に檸檬の２×２。
+檸檬の上半身が桃、下半身が胡桃に接してるよ。
+
+檸檬の上にずらして重ねてさやの２×２。檸檬の下半身だけ見えてま～す。
+さやの左側、ようするに花梨の上側（左にずらして）に枇杷の２×２。
+上から見るとね、桃の右半身、檸檬の下半身が見えてる状態。
+
+これで、一回目クリア。
+胡桃と檸檬が残ってるね。
+
+コレをモトにして、あと蜜柑と夏実だ。頑張れっ！
+↓
+↓
+
+胡桃の上、右部分と檸檬の右、上部分を男の子を入れる穴にして、
+上手に囲むように蜜柑と夏実を配置。
+ほい、男の子を飛ばしましょう。
+
+えっと、車が残ってるね・・・。
+en:
+Is this… panties…?
+The whole cast, all lined up. Which girl do you like?
+
+I'll only tell you how to put them together at the end.
+All you do is move them along, one after another. Easy.
+↓
+
+↓
+Drop the jump pad below the left Momo.
+This is the one the boy jumps from at the end.
+
+Below that jump pad, leave two cells empty, then a 2×2 of girls (Momo).
+I'll give them names so it's easy to follow (any girls will do).
+The girls' right-hand side lies on the line straight down from the jump pad.
+
+Below that, a 2×2 of Kurumi. Stacked on top of it, a 2×2 of Karin.
+To the right of the Momo and the Kurumi, a 2×2 of Lemon.
+The Lemon's upper half touches the Momo, its lower half the Kurumi.
+
+Stacked on the Lemon, shifted, a 2×2 of Saya. Only the Lemon's lower half shows.
+To the left of the Saya, that is, above the Karin (shifted left), a 2×2 of Biwa.
+Seen from above, the Momo's right half and the Lemon's lower half are showing.
+
+That's the first clear.
+The Kurumi and the Lemon are left over.
+
+Building on that, now the Mikan and the Natsumi. Keep going!
+↓
+↓
+
+Make the right part above the Kurumi and the upper part right of the Lemon the hole the boy goes into,
+and set the Mikan and the Natsumi neatly round it.
+There, let's send the boy flying.
+
+Er, the car's left over…
