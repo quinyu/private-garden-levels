@@ -1,0 +1,69 @@
+ground
+         #########
+         #.......#
+##########.......#
+#O66.OOOOO.......#
+#O66.O#OOO.......#
+#O66.OOOO........#
+#O66.O#OO........#
+#O66.O#OOOOOOOOOO#
+#O66.OOOOO#O#O#OO#
+#OOOO..OO#########
+#OOOO..OO#        
+##########        
+
+pieces
+..................
+..........abcdefg.
+..........hijklmn.
+....o........pqrs.
+.............tuvw.
+..................
+.............x....
+..................
+..................
+..................
+..................
+..................
+
+legend
+f m  girl1
+p q t u  girl4
+g n  girl5
+d e k l  girl6
+r s v w  girl7
+b c i j  girl8
+o x  male
+a  gay
+h  trampoline
+
+hint
+source: the user's screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py; the arrows counted by their ink)
+ja:
+女の子達いっぱいいるねぇ。
+右側の男ブロックで二人消して、
+そのときジャンプ台のセットする場所を確保してね。
+
+最初の二人は誰でもいいんだけど、
+並びから桃とさやが手っ取り早いのでその二人を消すかね。
+桃はそのまま←へどんどん動かし落として２×２を作る。
+
+さやは横２にして←へ動かし桃の上へ、
+桃の右半分が見えるように２×２にする。
+ジャンプ台をどかし、兄貴↓↓↓↓←、
+
+右側の男の子↑↑←←←←でみんな消える。
+兄貴が床を消して作った穴へジャンプ台を落として、
+
+そこから全部左側に飛ばし、下の穴を利用して立体消し。
+２×２が２個と横２が２個の立体消し。
+en:
+There sure are a lot of girls. Clear two of them with the boy block on the right, and while doing that, secure the place where the jump pad will be set.
+
+The first two can be anyone, but from the way they're lined up, Momo and Saya are quickest, so let's clear those two. Keep moving the Momos ← (left) as they are, drop them, and make a 2×2.
+
+Make the Sayas a horizontal two, move it ←, onto the Momos, and make a 2×2 so that the right half of the Momos stays visible. Move the jump pad out of the way; the gay tile ↓↓↓↓←,
+
+the boy on the right ↑↑←←←←, and they all disappear. Drop the jump pad into the hole the gay tile made by destroying the floor,
+
+and from there throw them all to the left side and use the hole below for a 3D clear: a 3D clear of two 2×2s and two horizontal twos.
