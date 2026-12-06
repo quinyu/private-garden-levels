@@ -1,0 +1,26 @@
+# level pg3-108, board 9e1cafbf76914c2e
+# 24 moves by --refine from the searches' 25 (all six the same 25: the default search, --relocate, --carry and --carry --relocate in both modes; --plan nothing; --relax doesn't apply (one colour), GARDEN_WAY doesn't apply, no boxes), not proven (the refine's second pass, 118,642,536 positions in all, and a 40-million --improve round from the 24 nothing shorter); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint's ending, not its way there (the lesbian touched, the floor broken): three fallen Lemon squares round the pit E5, D6-E7 above it, C4-D5 left of it, E3-F4 below it (frozen by the sunk lesbian F5, and the others with it), the boy K5 left over the lesbian into E5 just in front of it: all three at once
+S 4 6 U
+S 3 6 R
+S 4 6 U
+S 4 7 R
+S 5 5 U
+S 5 6 L
+S 4 4 U
+S 3 5 U
+S 3 4 U
+S 5 4 L
+S 4 4 R
+S 5 4 R
+S 2 4 R
+S 3 4 R
+S 4 4 R
+S 2 5 D
+S 2 4 R
+S 3 6 D
+M 11 5 L
+M 10 5 L
+M 9 5 L
+M 8 5 L
+M 7 5 L
+M 6 5 L
