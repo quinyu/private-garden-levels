@@ -1,0 +1,17 @@
+# level pg3-107, board 175af9cadbdf1805
+# 15 moves, proven shortest by the default search's rounds (2,243,326 positions, 6 s); all six searches the same moves, each proven (--relocate's rounds 2,227,157 positions; --carry, --carry --relocate, the dynamic --carry and both); --plan nothing; --relax doesn't apply (one colour), GARDEN_WAY doesn't apply, no boxes; tidying nothing shorter; checked rules only (survey_unchecked.py: nothing on the board can show one); not the hint's route (no Saya dropped into a hole, no 3D clear, the boy down from E3, not in from the left): the gay tile F3 right onto K3 against the Saya L3 and down to K1, the boy up to E3; the Saya A1 right onto the sunk gay tile at D1, then along rank 1 onto J1 against the gay tile K1 and up to J3; the Saya pair A2-A3 down to A1-A2 and right onto D1-D2, its lower block on the sunk gay tile; the gay tile K1 left onto E1 against it; the Saya pair L1-L2 left onto F1-F2 against the gay tile; the Saya L3 down to L1, the Saya J3 right to L3 and down onto L2 (a pair L1-L2), that pair left onto G1-G2 (a square F1-G2); the boy E3 down onto E2 between the pair and the square, the gay tile E1 below him: all gone at once
+H 6 3 R
+H 11 3 D
+M 5 2 U
+T 1 1 R
+T 4 1 R
+T 10 1 U
+T 1 3 D
+T 1 2 R
+H 11 1 L
+T 12 2 L
+T 12 3 D
+T 10 3 R
+T 12 3 D
+T 12 2 L
+M 5 3 D
