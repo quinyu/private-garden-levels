@@ -1,0 +1,40 @@
+ground
+###############
+#_____________#
+#_###_###_###_#
+#_____________#
+###############
+
+pieces
+...............
+...m...c...b...
+...............
+.......k.......
+...............
+
+legend
+b  girl2
+k  girl3
+c  car
+m  male
+
+hint
+source: the user's three screenshots, read line by line, enlarged
+ja:
+どっどっかで見たかなコレ。(@@;)
+でも同じ手口は通用しないよ。
+今回は胡桃がストッパー役で大活躍。
+最初に車をストッパーにして、枇杷を←。
+胡桃をぐるっと回して今度は車のストッパーにする為に枇杷の隣へ。
+・・・あぁこれ以上は答えになっちゃうかな・・・。
+枇杷をどかして、車を動かしたら、胡桃をまたぐるっと戻す。
+もうできるよね！
+en:
+Have I s-seen this somewhere before? (@@;)
+But the same trick won't work.
+This time the Kurumi does great work as the stopper.
+First use the car as a stopper and move the Biwa ←.
+Bring the Kurumi all the way round and put her next to the Biwa, this time as the car's stopper.
+...Ah, any more and it'd be the answer...
+Move the Biwa out of the way, and once the car has moved, bring the Kurumi all the way back round again.
+You can do it now, can't you!
