@@ -1,0 +1,20 @@
+# level pg3-113, board feb9ee2b3be6743f
+# 18 moves, not proven shortest: six searches the same moves (the default search, --relocate, --carry and --carry --relocate in both modes; --plan nothing); --refine from it (11,960,044 positions) and a 40-million --improve round (35,700,001 positions, its 4 GB cap) nothing shorter; tidied and regrouped
++ 1 10 R
++ 2 10 D
++ 1 8 R
+C 3 10 D
+C 3 9 L
+C 1 9 D
+C 1 1 R
+C 3 1 U
+C 3 7 D
++ 11 8 U
+L 9 1 U
++ 2 8 D
++ 2 6 R
++ 3 6 R
++ 10 6 U
+L 9 9 D
+M 9 10 D
+M 9 9 R
