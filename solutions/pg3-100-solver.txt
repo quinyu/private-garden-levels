@@ -1,0 +1,13 @@
+# level pg3-100, board 7a06928cef7f36e7
+# 11 moves, proven shortest by A* within the default search (39,047 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint, its hole towards the bottom, in two clears: the Karin K6 left onto G6 against the Biwa F6, that Biwa up into an upright pair F7-F8, the gay tile B6 right onto F6, the Kurumi A6 right onto E6 against it, the gay tile F4 up onto F5 (both gone: the hole F5-F6), the Biwa pair down into it, the boy F10 down onto it at F6 between the Kurumi and the Karin (all four gone); then the ice ball F11 down into F6 (ice), the lesbian tile F3 up into the pit F5, the Mikan F1 up onto it (frozen), the boy F12 down onto F6 against her
+N 11 6 L
+G 6 6 U
+H 2 6 R
+K 1 6 R
+H 6 4 U
+G 6 8 D
+M 6 10 D
+I 6 11 D
+L 6 3 U
+F 6 1 U
+M 6 12 D
