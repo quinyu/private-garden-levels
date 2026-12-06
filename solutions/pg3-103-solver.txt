@@ -1,0 +1,18 @@
+# level pg3-103, board 8e5d15b00c5a2b3f
+# 16 moves by GARDEN_WAY=1 with the default search (with --relocate the same moves), proven shortest by its rounds (2,528,058 positions, 9 s); the other seven searches 16 too, each proven (the default search's rounds 3,152,798 positions), another move set using the left lesbian A6 (slid into the pit D6, the pair stopping on it, frozen) (the default search, --relocate, --plan, the four --carry searches; --relax doesn't apply: one colour; no boxes); tidying nothing shorter; checked rules only (survey_unchecked.py: nothing on the board can show one); the hint in part, no square (its 4-clear, a 2x2, the author thinks impossible): the right Momo I6 left into the pit F6, the upper ball F9 down over her into F4 and the lower ball D1 up into D4 (both floor now), the right lesbian I4 up into the pit I5, the boy E5 right onto it; the bottom Momo F1 up to F4 and left onto D4, the left Momo A4 right into a lying pair C4-D4, up to C6-D6 half over the pit D6, the top Momo D9 down against it onto D7; the pair down to C4-D4, right to D4-E4, up to D6-E6, the top Momo right to F7; the boy up to I6 and left along rank 6 onto the fallen Momo at F6 against the pair: all four Momos at once; the left lesbian A6 never moves
+J 9 6 L
+B 6 9 D
+L 9 4 U
+M 5 5 R
+B 4 1 U
+J 6 1 U
+J 6 4 L
+J 1 4 R
+J 3 4 U
+J 4 9 D
+J 3 6 D
+J 3 4 R
+J 4 4 U
+J 4 7 R
+M 9 5 U
+M 9 6 L
