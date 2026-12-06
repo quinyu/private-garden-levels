@@ -1,0 +1,34 @@
+ground
+##############
+#___5^O^5____#
+#___5^OO65OO_#
+#__5^OOO65___#
+#__5^OO65OO__#
+#_5^OO65_____#
+#_5^OOO5OO___#
+#5^OOO^5_____#
+##############
+
+pieces
+..............
+..............
+.m........ag..
+..............
+.n.......bh...
+..............
+.o......ic....
+..............
+..............
+
+legend
+m n o  male
+a b c  girl5
+g h i  gay
+
+hint
+source: the user's screenshot, read line by line, enlarged (its ２ full-width: notes/hint-study/digit_width.py)
+ja:
+ジャーンプじゃーんぷ…あれっ。
+下２コの男の子をうまくまわしてね。
+en:
+Jump, jump… huh? Steer the bottom two boys round nicely.
