@@ -1,0 +1,47 @@
+ground
+##############
+#OOOOOOOOOOOO#
+#OOOOOOOOOOOO#
+#OO.2OOOOOOOO#
+#O.223O.....O#
+#O2222OOO.O.O#
+#OO..OOOOOOOO#
+#OOOOOOOOOOOO#
+#OOOOOOOOOOOO#
+##############
+
+pieces
+..............
+..............
+..............
+...ab.........
+..cdefm....n..
+..ghij........
+...kl.........
+..............
+..............
+..............
+
+legend
+a b c d e f g h i j k l  girl6
+m  lesbian
+n  male
+
+hint
+source: the user's three screenshots, read line by line, enlarged (the ４ and the １２ full-width: notes/hint-study/digit_width.py, the 4's advance)
+ja:
+レズの手前に男の子を落とす形でクリア。
+あとはレズブロックに触れないようにと、
+床が壊れないようどう落としていくかを考えれば簡単！
+
+４消しのトリプル！
+余談：クリアには関係無いけど
+　　檸檬の「ふにぃ～」１２連発が聞ける。
+
+だから何だと言われればそれまでなんだけど。なんか好きっ。
+en:
+Clear it by dropping the boy just in front of the lesbian. After that, it's easy once you work out how to drop them without touching the lesbian block and without breaking the floor!
+
+A triple four-clear! An aside, nothing to do with clearing: you get to hear Lemon's 'funii~' twelve times in a row.
+
+If you ask 'so what?', that's all there is to it. But I kind of like it.
