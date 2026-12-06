@@ -1,0 +1,41 @@
+ground
+#####  ###  ######
+#...####_####....#
+#...____O____....#
+#...####_####....#
+#####  #.#  ######
+       ###        
+
+pieces
+..................
+.g.h....m.....l.q.
+..nx..........ef..
+.i.j....t.....o.r.
+........u.........
+..................
+
+fallen
+..................
+..................
+........s.........
+..................
+..................
+..................
+
+legend
+e  girl4
+f  girl8
+g h i j  gay
+l o q r s  lesbian
+t u  trampoline
+m n  male
+x  bomb4
+
+hint
+source: the user's screenshot, read line by line, enlarged
+ja:
+爆弾は中央で埋まっているレズの右側を爆破する用です。
+固まってる桃は男の子をくっつけて消しましょう。
+en:
+The bomb is for blowing up the cell to the right of the lesbian buried in the centre.
+Clear the frozen Momo(s) by bringing a boy up against them.
