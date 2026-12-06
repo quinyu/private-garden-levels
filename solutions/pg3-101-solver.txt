@@ -1,0 +1,16 @@
+# level pg3-101, board 0beb8abbc753d334
+# 14 moves, proven shortest by A* within the default search (17,864 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); exactly the hint: the car G3 left onto D3 against the boy, the Biwa K3 left onto E3 against it; the Kurumi G1 round by M1 and M3 onto F3 against the Biwa; the Biwa down to E1, the car right onto E3 against the Kurumi; the Kurumi back round by M3 and M1 onto F1 against the Biwa; the Biwa up into the passage E2 under the car; the boy C3 round by A3 and A1 along rank 1 onto E1, touching both
+C 7 3 L
+G 11 3 L
+K 7 1 R
+K 13 1 U
+K 13 3 L
+G 5 3 D
+C 4 3 R
+K 6 3 R
+K 13 3 D
+K 13 1 L
+G 5 1 U
+M 3 3 L
+M 1 3 D
+M 1 1 R
