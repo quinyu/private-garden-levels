@@ -1,0 +1,13 @@
+# level pg3-099, board bd34a7037792df05
+# 11 moves, proven shortest by A* within the default search (25,473 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint in part, its colours' roles swapped: the Mikans carried up one at a time into a lying pair A9-B9 in the top left (A5 by C5, B5 and up column B, D1 by B1 and up column B), the Karins a lying pair B5-C5 made in the middle (A1 up to A5, D5 left to C5) moved up to B8-C8, not upright; the boy D9 left onto C9 between the two pairs
+F 1 5 R
+F 4 1 L
+N 1 1 U
+F 3 5 L
+N 4 5 L
+F 2 5 U
+F 2 9 L
+F 2 1 U
+N 1 5 R
+N 2 5 U
+M 4 9 L
