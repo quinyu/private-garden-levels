@@ -1,0 +1,19 @@
+# level pg3-109, board fc215720f7062fd1
+# 17 moves by --refine from --relax's 27 (27 to 19, then 17; its third pass nothing shorter, 142,219,248 positions, 396 s in all); the searches: the default search, --relax and --boxes-as-cars 27 (the same moves, --relax's in another order), GARDEN_WAY=1 34, --relocate, --plan, --carry and --carry --relocate in both modes, GARDEN_WAY=1 --relocate and --boxes-as-cars --relocate nothing; --refine from the default search's 27 nothing shorter (76,164,746 positions, 203 s); not proven (a 40-million --improve round from the 17 nothing shorter, 40,000,001 positions); checked rules only (survey_unchecked.py: no mark in 100,000 positions from the start; --play marks none); exactly the hint's second way: the box a jump pad in B2 (second from the bottom left), the ball filling B1 (broken by the car's and the box's passing) as the stand before it, three gay tiles cleared at once on B7 (B6 a pit), so no Kurumi four-clear: a Kurumi pair fallen in B5-B6, the boy L7 thrown down from J6 onto J1, along rank 1 to B1, thrown up from B2 into the pit B7 among the sunk Kurumi pair B8-C8, the Mikan pair A6-A7 and the Kurumi pair B5-B6: all three at once
+C 8 1 L
+~ 9 1 L
+K 2 6 D
+H 3 6 L
+H 3 8 L
+H 2 8 D
+K 1 7 D
+K 1 6 R
+c 10 7 D
+B 10 1 L
+~ 1 1 R
+~ 2 1 U
+M 12 7 L
+M 11 7 L
+M 10 7 D
+M 10 1 L
+M 2 1 U
