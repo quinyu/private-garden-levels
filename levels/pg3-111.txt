@@ -1,0 +1,46 @@
+ground
+    ########    
+   #OOOOOOOO#   
+  #OOOOOOOOOO#  
+ #OO55OOOO55OO# 
+#OO3OO3OO2OO2OO#
+#OOOOOOOOOOOOOO#
+#OOOOOO.2OOOOOO#
+#OOOOO.OO.OOOOO#
+#OOOOO.OO.OOOOO#
+#OOOOO.OO.OOOOO#
+ #OOOO.OO.OOOO# 
+  #OOOO..OOOO#  
+   #OOOOOOOO#   
+    ########    
+
+pieces
+................
+................
+................
+....xa....bc....
+...m..d..e..n...
+................
+.......pp.......
+......q..r......
+................
+................
+......f..g......
+.......hh.......
+................
+................
+
+legend
+a b c d e  iceball
+m n        car
+p q r      girl8
+f g h      girl2
+x          male
+
+hint
+source: the user's screenshot, read line by line, enlarged (every digit full-width: notes/hint-study/digit_width.py)
+ja:
+左の上の穴（男の子の右下あたり）に落として２×２のダブルでクリア。
+下の輪の右上を通れるようにしよう。
+en:
+Drop them into the upper-left hole (around the boy's lower right) and make a double clear of 2×2s. Make the upper right of the lower ring passable.
