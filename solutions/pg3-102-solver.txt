@@ -1,0 +1,15 @@
+# level pg3-102, board 001657f7d105b3f7
+# 13 moves by hand on the hint (notes/pg3/pg3-102/), tidied and regrouped (tidying nothing shorter); proven shortest by a 40-million --improve round (23,292,468 positions, 93 s); every search from the start nothing (the default search, --relocate, --plan, --relax, --carry and --carry --relocate in both modes, --boxes-as-cars with both; GARDEN_WAY doesn't apply); checked rules only (survey_unchecked.py: 0 marks once the user's three tests showed a bomb beside a lesbian tile, a box gliding onto a pad with a piece right beyond and a gay tile onto a pad under a wall as the engine had them); the hint's two points: the bomb walks its count down (C3 to H3, back to C3, to H3) and its last step blows I3, right of the buried lesbian, the box H2 into it as a pad; the boy H4 down onto H3 and thrown from I3, cut short by the frozen Momo onto M3: both gone, the Natsumi free; the box H1 thrown from I3 into the pit N3, a second pad, the lesbian tiles N4 and N2 left out of its side; the Natsumi O3 onto it, thrown onto I3, thrown on onto D3, gliding to C3 against the boy B3, who can never move (gay tiles at every side cell)
+4 3 3 R
+3 8 3 L
+2 3 3 R
+1 8 3 R
+~ 8 2 U
+~ 8 3 R
+M 8 4 D
+M 8 3 R
+L 14 4 L
+~ 8 1 U
+~ 8 3 R
+L 14 2 L
++ 15 3 L
