@@ -1,0 +1,32 @@
+ground
+###############
+#_____________#
+#_###_###_###_#
+#_____________#
+###############
+
+pieces
+...............
+....m..c..b....
+...............
+.......k.......
+...............
+
+legend
+b  girl2
+k  girl3
+c  car
+m  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged
+ja:
+右から２番目の上下を結ぶ通路に枇杷。その斜め左下に胡桃の形でクリア。
+車をストッパーにして、まず胡桃を配置。枇杷を胡桃の隣に配置してから、↑。
+あ、これだと車が邪魔になっちゃうね。
+枇杷を上に上げる前にひと工夫必要だよん。
+en:
+A Biwa in the second passage from the right, the one joining top and bottom, with a Kurumi diagonally down-left of it: clear in that shape.
+Use the car as a stopper and place the Kurumi first. Place the Biwa beside the Kurumi, then ↑.
+Oh, but that way the car gets in the way, doesn't it.
+Before raising the Biwa, you need one small trick.
