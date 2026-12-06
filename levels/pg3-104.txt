@@ -1,0 +1,49 @@
+ground
+#######         
+#...OO##########
+#O..OOOOOOOOOOO#
+#333__6_26__5OO#
+#OOOOOOOO6OO2OO#
+#OOOOOOOO6OO3OO#
+########O656...#
+       #OOOO..O#
+       #OOOO3..#
+       #########
+
+pieces
+................
+.ab.............
+.cde............
+.....f..........
+................
+................
+............ghi.
+............jkl.
+.............mn.
+................
+
+legend
+a d j m  girl2
+b e k n  girl8
+c l  lesbian
+f  trampoline
+g  ball
+h  iceball
+i  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py)
+ja:
+消すポイントは男の子の左横延長線上。
+２×２を上にずらした状態で立体クリア。
+最初に玉を←に落とす。
+ジャンプ台を手前に落としてから
+女の子は一組は縦２で一組は横２で運び、
+縦２にした女の子をお互い上手にストッパーにするのがミソ。
+en:
+The place to clear is on the line running left from the boy.
+A 3D clear with the 2×2 shifted up.
+First drop a ball with ←.
+After dropping the jump pad into the near side,
+carry the girls, one set as a vertical two and one set as a horizontal two;
+the trick is to use the girls made into vertical twos cleverly as stoppers for each other.
