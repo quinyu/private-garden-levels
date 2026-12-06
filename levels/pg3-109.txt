@@ -1,0 +1,66 @@
+ground
+#####    #####
+#.OO#    #...#
+#OO.#    #...#
+#O..######^..#
+#OOOOOOOOOOOO#
+#OOOOOOOOOOOO#
+#OOOOOOOOOOOO#
+#OOOOOOOOOOOO#
+#O5_________5#
+##############
+
+pieces
+..............
+...g......x...
+.ah.......w.m.
+..bi..........
+..............
+..............
+..............
+..............
+........ytcdz.
+..............
+
+fallen
+..............
+..kk..........
+.f............
+.f............
+..............
+..............
+..............
+..............
+..............
+..............
+
+legend
+a b k  girl3
+f      girl1
+g h i  gay
+x      bomb8
+w      bomb12
+t      trampoline
+c d    ball
+y z    car
+m      male
+
+hint
+source: the user's three screenshots, read line by line, enlarged (every digit full-width: notes/hint-study/digit_width.py and the glyphs' advances)
+ja:
+胡桃は２×２を作るンだったらクリアの時にストッパーが必要。
+男の子の着地点と、どこに穴をあければ良いかをまず考えよう。
+兄貴を３消しさせて穴をあけるんだったら胡桃の４消しは無し。
+
+↓
+↓
+ジャンプ台をおくのは左下から２番目。
+
+ジャンプ台は１コ前に台が無いと飛べないからね。
+そこんとこよろしく。
+en:
+If you make the Kurumis a 2×2, you need a stopper at the clear. First think about where the boy lands, and where to open a hole. If you open the hole by making the gay tiles do a three-clear, then there's no four-clear of the Kurumis.
+
+↓ ↓ The jump pad goes second from the bottom left.
+
+A jump pad can't throw you unless there's a stand one before it, you know. Mind that.
