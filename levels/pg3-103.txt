@@ -1,0 +1,54 @@
+ground
+  #######  
+  #O.O.O#  
+###O___O###
+#OO#___#OO#
+#.__O_O__.#
+#O_______O#
+#.__O_O__.#
+#OO#___#OO#
+###O___O###
+  #O.O.O#  
+  #######  
+
+pieces
+...........
+....e.s....
+...........
+...........
+.l.......f.
+.....m.....
+.g.......r.
+...........
+...........
+....t.h....
+...........
+
+legend
+e f g h  girl4
+l r  lesbian
+s t  ball
+m  male
+
+hint
+source: the user's four screenshots, read line by line, enlarged
+ja:
+４消しはできないと思うなぁ・・・（作者）
+上側の玉と桃は↓で穴に落とす。
+下側の玉も↑で穴に落とす。
+右のレズは↑で穴に落とす。
+左のレズは動かさなくても解ける。
+右の桃は面の上側に逃がして、男の子を→。
+上の桃と左の桃で横２を作る。
+横２をストッパーに下の桃を左上の桃のところにもっていき、
+あとは男の子がクリアできるように組むだけだよねん。
+en:
+I don't think a four-clear can be done... (the author)
+Drop the upper ball and Momo into the holes with ↓.
+Drop the lower ball into a hole with ↑ too.
+Drop the right lesbian into a hole with ↑.
+It can be solved without moving the left lesbian.
+Get the right Momo away to the top of the board, and the boy →.
+Make a horizontal two from the top Momo and the left Momo.
+With the horizontal two as a stopper, take the bottom Momo to where the top-left Momo is,
+and then all that's left is to put them together so the boy can clear them.
