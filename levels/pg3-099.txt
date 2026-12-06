@@ -1,0 +1,43 @@
+ground
+######
+#____#
+##__##
+ #__# 
+##__##
+#____#
+#____#
+#____#
+#____#
+#____#
+######
+
+pieces
+......
+....m.
+......
+......
+......
+.a..b.
+......
+......
+......
+.c..d.
+......
+
+legend
+a d  girl1
+b c  girl5
+m  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged
+ja:
+ぐるぐるぐるぐるまわしたところで解決しないんだよね・・・(-_-;)
+左上の蜜柑のところに４つ集めちゃおう。
+花梨を１コずつ運んで上の左側に入れよう(横２の状態)
+蜜柑は縦２にして上に移動だよ。
+en:
+Going round and round and round and round won't solve it, you know... (-_-;)
+Let's gather all four at the Mikan in the top left.
+Carry the Karins one at a time and put them into the left side at the top (as a horizontal two).
+Make the Mikans a vertical two and move them up.
