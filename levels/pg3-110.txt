@@ -1,0 +1,45 @@
+ground
+    ######    
+    #____#    
+    #____#    
+#####5555#####
+#___5OOOO5___#
+#___5OOOO5___#
+#___5OOOO5___#
+#___5OOOO5___#
+#____5555____#
+##############
+
+pieces
+..............
+......ab......
+.....c..d.....
+..............
+.me........in.
+.f..........j.
+.t..xss.......
+.k...ss.....g.
+.ol........hp.
+..............
+
+legend
+a b c d  girl5
+e f g h  girl2
+i j k l  girl4
+s        girl7
+m n o p  car
+t        trampoline
+x        male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (every digit full-width: notes/hint-study/digit_width.py and the glyphs' advances)
+ja:
+穴の中で２×２を４つ組み合わせ、左横からジャンプ台を使って立体消し。
+男の子は予めスタンバイ。
+花梨だけ縦２で下ろしてこよう。あとは横２で移動。
+
+組み方がわかれば楽勝…だよね！
+en:
+In the hole, put four 2×2s together and make a 3D clear, using the jump pad from the left side. Have the boy standing by in advance. Bring only the Karins down as vertical twos; everything else moves as horizontal twos.
+
+Once you see how to stack them, it's a breeze… right!
