@@ -1,0 +1,55 @@
+ground
+     ###     
+     #_#     
+     #_#     
+     #_#     
+     #_#     
+     #_#     
+######_######
+#___________#
+######_######
+     #_#     
+     #_#     
+     #_#     
+     #_#     
+     ###     
+
+pieces
+.............
+......m......
+......i......
+......n......
+.............
+......a......
+.............
+.kg...b....c.
+.............
+......h......
+......l......
+.............
+......d......
+.............
+
+legend
+a b  girl2
+k  girl3
+c  girl5
+d  girl1
+g h  gay
+l  lesbian
+i  iceball
+m n  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged
+ja:
+兄貴でクロスの中心に縦２の穴をあけよう。
+あいた穴には枇杷が入るよ。
+２回に分けてクリア。
+穴は上寄りにあけても下寄りにあけてもクリアできるけど
+上寄りにあけた時は、レズを使って中心に集めよう。
+en:
+Use the gay tiles (兄貴) to open a vertical-two hole in the centre of the cross.
+The Biwas go into the hole you opened.
+Clear it in two goes.
+You can clear it whether you open the hole towards the top or towards the bottom, but if you open it towards the top, use the lesbian to gather them at the centre.
