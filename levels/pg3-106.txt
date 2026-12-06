@@ -1,0 +1,44 @@
+ground
+ ######## 
+#_6______#
+#_OOOOOO_#
+#_OOOOOO6#
+#_OOOOOO_#
+#_OOO66O_#
+#_OOO65O6#
+#_OOOOOO_#
+#_____5__#
+ ######## 
+
+pieces
+..........
+.a.....q..
+.e........
+.i........
+.b........
+.f...om...
+.j...np...
+.c........
+.gkdhl....
+..........
+
+legend
+a b c d  girl3
+e f g h  girl4
+i j k l  girl5
+m n  ball
+o p  iceball
+q  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (the 2s and the 3 full-width: notes/hint-study/digit_width.py, the 3's advance)
+ja:
+左下で２×２を３つ組み合わせてクリア。（下にひとつ、上に２つ）
+組み合わせの上ブロック奥は縦２にしてから。
+男の子は玉を利用してスタンバイ。
+
+氷床じゃなくて、玉で作った床から←にスライド。
+en:
+Clear by putting three 2×2s together in the bottom left (one below, two above). In that arrangement, the upper block at the back only after making it a vertical two. The boy uses the balls to get into position.
+
+Not from the ice floor: slide ← from the floor made with the balls.
