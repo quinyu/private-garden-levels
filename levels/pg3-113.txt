@@ -1,0 +1,77 @@
+ground
+#####   #####
+#555#   #555#
+#O5_#   #5_O#
+#556#   #555#
+#_56#####555#
+#_66555556_5#
+#_66#####555#
+#_66#   #555#
+#_66#   #555#
+#_66#   #5_5#
+#__6#   #555#
+#####   #####
+
+pieces
+.............
+.a.r.....m.b.
+.s.........t.
+.c.........d.
+.............
+.............
+.............
+.............
+.............
+.............
+.........n...
+.............
+
+legend
+a b c d  girl8
+r  car
+m  male
+n s t  lesbian
+
+hint
+source: the user's six screenshots, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py; its ４ full-width by its advance)
+ja:
+消すポイントは「H」字の右側中央あたり。
+左側の女の子はうまく回して横２にしてから右に渡そう。
+右ではレズをうまくよけてね。
+
+「うまく回す」ったってどうすりゃいいのさって思ってる？
+↓
+↓
+
+（すいません。自分でも解けなくなっちゃいました・・・（汗））
+↓
+↓
+
+左上の夏実を→。
+左下の夏実を→。
+ロボット↓←↓。下に下ろす。
+
+左上の夏実を↓で横２にして←。
+ロボットを↑→。
+横２を↓→↑で中央の通路まで。
+
+右側は左の横２夏実を持ってくる前に男の子を↓。
+バラの夏実を横２にし、左の夏実を持ってきて４消し。
+en:
+The place to clear is around the middle of the right side of the "H". Steer the girls on the left round nicely, make
+them a horizontal two, then take them across to the right. On the right, keep clear of the lesbian tile.
+
+Thinking "steer them round nicely: easy to say, but how am I supposed to do that?"
+↓
+↓
+
+(Sorry. I found I couldn't solve it myself any more... (sweat))
+↓
+↓
+
+Top-left Natsumi →. Bottom-left Natsumi →. Robot ↓ ← ↓. Bring it down to the bottom.
+
+Top-left Natsumi ↓, making a horizontal two, then ←. Robot ↑ →. The horizontal two ↓ → ↑ up to the central passage.
+
+On the right, move the boy ↓ before bringing over the left Natsumis' horizontal two. Make the loose Natsumis there a
+horizontal two, bring the left Natsumis over, and clear the four.
