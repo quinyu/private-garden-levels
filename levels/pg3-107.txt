@@ -1,0 +1,32 @@
+ground
+##############
+#_____555555_#
+#_555_555555_#
+#_55O________#
+##############
+
+pieces
+..............
+.a....c.....d.
+.a...g......e.
+.b..f.......e.
+..............
+
+legend
+a b d e  girl7
+c f  gay
+g  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged
+ja:
+やっ、やんっ！男の子を動かせなぁ～い！
+そう。さやが氷上にいる限り男の子は左右に動けない。
+だから早くさやを穴に落とそう。
+
+兄貴をうまく使ってね。
+最後は男の子を左から上下立体組み合わせでクリア。
+en:
+Ah, ahn! I can't move the boy~! Right: as long as the Sayas are on the ice, the boy can't move left or right. So drop the Sayas into a hole quickly.
+
+Use the big bro (the gay tile) well. At the end, clear with the boy from the left, in a 3D combination of upper and lower.
