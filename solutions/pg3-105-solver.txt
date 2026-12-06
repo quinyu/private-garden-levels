@@ -1,0 +1,27 @@
+# level pg3-105, board 74409f549f639158
+# 25 moves by --carry (--carry --relocate another 25; GARDEN_WAY=1 --relocate and --relax 26, --relocate 27, the default search and --boxes-as-cars 31, --boxes-as-cars --relocate 44, GARDEN_WAY=1 48; the dynamic --carry, both, and --plan nothing), not proven (--refine from both 25s, 125,316,880 and 125,873,952 positions, and a 40-million --improve round from it nothing shorter)
+B 11 9 U
+K 12 9 L
+~ 11 5 L
+T 11 4 U
+T 11 5 L
+T 4 6 R
+B 4 9 R
+K 3 9 R
+K 4 9 L
+K 13 9 L
+K 11 9 L
+K 10 9 L
+K 9 9 L
+K 8 9 L
+K 7 9 L
+K 6 9 L
+K 5 9 L
+K 4 9 D
+K 2 9 R
+K 3 9 D
+K 4 6 U
+K 4 8 L
+K 3 8 D
+~ 4 5 L
+M 4 3 U
