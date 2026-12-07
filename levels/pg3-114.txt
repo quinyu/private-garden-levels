@@ -1,0 +1,58 @@
+ground
+#############
+#O__________#
+#___#########
+#___#        
+#___#########
+#___________#
+#___________#
+#___#########
+#___#        
+#___#########
+#O__________#
+#############
+
+pieces
+.............
+.s.........a.
+.g...........
+.............
+.............
+.m.........b.
+...........c.
+.............
+.............
+.h...........
+.t.........d.
+.............
+
+legend
+a b c d  girl5
+m  male
+g h  gay
+s t  lesbian
+
+hint
+source: the user's four screenshots, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py; its ４ full-width by its advance)
+ja:
+左上か左下で４消しクリア。
+兄貴は穴あけに使うのではなくストッパーに使用。
+
+下の花梨は兄貴をストッパーにして
+左側の出口（？）ギリギリのとこでスタンバイ。
+男の子↓。
+
+真中の花梨は横２に。
+上の兄貴を↑。上の花梨←。
+横２の花梨はバラの花梨のストッパーに使う。
+
+下の花梨を迎えに行って、さ〜もう出来上がりかな。
+en:
+Clear four at once, at the top left or the bottom left. Use the gay tiles as stoppers, not to make holes.
+
+The bottom Karin, with a gay tile as her stopper, waits right at the edge of the left-hand exit (?). The boy ↓.
+
+Make the middle Karins a horizontal two. The top gay tile ↑, the top Karin ←. The horizontal two serves as the
+stopper for the loose Karin.
+
+Go and fetch the bottom Karin, and there, that should be about done.
