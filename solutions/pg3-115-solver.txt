@@ -1,0 +1,9 @@
+# level pg3-115, board e6b1e92c9c88ba44
+# 7 moves, proven shortest by A* within the default search (112,344 positions); all seven searches the same moves (--relocate, --plan, --carry and --carry --relocate in both modes); tidied and regrouped
+T 1 1 R
+T 1 6 D
+T 1 2 U
+M 11 2 L
+T 4 3 U
+T 4 10 L
+T 2 10 D
