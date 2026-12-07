@@ -1,0 +1,17 @@
+# level pg3-114, board 6b67024b02d89640
+# 15 moves, proven shortest by the default search's rounds (823,794 positions, 3 s); all seven searches the same moves (the default search, --relocate, --plan, --carry and --carry --relocate in both modes); tidied and regrouped
+H 1 9 R
+M 1 6 U
+N 11 5 L
+H 1 2 D
+N 11 1 L
+N 2 1 U
+H 3 9 D
+N 11 6 D
+N 11 5 L
+N 3 5 U
+N 11 10 L
+N 1 5 D
+N 1 2 R
+N 2 2 U
+M 1 10 R
