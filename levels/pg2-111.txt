@@ -20,8 +20,10 @@ e f g h i j k l m n o p q r s t  car
 u                      male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４s full-width by their 11 px advance, its ２ by digit_width.py); the README row's transcription the same words, its 4s and 2 half-width
 ja:
-男の子の上で4ケシ。横2にして運んで行けばオッケー。4ブロックになるのと、男の子に隣接するタイミングが同じになるように、位置だけ注意。
+男の子の上で４ケシ。
+横２にして運んで行けばオッケー。４ブロックになるのと、男の子に隣接する
+タイミングが同じになるように、位置だけ注意。
 en:
-A four-clear on top of the boy; carry them as lying pairs and you're fine; just mind the positions, so that the moment they become a four-block is the same as the moment they come next to the boy
+A four-clear on top of the boy. Make them horizontal twos and carry them over, and that's it. Just mind the positions, so that they become a 4-block at the same moment they come next to the boy.
