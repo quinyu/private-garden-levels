@@ -32,8 +32,10 @@ e                      ball
 m                      male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance, its ２ by digit_width.py); the README row's transcription the same words, its 4 and 2 half-width
 ja:
-中央の穴やや右寄りの、穴の中で4ケシ。下の女の子の縦2でワープを塞いで、玉をワープ上を通過させて橋にするのがポイント。
+中央の穴やや右寄りの、穴の中で４ケシ。
+下の女の子の縦２でワープを塞いで、玉をワープ上を通過させて橋にするのが
+ポイント。
 en:
-A four-clear inside the hole, in the central pit a little right of the middle; the key point: block the warp with the bottom girls as an upright pair, and send the ball across the warp so that it becomes a bridge
+A four-clear in the hole, the one a little right of the middle. The point is to block the warp with the lower girls as a vertical two, and send the ball over the warp to make a bridge.
