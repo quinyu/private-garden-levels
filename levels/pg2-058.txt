@@ -26,8 +26,10 @@ c f      car
 m        male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance); the README row's transcription the same words
 ja:
-氷の上で4ケシ。上のブロックは全部ワープで運びます。これは簡単だね。
+氷の上で４ケシ。
+上のブロックは全部ワープで運びます。
+これは簡単だね。
 en:
-A four-clear on the ice; the blocks at the top are all carried over by warp; this one's easy
+A four-clear on the ice. The blocks at the top are all carried over through the warp. This one's easy, isn't it?
