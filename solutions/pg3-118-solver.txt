@@ -1,0 +1,12 @@
+# level pg3-118, board 5112e491f519b964
+# 10 moves, proven shortest by the default search's rounds (1,853,751 positions, 16 s); six searches 10, each proven, four move sets: this one by the default search and --carry, another order by --relocate and --carry --relocate (the Momo K7 down to K5 beside J5 for the right pair), the left pair dropped first (a fallen square D3-E4) by the dynamic --carry with and without --relocate; --plan nothing (116 endings tried, stopped after 109 s); tidied and regrouped
+C 9 3 R
+J 10 5 U
+J 10 7 D
+J 10 4 L
+J 2 1 U
+J 1 4 R
+J 4 4 R
+J 5 4 D
+M 1 8 D
+M 1 2 R

@@ -1,0 +1,42 @@
+ground
+#############
+#5566OOO6555#
+#5566OOO6555#
+#556OOOO6555#
+#555OOO66555#
+#556OOO65555#
+#556OOOO5555#
+#5566OOO6555#
+#5566OOO6555#
+#############
+
+pieces
+.............
+.m...........
+...........a.
+.............
+..........b..
+.d...........
+.........c...
+.............
+.ke........l.
+.............
+
+legend
+a b d e  girl4
+c  car
+k l  iceball
+m  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py; its １ full-width by its advance, 11 px; its parentheses half-width, 8 px)
+ja:
+穴の中で２×２を作ろう。カンタンカンタン。
+消すポイントは真ん中へん。
+
+最後１手(男の子)の位置は事前に準備しておこう。
+女の子はどっちを先に落とすかがポイント。
+en:
+Make a 2×2 in the hole. Easy, easy. The clearing point is around the middle.
+
+Get the boy's position for the last move ready beforehand. The key is which girl you drop first.
