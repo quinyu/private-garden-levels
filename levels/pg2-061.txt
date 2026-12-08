@@ -32,8 +32,11 @@ g h      gay
 m        male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's two screenshots, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance, its ２ by digit_width.py, its brackets half-width by their 6 px advance); the last line the second screenshot's; the README row's transcription the same words, its 4 and 2 half-width
 ja:
-穴の中で4ケシ。内側にワープで出すには、内側から入れなければなりません。ボールと横2で橋を作り、中の女の子を一つ外に出します(出すときワザ必要)。パトカーを入れて最後の女の子を出したら、それにくっつけて外の女の子は引き込みます。
+穴の中で４ケシ。内側にワープで出すには、内側から入れなければなりません。
+ボールと横２で橋を作り、中の女の子を一つ外に出します(出すときワザ必要)。
+パトカーを入れて最後の女の子を出したら、
+それにくっつけて外の女の子は引き込みます。
 en:
-A four-clear in the pit; for a piece to come out of the warp on the inner side, it has to go in from the inner side; make a bridge with the ball and a lying two, and bring one of the girls in the middle out (getting her out takes a trick); once you've put the police car in and brought the last girl out, the girls outside are joined onto her and pulled in
+A four-clear in the hole. To bring something out on the inner side by the warp, it has to go in from the inner side. Make a bridge of the ball and a horizontal two, and bring one of the girls inside out (taking her out needs a knack). Once you've put the patrol car in and brought the last girl out, stick the outside girls to her and pull them in.
