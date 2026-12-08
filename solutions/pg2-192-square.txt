@@ -1,0 +1,18 @@
+# level pg2-192, board e4a2adc9592d3932
+# 16 moves, the shortest ending in a square (the hint's 2×2; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves (101,663 positions), each proven; C and Python alike, checked rules only; an alternative to pg2-192-solver.txt (12). Exactly the hint: the stone ball D4 round by B4 and B3 into the pit E3 below and right of it (floor), the ice ball J7 down into the pit J2 (ice); the Biwa A4 carried right by D4, D3, E3, E7, J7 and J1 to L1, the Biwa M3 down and left onto L2 (an upright pair L1-L2), the pair N2-N3 left to M2-M3 against it, the pair L1-L2 up to L2-L3: a square L2-M3; the boy P4 left onto M4 above it
+B 4 4 L
+B 2 4 D
+B 2 3 R
+I 10 7 D
+G 1 4 R
+G 4 4 D
+G 4 3 R
+G 5 3 U
+G 5 7 R
+G 10 7 D
+G 10 1 R
+G 13 3 D
+G 13 2 L
+G 14 3 L
+G 12 2 U
+M 16 4 L
