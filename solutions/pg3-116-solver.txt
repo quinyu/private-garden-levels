@@ -1,0 +1,11 @@
+# level pg3-116, board 6b1563837136f1ae
+# 9 moves, proven shortest by the default search's rounds (2,643,390 positions, 6 s); all eleven searches 9, each proven: the same moves by the default search, --relocate, --plan and --boxes-as-cars with both, another 9 (the Karin E2 → onto F2 for the pair instead of F1 ← onto E1) by --carry and --carry --relocate in both modes and GARDEN_WAY=1 with both; tidied and regrouped
+B 4 3 L
+~ 4 8 L
+N 6 1 L
+N 2 10 D
+N 2 3 R
+N 5 2 U
+N 5 4 R
+M 2 1 U
+M 2 3 R

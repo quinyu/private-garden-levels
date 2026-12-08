@@ -1,0 +1,47 @@
+ground
+######       
+#____#       
+#____#       
+#OO__#       
+#OO__#       
+#__OO#       
+#__OO########
+#OO__OO_____#
+#OO_________#
+#__OO__OO___#
+#__OO__OO___#
+#############
+
+pieces
+.............
+..a..........
+.............
+....e........
+.............
+.............
+.f...........
+...........b.
+....g........
+.....c.......
+..m...d...h..
+.............
+
+legend
+a b c d  girl5
+e  trampoline
+f g h  ball
+m  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (its ４ full-width: an 11 px advance)
+ja:
+サービス問題！
+らっきぃ～(^。^)v　＜おぉ花梨も言ってる・・・。
+色々答えがあるよ。
+
+だからノーヒント。
+わりと男の子の近くで４消し。
+en:
+A freebie! Lucky~ (^.^)v <Oh, Karin's saying it too... There are all sorts of answers.
+
+So: no hint. A four-clear fairly near the boy.
