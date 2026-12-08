@@ -1,0 +1,22 @@
+# level pg3-064, board 7ad2833a39c3acff
+# 20 moves, the shortest ending in a square (the hint's four-clear of upright twos dropped in; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search (1,085,092 positions) and --relocate (1,069,978, the same moves in another order), each proven; C and Python alike, checked rules only; one move more than pg3-064-solver.txt (19), an alternative to it. The hint in part (the stone ball not buried: the boy's stopper): the bottom Kurumis an upright pair J2-J3, left onto the fallen gay tile H3, the ball F2 against it onto G2, the boy E2 against the ball onto F2 and up into the pit F3; the Kurumi F8 to G7; the pair up, left to G3-G4 and up into the pits G4-G5; the Kurumi C6 up to C8 and right into an upright pair G7-G8 with G7, down onto the fallen pair at G4-G5 and left into the pits F4-F5: a fallen square F4-G5 above the boy
+K 11 2 L
+K 10 3 L
+B 6 2 R
+M 5 2 R
+M 6 2 U
+K 6 8 R
+K 7 8 D
+K 8 3 U
+K 8 4 L
+K 7 4 U
+K 3 6 U
+K 3 7 U
+K 3 8 R
+K 4 8 R
+K 5 8 R
+K 6 8 R
+K 7 8 D
+K 7 7 D
+K 7 6 D
+K 7 5 L
