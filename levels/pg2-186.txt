@@ -30,8 +30,13 @@ k o  male
 a b c f h i l m q r s t  gay
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's two screenshots, sent in pg3-120's session (the square check), read line by line, enlarged (its ２s by digit_width.py, its １ full-width by its 12 px cell); the last three lines the second screenshot's; the README row's transcription had 児童 ('child') for 兄貴 (the gay tiles) twice and 縦2を作ろう for 縦２を、作ろう, its 2s and 1 half-width
 ja:
-上の氷の玉は上の穴に落として、下の氷の玉は下の穴に落としてね。次に、右上の女の子を動かして、右下の女の子と縦2を作ろう。そしたら、石の玉を下に動かして、穴に落として床にします。次に、縦2を運んで、真ん中の児童のすぐ左に落とします。男ブロックの1つは、床になった玉の上を運んで、児童とくっつけて消してね。左側の女の子ブロックを落とした女の子の右に落として、２×２を作ろう。
+上の氷の玉は上の穴に落として、下の氷の玉は下の穴に落としてね。
+次に、右上の女の子を動かして、右下の女の子と縦２を、作ろう。
+そしたら、石の玉を下に動かして、穴に落として床にします。
+次に、縦２を運んで、真ん中の兄貴のすぐ左に落とします。
+男ブロックの１つは、床になった玉の上を運んで、兄貴とくっつけて消してね。
+左側の女の子ブロックを落とした女の子の右に落として、２×２を作ろう。
 en:
-Drop the upper ice ball into the upper hole and the lower ice ball into the lower hole; next, move the top-right girl and make a vertical two with the bottom-right girl; then move the stone ball down and drop it into a hole, making it floor; next, carry the vertical two and drop it just left of the 'child' in the middle; carry one of the boy blocks over the ball that became floor, put it against a 'child' and clear them; drop the left girl blocks to the right of the girl you dropped and make a 2×2
+Drop the upper ice ball into the upper hole and the lower ice ball into the lower hole. Next, move the top-right girl and make a vertical two with the bottom-right girl. Then move the stone ball down and drop it into a hole, as floor. Next, carry the vertical two over and drop it just left of the gay tile in the middle. Carry one of the boy blocks over the ball that became floor, and clear it by sticking it to the gay tile. Drop the left-hand girl block to the right of the girls you dropped, and make a 2×2.
