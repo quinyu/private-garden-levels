@@ -21,10 +21,14 @@ m  male
 p  ball
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's three screenshots, sent in pg3-120's session (the square check), read line by line, enlarged (its ２s by digit_width.py; its brackets half-width by their 5 px advance; its ？ full-width); three lines a screen, the last line the third's; the README row's transcription had 解けるでしょ。 for 解けるでしょ？ and no 。 after 床のトコへ, its 2s in the second screen half-width
 ja:
-兄貴同士がくっ付くと床に穴を開けて消えるんだよ。この面は、その性質を利用して解きます。穴に落ちてる女の子の上の列の所に穴を開けて、女の子が穴の中で２×２に
-出来ればいいんだよ。まず、下の兄貴を→(床の上)、↑(横2のトコ)、←(横2の顔のトコ)、↑、の順で移動させといて、左上の兄貴を横2の女の子の上の列の床のトコへ
-ここで、穴を開ければ…もう解けるでしょ。
+兄貴同士がくっ付くと床に穴を開けて消えるんだよ。
+この面は、その性質を利用して解きます。
+穴に落ちてる女の子の上の列の所に穴を開けて、女の子が穴の中で２×２に
+出来ればいいんだよ。
+まず、下の兄貴を→(床の上)、↑(横２のトコ)、←(横２の顔のトコ)、
+↑、の順で移動させといて、左上の兄貴を横２の女の子の上の列の床のトコへ。
+ここで、穴を開ければ…もう解けるでしょ？
 en:
-Two aniki touching open holes in the floor and vanish; the level is solved with that: open holes in the row above the girl fallen into the hole, so the girls make a 2x2 in it; first move the lower aniki → (onto the floor), ↑ (where the horizontal two is), ← (where its face is), ↑, then the top-left aniki to the floor spot in the row above the horizontal-two girl; open the hole there and you can solve it
+When gay tiles stick together, they open a hole in the floor and vanish. This level is solved using that property. Open a hole in the row above the girls who have fallen into a hole, so the girls can make a 2×2 in the hole, and that's it. First move the lower gay tile → (onto the floor), ↑ (to the horizontal two's spot), ← (to the spot of the horizontal two's face), ↑, in that order, then move the top-left gay tile to the floor spot in the row above the horizontal-two girls. Open the hole there... and you can surely solve it now, can't you?
