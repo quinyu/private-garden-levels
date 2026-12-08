@@ -32,8 +32,8 @@ m        male
 i j      iceball
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read enlarged (its ４ full-width by its 11 px advance); the README row's transcription had だ。 for だっ。
 ja:
-右の女の子ブロックを、左に連れてきて4ケシだ。
+右の女の子ブロックを、左に連れてきて４ケシだっ。
 en:
-Bring the girl blocks on the right over to the left, and it's a four-clear
+Bring the girl blocks on the right over to the left, and it's a four-clear!
