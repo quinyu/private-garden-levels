@@ -1,0 +1,26 @@
+# level pg2-008, board 947f46999cb88214
+# 24 moves, the shortest ending in a square (the hint's 2×2; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search (4,863,678 positions) and --relocate (4,812,690) the same moves, each proven; C and Python alike, checked rules only; an alternative to pg2-008-solver.txt (22: two pairs). The left girls a pair fallen in B5-C5, the cars fill I5 and E5, the boy into the pit D6, the right girls a lying pair I5-J5 carried round over the cars onto the fallen pair and up into B6-C6: a fallen square B5-C6 beside the boy; not the hint's place (F3-G4, the hint's route)
+G 1 6 D
+G 1 5 R
+G 1 1 U
+G 1 2 U
+G 1 5 R
+G 2 5 R
+C 10 5 L
+C 10 2 U
+C 10 5 L
+C 9 5 L
+C 7 5 L
+G 10 6 D
+G 10 5 L
+M 6 6 L
+G 10 1 U
+G 10 2 U
+G 9 5 U
+G 9 6 L
+G 6 6 D
+G 6 5 L
+G 5 5 L
+G 4 5 L
+G 3 5 L
+G 2 5 U
