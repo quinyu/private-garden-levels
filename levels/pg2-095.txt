@@ -33,8 +33,9 @@ k l                    car
 m                      male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance); the README row's transcription the same words, its 4 half-width
 ja:
-男の子がいる所に、運んできて4ケシ。兄貴は交差点でくっ付けて、穴を塞げば、止って曲がれるようになるよ。
+男の子がいる所に、運んできて４ケシ。
+兄貴は交差点でくっ付けて、穴を塞げば、止って曲がれるようになるよ。
 en:
-Bring them to where the boy is and clear four; make the big brothers [the gay tiles] meet at the crossroads: once the hole is plugged, you'll be able to stop and turn there
+Bring them to where the boy is: a four-clear. Stick the gay tiles together at the crossroads; once the hole is plugged, you'll be able to stop there and turn.
