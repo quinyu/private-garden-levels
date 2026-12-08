@@ -1,0 +1,16 @@
+# level pg2-083, board 5a589427ebcea226
+# 14 moves, the shortest ending in a square (the hint's four-clear; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate (4,080,368 and 4,087,703 positions) the same moves, each proven; C and Python alike, checked rules only; an alternative to pg2-083-solver.txt (12: two pairs). Both gay tiles dropped into pits (I5, F4) as stops, a Biwa pair fallen in D5-E5, a lying pair made on the fallen gay tile F4 and dropped beside it into D4-E4: a fallen square D4-E5, the boy down from E6 onto it; not up at the top as the hint has it
+H 9 6 D
+G 4 6 D
+M 7 6 L
+G 10 6 L
+G 9 6 D
+G 9 5 L
+H 7 4 L
+G 7 3 U
+G 7 4 L
+G 7 9 D
+G 7 8 D
+G 6 4 L
+G 5 4 L
+M 5 6 D
