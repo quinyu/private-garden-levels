@@ -1,0 +1,19 @@
+# level pg3-119, board f9e4b73c62755dfa
+# 17 moves, the shortest ending in a Mikan square (the user's request after playing the 13): a scratch build refusing every clear of a girl piece but a whole 2x2 square, the default search (846,089 positions) and --relocate (831,649) the same moves, each proven; an alternative to pg3-119-solver.txt (13, two pairs). The Mikans go round the ice loop F10, F1, H1, H10 (the hint's merry-go-round); the square H9-I10 stands on the floor I9-I10 and the ice H9-H10, not frozen, the boy J8 up into J9 beside it
+F 4 1 R
+F 10 10 L
+F 9 10 L
+F 6 10 D
+F 6 1 R
+F 8 1 U
+F 5 2 R
+F 8 2 U
+F 8 10 L
+F 6 10 D
+F 6 1 R
+F 8 1 U
+F 8 9 U
+F 8 10 R
+F 1 6 R
+F 8 7 U
+M 10 8 U
