@@ -1,0 +1,14 @@
+# level pg2-109, board 73bd565dbfbee4b6
+# 12 moves, the shortest ending in a square (the hint's four-clear; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves (267,162 positions), each proven; C and Python alike, checked rules only; an alternative to pg2-109-solver.txt (10). The lower Biwas an upright pair E3-E4 on the warp E4, then up into the pits E5-E6; the ball fills A6; the upper Biwas a pair A6-A7, slid right onto the warp D7 and dropped into D5-D6 beside the fallen pair once the boy stands on E4: a fallen square D5-E6, the boy up onto it. The hint's warp blocked by the lower pair, but the ball is no bridge over it
+G 8 1 U
+G 8 4 L
+B 1 7 D
+G 1 10 D
+G 4 10 D
+G 4 7 L
+G 1 7 R
+G 5 4 U
+G 5 5 U
+M 5 1 U
+G 4 7 D
+M 5 4 U
