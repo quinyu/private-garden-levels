@@ -1,0 +1,40 @@
+ground
+######################
+#.....OOOOOOOOO......#
+#.......OO33OOOOO....#
+#......62O666556OO...#
+#.....OO353356336....#
+#.....OOOOOOO6OOOO...#
+######################
+
+pieces
+......................
+......................
+.a..m...............b.
+...................c..
+..d..e..............f.
+....g..............h..
+......................
+
+legend
+a b c d  girl2
+e f g h  girl3
+m  male
+
+hint
+source: the user's two screenshots, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py); three ↓, one ending the first screen, two starting the second (the user's count; my first reading had two)
+ja:
+右の女の子を連れてこよう。
+穴の中で２×２とその上で２×２の立体消し。
+↓
+
+↓
+↓
+女の子を連れて来る時に一人をストッパーにしないとね！
+en:
+Bring the girls on the right over. A 3D clear: a 2×2 in the hole and a 2×2 on top of it.
+↓
+
+↓
+↓
+When you bring the girls over, you have to use one of them as a stopper!

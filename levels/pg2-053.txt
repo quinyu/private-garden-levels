@@ -33,8 +33,10 @@ e f g h i  gay
 j k l      iceball
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance); the README row's transcription had 有ります。 for 有りそう。
 ja:
-ワープの下の穴の中で4ケシ。玉で橋を作るのだが、最後に男の子が通ることを考えると、ワープの出口を塞いでおく必要が有ります。
+ワープの下の穴の中で４ケシ。
+玉で橋を作るのだが、最後に男の子が通ることを考えると、
+ワープの出口を塞いでおく必要が有りそう。
 en:
-A four-clear in the pit below the warp; you make a bridge with the balls, but since the boy passes last, the warp's exit must be blocked
+A four-clear in the hole below the warp. You build a bridge with the balls, but since the boy has to pass last, it looks as if you'll need to keep the warp's exit blocked.

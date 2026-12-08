@@ -30,8 +30,10 @@ e f g h    girl2
 m          male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance); the README row's transcription had 運んでくる for 運んできて and 止めといたり、 for 止めといたりして、
 ja:
-男の子ブロックと、その側の女の子を運んでくる4ケシです。ワープの出口をふさいだり、出てくる先を止めといたり、動くブロックを運びましょう。
+男の子ブロックと、その側の女の子を運んできて４ケシです。
+ワープの出口をふさいだり、出てくる先を止めといたりして、
+動くブロックを運びましょう。
 en:
-A four-clear where you bring over the boy block and the girl beside him; block the warp's exit or put a stopper where it comes out, and carry the moving blocks
+Bring the boy block and the girls beside it over: a four-clear. Block the warp's exit, or stop things where they come out, and carry the moving blocks over.
