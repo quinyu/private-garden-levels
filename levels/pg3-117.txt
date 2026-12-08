@@ -1,0 +1,101 @@
+ground
+   #######   
+  #O__OOO##  
+ #OO__OOOOO# 
+#OOO__OOOOO_#
+#OOO________#
+#OOO_OO_____#
+#____OO_OOO_#
+#_____O_OOO_#
+#OOOOO__OOO_#
+ #OOOO__OOO# 
+  ##OO__OO#  
+   #######   
+
+pieces
+.............
+....xm.......
+.............
+...........g.
+...........a.
+.....qq....k.
+.b...qq....c.
+.y....d....l.
+...........h.
+.............
+......ne.....
+.............
+
+legend
+a b d e  girl4
+q  girl2
+g h  gay
+k l n  iceball
+c  car
+m  male
+x  bomb4
+y  bomb3
+
+hint
+source: the user's eleven screenshots, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py; its 1s and parentheses half-width by their advance, 8 px)
+ja:
+氷に埋まった桃を左上にして２×２を作る。
+爆弾は必要最小限の動きしかできないので
+兄貴で穴をあける場所が限定されるでしょう。残りのコマはくっつかないよう
+お互いストッパーにしながらぐるぐる回してればイッチョあっがり～。
+↓
+↓
+・・・なんてカンタンなもんじゃないよね。
+左の桃を→↑。右の桃を←で縦２をつくる。
+縦２↓↓。右上の氷玉と車を↑。車を←でストッパーにして男の子を↓。
+右上の氷玉を↓←で落とす。
+縦２を→↑→↑で上の兄貴の1コ下の位置に。
+右下の氷玉を↑←で落とす。
+下の氷玉を車をストッパーにして(車→)↑→。
+(右側に氷の床が1列幅が増えた状態)
+縦２をストッパーにして下の兄貴を中央下へ(下の桃の左隣)
+上の兄貴と縦２を下に下ろしてパトカーをひとつ下げてから兄貴を左に移動。
+パトカーをもう一つ下げて下の兄貴を↑。
+上の兄貴を↓で、埋まってる桃の下に横２に穴があく。
+パトカーを↑↑→でストッパーにして縦２を↑←。
+縦２をストッパーに左の爆弾を→。
+縦２↑。爆弾→→。(埋まってる桃の右隣に穴)
+・・・あとは大丈夫・・・？
+↓
+↓
+パトカーを左側に持ってきて縦２と一緒にストッパーにして上の爆弾を下ろす。
+その時、パトカーは埋まってる桃の上から左に滑らす。
+枇杷の隣(下側)に爆弾で穴をあける。
+↓
+↓
+縦２を枇杷の右斜め下に落として下の桃を上げる。
+・・・もういいでしょぉ～？(^_^)
+en:
+Make a 2×2 with the Momo buried in the ice at its top left. The bombs can only make the bare minimum of moves, so the places where you can open a hole with a gay tile will be limited. Move the remaining pieces round and round as each other's stoppers so they don't stick together, and job done~.
+↓
+↓
+...Not that it's that simple, right?
+The left Momo →↑. The right Momo ←, making a vertical two.
+The vertical two ↓↓. The top-right ice ball and the car ↑. The car ← as a stopper, then the boy ↓.
+Drop the top-right ice ball with ↓←.
+The vertical two →↑→↑, to the cell one below the upper gay tile.
+Drop the bottom-right ice ball with ↑←.
+Move the lower ice ball ↑→, with the car as its stopper (the car →).
+(Now the ice floor on the right is one column wider.)
+With the vertical two as the stopper, move the lower gay tile to the bottom centre (just left of the lower Momo).
+Bring the upper gay tile and the vertical two down. Move the patrol car down one, then move the gay tile left.
+Move the patrol car down one more, and the lower gay tile ↑.
+With the upper gay tile ↓, a hole two cells wide opens under the buried Momo.
+Move the patrol car ↑↑→ as a stopper, and the vertical two ↑←.
+With the vertical two as the stopper, the left bomb →.
+The vertical two ↑. The bomb →→. (A hole just right of the buried Momo.)
+...You're fine from here...?
+↓
+↓
+Bring the patrol car to the left side. With it and the vertical two as stoppers, bring the upper bomb down.
+As you do, slide the patrol car left off the top of the buried Momo.
+With the bomb, open a hole next to the Biwa (on her lower side).
+↓
+↓
+Drop the vertical two diagonally below-right of the Biwa, and bring the lower Momo up.
+...That's enough now, surely~? (^_^)
