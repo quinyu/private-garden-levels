@@ -27,8 +27,10 @@ a  iceball
 d  male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ２s by digit_width.py); the README row's transcription had 滑らせて for 滑らして, its 2s half-width
 ja:
-石の玉は、すぐ右下の穴に落とす。氷の玉は、下に滑らせて穴に落とす。それで、左の女の子を右に運んで2×2を作ってね。
+石の玉は、すぐ右下の穴に落とす。
+氷の玉は、下に滑らして穴に落とす。
+それで、左の女の子を右に運んで２×２を作ってね。
 en:
-Drop the stone ball into the hole just down and to the right of it; slide the ice ball down and drop it into a hole; then carry the left girl to the right and make a 2×2
+Drop the stone ball into the hole just below and to the right of it. Slide the ice ball down and drop it into a hole. Then carry the girl on the left over to the right and make a 2×2.
