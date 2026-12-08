@@ -32,8 +32,10 @@ e f                    gay
 g                      male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４s full-width by their 11 px advance, its ２ by digit_width.py); the README row's transcription the same words, its 4s and 2 half-width
 ja:
-今度は男の子が上にあります。上で4ケシです。兄貴でバイパスを作ったら、男の子は逃がしておいて、2ブロックでの止めと、くっ付きの止めを利用して4ブロックを作りましょう。
+今度は男の子が上にあります。上で４ケシです。兄貴でバイパスを作ったら、
+男の子は逃がしておいて、２ブロックでの止めと、くっ付きの止めを利用して
+４ブロックを作りましょう。
 en:
-This time the boy is up on top, so the four-clear happens up there; once you've made a bypass with the gay tiles, get the boy out of the way, and build the four blocks using a two-block stopper and the stop from sticking together
+This time the boy is at the top. It's a four-clear up there. Once you've made a bypass with the gay tiles, get the boy out of the way, and build the 4-block using a stop against a 2-block and a stop by sticking.
