@@ -1,0 +1,16 @@
+# level pg2-003, board fc644c7debe4e196
+# 14 moves, the shortest ending in a square (the hint's 2×2; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search (1,076,008 positions) and --relocate (1,147,449) the same moves, each proven; C and Python alike, checked rules only; an alternative to pg2-003-solver.txt (12: two blonde pairs at the right warp). A blonde square fallen in the middle hole H5-I6 beside the male fallen in J5, not by the right warp N3 as the hint's last lines have it; the balls fill I3 and H3
+B 16 1 U
+B 1 8 D
+B 1 6 R
+G 10 3 R
+G 6 6 L
+B 15 3 L
+B 16 3 L
+M 10 6 D
+G 3 6 R
+G 14 6 L
+G 3 3 R
+G 8 3 R
+G 9 3 R
+G 8 6 D
