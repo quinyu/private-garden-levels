@@ -32,8 +32,10 @@ h  male
 a c d e g i j l  iceball
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ and ３ full-width by their 11 px advance, its ２ by digit_width.py; its two dots mid-height and 8 px apart, as pg2-093's); the README row's transcription had どけて通す‥ for どけて運んで・・ (my first reading in the session too), its 4, 3 and 2 half-width
 ja:
-左上の女の子の隣の穴の中で4ケシ。と言うことで、玉3コの橋が必要。女の子を運びます。ワープの上下が滑らない床なのを利用して、縦2を作り、ワープを塞ぐのに使いましょう。塞いで、反対も塞いで、どけて通す‥のワザ。
+左上の女の子の隣の穴の中で４ケシ。と言うことで、玉３コの橋が必要。女の
+子を運びます。ワープの上下が滑らない床なのを利用して、縦２を作り、ワー
+プを塞ぐのに使いましょう。塞いで、反対も塞いで、どけて運んで・・のワザ。
 en:
-A four-clear in the hole next to the top-left girl, so a bridge of three balls is needed; carry the girls over; use the fact that the cells above and below the warp are floor that doesn't slide: make an upright two and use it to block the warp; block it, block the other one too, move it aside and let it through
+A four-clear in the hole next to the top-left girl. So you need a bridge of 3 balls. Carry the girls over. The cells above and below the warp are non-slip floor: use that to make a vertical two, and use it to block the warp. Block it, block the other side too, move it aside and carry them over... that's the trick.
