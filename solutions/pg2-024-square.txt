@@ -1,0 +1,26 @@
+# level pg2-024, board c13ad8f129f74c61
+# 24 moves, the fewest found ending in a square (the hint's four-clear; the square alternates after pg3-120), not proven: a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), --relocate 24 (the default search nothing), --refine and a 40-million --improve round in it nothing shorter; C and Python alike, checked rules only; three moves more than pg2-024-solver.txt (21), an alternative to it. Not the hint's place (the left end): the square in the middle hole H8-I9, the left pair carried to it; the Biwa O3 up and left into the pit I9 (J9 worn), the Biwa P2 round by Q2 and Q9 onto her (J9 broken) and down into I8 (a fallen pair I8-I9); the gay tile A4 into the pit A2, the cars A5 and A6 down onto it and onto A3, the pair A8-A9 down against them to A4-A5, right to F4-F5, up to F8-F9 and right into the pits H8-H9: a fallen square H8-I9; the boy J2 up to J7 and left into the pit I7 below it
+G 15 3 U
+G 15 9 L
+G 16 2 R
+G 17 2 U
+G 17 9 L
+G 9 9 D
+H 1 4 D
+C 1 5 D
+C 1 6 D
+G 1 9 D
+G 1 5 R
+G 2 5 R
+G 6 5 U
+G 6 6 U
+G 6 7 U
+G 6 8 U
+G 6 9 R
+G 7 9 R
+M 10 2 U
+M 10 3 U
+M 10 4 U
+M 10 5 U
+M 10 6 U
+M 10 7 L
