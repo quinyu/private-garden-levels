@@ -1,0 +1,15 @@
+# level pg2-093, board 08848a9106a199d8
+# 13 moves, the fewest found ending in two squares (the hint's 4-blocks, in the hole and on top of it; the square alternates after pg3-120), not proven: a scratch build that refuses clearing the last girl until two 2×2s of one colour have been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=2, --no-mirror), the default search and --relocate the same 13, --refine and a 40-million --improve round in it nothing shorter (the round stopped at its memory cap, 27,900,004 positions); C and Python alike, checked rules only; two moves more than pg2-093-solver.txt (11), an alternative to it. Not the hint's route: the girls taken out of the 3×3 to the right, two squares cleared one after the other by two boys, neither in a hole nor on the other: the Biwa C5 right to K5 (C5-J5 worn); the Kurumi C6 down into a pair B5-C5, right against K5 onto I5-J5 (C5-H5 broken); the Kurumis B7 and A6 a pair, right onto I6-J6: a Kurumi square I5-J6; the Biwa C7 right to K7, K5 up into a pair K6-K7; the boys B1 and A1 right to K1 and J1 (B1-I1 broken), J1 up against the square onto J4: gone; the Biwas A5 and A7 a pair, right onto J6-J7: a Biwa square J6-K7, the boy K1 up onto K5 under it
+G 3 5 R
+K 3 6 D
+K 2 5 R
+K 2 7 D
+K 1 6 R
+G 3 7 R
+G 11 5 U
+M 2 1 R
+M 1 1 R
+M 10 1 U
+G 1 5 U
+G 1 7 R
+M 11 1 U
