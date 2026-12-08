@@ -32,8 +32,10 @@ k l m n o p            car
 q                      male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４s full-width by their 11 px advance, its １ by its 12 px cell); the README row's transcription had 作って4ケシ for 作っての４ケシ, its 4s and 1 half-width
 ja:
-男の子は真下の穴に落として、その上で4ブロックを作って4ケシ。男の子を落とす前に、左の動かせるブロックを全部出して、男の子の隣の穴に落としておきます。その後、女の子を出すために、1コ上に戻す所がミソ。
+男の子は真下の穴に落として、その上で４ブロックを作っての４ケシ。
+男の子を落とす前に、左の動かせるブロックを全部出して、男の子の隣の穴に
+落としておきます。その後、女の子を出すために、１コ上に戻す所がミソ。
 en:
-Drop the boy into the hole straight below him, then make a block of four on top of him for a four-clear; before you drop him, take all the movable blocks on the left out and drop them into the holes next to the boy; the trick, after that, is to move one back up so the girls can get out
+Drop the boy into the hole right below him, then build a 4-block on top of him: a four-clear. Before you drop the boy, take all the movable blocks on the left out and drop them into the holes next to his. The trick is then moving one of them back up, to let the girls out.
