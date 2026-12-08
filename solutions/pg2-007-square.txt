@@ -1,0 +1,21 @@
+# level pg2-007, board 2831317068a580eb
+# 19 moves, the shortest ending in a square (the hint's 2×2; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves, proven by a 40-million --improve round in it (20,015,970 positions); C and Python alike, checked rules only; one move more than pg2-007-solver.txt (18), an alternative to it. The hint in part (the ball just left of the cracked floor, the right Biwas a horizontal two carried left, but no girl dropped into a hole): the boy B4 right into the pit C4; the Biwa A2 round by A3 and B3 onto B4; the ball I3 up and left into the pit F5 (G5 broken, H5 worn); the Biwa J2 round by J3 and I3 up into a pair I5-J5, left over the rubble to B5-C5 against the Biwa A5; A5 down into a pair A4-B4, right onto B4-C4 over the boy: a square B4-C5
+M 2 4 R
+G 1 2 U
+G 1 3 R
+G 2 3 U
+B 9 3 U
+B 9 5 L
+G 10 2 U
+G 10 3 L
+G 9 3 U
+G 9 4 U
+G 9 5 L
+G 8 5 L
+G 7 5 L
+G 6 5 L
+G 5 5 L
+G 4 5 L
+G 3 5 L
+G 1 5 D
+G 1 4 R
