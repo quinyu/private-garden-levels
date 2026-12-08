@@ -32,8 +32,12 @@ m  male
 k  car
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's two screenshots, sent in pg3-120's session (the square check), read line by line, enlarged (its ２s by digit_width.py, its ４ and ＯＫ full-width by their 11-13 px advance, as pg2-004's ＯＫ; its brackets half-width; its six baseline dots 3 px apart, two ellipses as the row had them); the last two lines the second screenshot's; the README row's transcription the same words, its 2s, 4 and OK half-width
 ja:
-女の子ブロックは左右とも、ひびの入った床の上で横2にします。左右の横2をパトカーに当てて、パトカーを上に滑らせて男を運んでくれば…… まあ、これでもOKですが、4消し(女の子を2×2にしてから消すこと)も出来るので、トライしてみてね。ちょっと難しいけどね。ウキョッ。
+女の子ブロックは左右とも、ひびの入った床の上で横２にします。
+左右の横２をパトカーに当てて、
+パトカーを上に滑らせて男を運んでくれば……
+まあ、これでもＯＫですが、４消し(女の子を２×２にしてから消すこと)も
+出来るので、トライしてみてね。ちょっと難しいけどね。ウキョッ。
 en:
-Make the girls, left and right, horizontal twos on the cracked floor; hit both twos against the patrol car, slide the car up and bring the man over…; that works, but a 4-clear (a 2x2 first) is possible too, a little difficult
+Make the girl blocks on both sides into horizontal twos on the cracked floor. Bring the left and right horizontal twos up against the patrol car, slide the patrol car up and bring the man over, and... Well, that's OK as it is, but a 4-clear (making the girls a 2×2 before clearing them) can be done too, so give it a try. It's a bit hard, though. Ukyo!
