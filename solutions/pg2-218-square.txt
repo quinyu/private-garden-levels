@@ -1,0 +1,15 @@
+# level pg2-218, board 7f5a0cb6f5d7521e
+# 13 moves, the shortest ending in a square (the hint's 4-clear, which it offers as harder; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves (2,853,360 and 2,818,096 positions), each proven; C and Python alike, checked rules only; an alternative to pg2-218-solver.txt (12) and pg2-218-hint.txt (13, the hint's car route). The Kurumi C3 to D3 as a stopper; L7 down over the rubble L5 and K5 onto K3 (a lying pair K3-L3), slid left against D3 to E3-F3 and up columns E-F into the pits E8-F8; D3 up to D7 (a lying pair C7-D7), right to D7-E7 and on to J7-K7 (F7 breaks), back left into the pits E7-F7 beside the fallen pair: a fallen square E7-F8; the boy G9 down into the pit G8 beside it; the car never moves
+K 3 3 R
+K 12 7 D
+K 12 5 L
+K 11 5 D
+K 11 3 L
+K 10 3 L
+K 5 3 U
+K 4 3 U
+K 4 5 U
+K 3 7 R
+K 4 7 R
+K 10 7 L
+M 7 9 D
