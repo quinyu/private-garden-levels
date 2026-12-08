@@ -29,8 +29,10 @@ c h      car
 m        male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ４ full-width by its 11 px advance, its ２ by digit_width.py); the README row's transcription the same words, its 4 and 2 half-width
 ja:
-色んなケシ方があるけど、穴の中とその上での4ブロックと2ブロックの立体同時ケシが基本。男の子ブロックが行ける場所が限られているので、何処で組むかを、そこから考えよう。
+色んなケシ方があるけど、穴の中とその上での４ブロックと２ブロックの
+立体同時ケシが基本。男の子ブロックが行ける場所が限られているので、
+何処で組むかを、そこから考えよう。
 en:
-There are many ways to clear it, but the basis is a stacked simultaneous clear of a 4-block and a 2-block, in a pit and on top of it; the boy block can reach only a few places, so work out from there where to put them together
+There are all sorts of ways to clear it, but the basic one is a 3D simultaneous clear: a 4-block and a 2-block, in the hole and on top of it. The places the boy block can reach are limited, so work out from that where to build it.
