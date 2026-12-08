@@ -1,0 +1,41 @@
+ground
+     #######   
+     #___..#   
+     #___..#   
+     #___..#   
+######___######
+#.__________OO#
+#.__________OO#
+######___######
+   #..___#     
+   #..___#     
+   #..___#     
+   #######     
+
+pieces
+...............
+..........a....
+...............
+..........m....
+...............
+.b.............
+...............
+...............
+....s..........
+.....c.........
+....d..........
+...............
+
+legend
+a b c d  girl1
+m  male
+s  lesbian
+
+hint
+source: the user's screenshot, read line by line, enlarged (its ２s full-width: notes/hint-study/digit_width.py; its １ full-width by its advance; (@_@) half-width, 8 px a glyph)
+ja:
+女の子の横２を作って、横２と１コでぐるぐる(@_@)まわしていけば
+真ん中で２×２が作れるよ。
+en:
+Make a horizontal two of the girls, then keep turning the horizontal two and the single one round and round (@_@),
+and you can make a 2×2 in the middle.
