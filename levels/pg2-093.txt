@@ -26,8 +26,9 @@ e f g h                girl3
 i j k                  male
 
 hint
-source: the level's README row, its session's transcription of the user's screenshots (a new line only where the row marked a new screenshot, the game's line breaks not kept); not checked against them since
+source: the user's screenshot, sent in pg3-120's session (the square check), read line by line, enlarged (its ３s and ４ full-width by their 11 px advance, its ２ by digit_width.py); the README row's transcription the same words but for the 。 after the two dots, its 3s, 4 and 2 half-width
 ja:
-女の子ブロックは、左上の3×3の中から出さずに、穴の中とその上で、4ブロックの立体ケシのパターンが作れます。男の子2コはダミーでした・・
+女の子ブロックは、左上の３×３の中から出さずに、穴の中とその上で、
+４ブロックの立体ケシのパターンが作れます。男の子２コはダミーでした・・。
 en:
-Without taking the girl blocks out of the 3x3 at the top left, you can make the pattern of three-dimensional four-block clears, in the hole and on top of it; two of the boys are decoys ...
+Without taking the girl blocks out of the 3×3 at the top left, you can make the pattern of a 3D clear of 4-blocks, in the hole and on top of it. Two of the boys were decoys...
