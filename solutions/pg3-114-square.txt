@@ -1,0 +1,17 @@
+# level pg3-114, board 6b67024b02d89640
+# 15 moves, the shortest ending in a square (the hint's four-clear at the top left; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves (823,791 and 842,057 positions), each proven; C and Python alike, checked rules only; as short as pg3-114-solver.txt (15), an alternative to it. The hint in part (the gay tiles stoppers, a horizontal two the loose Karin's stopper, but the boy ↑ onto the sunk lesbian A10, not ↓): the gay tile A9 right to C9, the boy A6 up onto A10; the Karin K5 left to A5; the gay tile A2 down onto the sunk lesbian A1 as the Karin K1's stopper on B1, up into a lying pair A5-B5; the gay tile C9 down to C1; the Karin K6 down to K5 and left against the pair onto C5, up to C10; the pair down to A2-B2 against the gay tile A1, right to B2-C2 and up to B9-C9 under her; the Karin K10 left into a lying pair C10-D10, left against the boy onto B10-C10: a square B9-C10
+H 1 9 R
+M 1 6 U
+N 11 5 L
+H 1 2 D
+N 11 1 L
+N 2 1 U
+H 3 9 D
+N 11 6 D
+N 11 5 L
+N 3 5 U
+N 1 5 D
+N 1 2 R
+N 2 2 U
+N 11 10 L
+N 3 10 L
