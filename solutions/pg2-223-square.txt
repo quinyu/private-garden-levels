@@ -1,0 +1,13 @@
+# level pg2-223, board e49320c942ac54d4
+# 11 moves, the shortest ending in a square (the hint's 2×2 in the hole; the square alternates after pg3-120): a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror), the default search and --relocate the same moves (119,219 positions), each proven; C and Python alike, checked rules only; as short as pg2-223-solver.txt (11), an alternative to it. The ball O3 right to R3 as the boy's stopper; the gay tile A1 right onto the floor E1, the gay tile A4 down to A1 and right against it: both gone, D1-E1 pits (the hint's hole, but below the sunk pair, not above it); the Kurumi M4 round by A4 and A1 into the pit D1, the Kurumi M1 left into E1: a fallen square D1-E2 with the sunk pair D2-E2; the boy N3 right to Q3, down to Q2 and left along rank 2 into the pit F2 beside it
+B 15 3 R
+H 1 1 R
+H 1 4 D
+H 1 1 R
+K 13 4 L
+K 1 4 D
+K 1 1 R
+K 13 1 L
+M 14 3 R
+M 17 3 D
+M 17 2 L
