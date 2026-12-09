@@ -1,19 +1,18 @@
 # level pg2-030, board c7450f4a05ac4a14
-# 17 moves, not proven: the overnight audit after pg2-096 (the default search, --relocate, --carry --relocate and --carry in dynamic mode on every unproven level, today's engine): --carry --relocate 17; a 40-million --improve round from it nothing shorter. Replaces the 19 (pg2-030-played.txt, played). No unchecked rule (--play).
-G 12 4 U
-G 12 5 L
+# 16 moves, not proven: found in the square alternates' work after pg3-120, by --refine in the normal build from pg2-030-square.txt's 26 (24, 20, 16; its last pass nothing shorter, 207,547,882 positions, 841 s); a 40-million --improve round from it nothing shorter (40,000,001 positions). C and Python alike, checked rules only. The hint in part: a girl carried from left to right through the warp into a vertical two, four Biwas cleared at once, but on the right room's floor, not in the hole: the Biwa L4 down to L2 and N2 against her, a lying pair L2-M2 moved up to L3-M3; the male A3 down to A1 (A2 breaks) as the stopper of the ice ball M4, sent up and left through the warp K5 out onto B1, then up into the pit B2 (ice); the Biwa K1 up to K3; the male right into the warp B1 (A1 breaks), out of K5 onto L5; the Biwa B5 down over the ice B2 into the warp B1, out of K5 onto K4 against K3 (an upright pair K3-K4); the male L5 down onto L4 between the two pairs.
+G 12 4 D
+G 12 3 D
+M 1 3 D
+M 1 2 D
+I 13 4 U
+I 13 5 L
+I 2 1 U
+G 14 2 L
+G 12 2 U
 G 11 1 U
 G 11 2 U
-G 11 3 U
-G 11 4 U
-G 14 2 U
-G 14 3 U
-G 14 4 U
-G 14 5 L
-G 13 5 L
-G 12 5 L
-G 1 1 R
-M 1 3 D
+M 1 1 R
 G 2 5 D
 G 2 4 D
-M 1 2 R
+G 2 3 D
+M 12 5 D
