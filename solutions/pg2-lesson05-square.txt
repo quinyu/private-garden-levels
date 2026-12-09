@@ -1,0 +1,25 @@
+# level pg2-lesson05, board 1d2b283cf68f3395
+# 23 moves, the fewest found ending in a square (the lesson's block of 4; the square alternates after pg3-120), not proven: a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror): its default search 23, --relocate another 23, --refine from it and a 40-million --improve round nothing shorter; C and Python alike, checked rules only; 7 moves more than pg2-lesson05-solver.txt (16), an alternative to it. The lesson's ending: the car up out of the way, the ball and the ice ball rolled left into F3 and E3 (G3-J3 broken behind them), both lying Biwa pairs along rank 3, the first falling into G3-H3, the second onto it and down into G2-H2 (a fallen square G2-H3), the boy round by N2 and along rank 2 to I2, up into the pit I3 beside it.
+C 11 3 U
+B 12 3 L
+I 13 3 L
+G 1 4 R
+G 2 4 D
+G 2 3 R
+G 3 3 R
+G 5 3 R
+G 6 3 R
+G 1 2 U
+G 1 3 R
+G 2 3 R
+G 3 3 R
+G 5 3 R
+G 6 3 R
+G 7 3 D
+M 14 3 D
+M 14 2 L
+M 13 2 L
+M 12 2 L
+M 11 2 L
+M 10 2 L
+M 9 2 U
