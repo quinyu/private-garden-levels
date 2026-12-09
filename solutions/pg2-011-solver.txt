@@ -1,27 +1,11 @@
 # level pg2-011, board 809122ef2d7cf07a
-# 43 moves, by --plan (pg2-011's session): the girls' way out, (4,3)-(4,4), tried first, the generator adding the gay tiles' finishes (a male into (8,2) for the one in (8,3), the free gay tile onto the one in (12,4)); built in 205,023 positions; not proven (its shortening rounds, 10 million, nothing shorter). Rests on rule 13 (a blonde pair standing on the fallen blonde pair at (4,4)), checked by the user's play of pg2-009. The hand 44, played, is pg2-011-hand.txt.
-# The blonde pair at (4,3)-(4,4), down in the pit
-# The tanned pair at (3,2)-(3,3), standing
-# A male finishes at (8,2), down in the pit
-# The blonde pair at (3,4)-(4,4), standing
-# A gay tile finishes at (12,4), on the group in the pit
-# A male finishes at (4,3), on the group in the pit
-G 1 4 R
-G 2 4 R
-N 2 5 D
-N 2 4 D
-N 2 3 R
+# 41 moves, not proven: found in the square alternates' work after pg3-120, by --ending towards the hint's ending (the normal build, built goal by goal in 579,314 positions; its shortening rounds nothing shorter, 10,579,315 positions): the Karins an upright pair dropped into the hole D3-D4, a Biwa square standing on the floor and ice B3-C4, the last male along rank 3 onto D3; --refine from it nothing shorter in 15 minutes, a 40-million --improve round nothing shorter (40,000,001 positions). C and Python alike, checked rules only (rule 13: a Biwa pair on the fallen Karin pair at D3-D4, then moved off it). 2 moves fewer than the 43 by --plan saved before (pg2-011-played.txt), and exactly the hint: the male M2 down and along rank 1 over the broken ice into the pit H2, clearing the gay tile fallen in H3 above him; the Karins an upright pair B3-B4 dropped into D3-D4; the gay tile N6 onto the one fallen in L4 (both gone); the upright Biwa pair A3-A4 right onto the fallen Karins at D3-D4, the single Biwas A6 and A1 into a new pair A3-A4, right to B3-B4, the pair D3-D4 left against it into C3-C4 (a square B3-C4 on the floor and ice); three males into the pits L3, H3 and G3 as the bridge; the male N1 along rank 3 onto the fallen Karin at D3: the square and the Karins gone at once.
 M 13 2 D
 M 13 1 L
 M 8 1 U
-G 1 6 D
-G 1 5 D
-G 1 4 R
-G 1 1 U
-G 1 2 U
-G 1 3 U
-G 1 4 R
-G 2 4 R
+N 2 5 D
+N 2 2 U
+N 2 4 R
 M 13 5 D
 M 13 2 D
 M 14 3 D
@@ -31,6 +15,14 @@ M 14 3 D
 H 14 6 D
 H 14 5 D
 H 14 4 L
+G 1 4 R
+G 2 4 R
+G 1 6 D
+G 1 5 D
+G 1 1 U
+G 1 2 U
+G 1 4 R
+G 4 4 L
 M 13 2 U
 M 14 2 U
 M 14 3 L
