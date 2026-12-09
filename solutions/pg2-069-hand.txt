@@ -1,4 +1,4 @@
-# level pg2-069, board f95dc8d1a09f268d
+# level pg2-069, board 9505960e0db55735
 # 54 moves, an alternative to pg2-069-solver.txt (52, found by --relocate --from this route's first 32 moves): worked out by hand after every search failed, checked move by move in both programs. Like the 52, but both corridor cars bridge (6,4)-(6,5): the first car leaves the portal (5,4) for (6,4) once the male stands on (5,8), the second comes up onto the portal and climbs to (6,5); the gay tiles walk down the bridge, one onto the portal, the other beside it at (6,4); the Mikan pairs then come down column 6 and over the Biwa square into (4,4)-(5,5).
 C 5 2 U
 C 5 8 D
