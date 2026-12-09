@@ -1,0 +1,20 @@
+# level pg3-113, board feb9ee2b3be6743f
+# 18 moves, the fewest found ending in a square (the hint's four-clear; the square alternates after pg3-120), not proven: a scratch build that refuses clearing the last girl until a 2×2 of one colour has been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=1, --no-mirror): its --relocate 19 (first 20 after 368,165 positions), --refine from it 18 (29,685,272 positions), a 40-million --improve round nothing shorter (33,600,001 positions, its 3 GB cap); its default search nothing (--carry nothing to carry, one area; GARDEN_WAY doesn't apply); C and Python alike, checked rules only; as short as pg3-113-solver.txt (18), an alternative to it. The hint's route in the main: the top-left Natsumi → and ↓ into a horizontal two A8-B8 →, the car ↓←↓ to the bottom, then → and ↑ against the pair and down into C6 (filling it); the pair ↓ and → along the central passage to J6-K6; the boy I10 ↓ into the pit I6; the loose right Natsumis a horizontal two I10-J10, ↓ to I7-J7; the left pair ← onto I6-J6: a square I6-J7 on the boy. The lesbian tiles never touched.
++ 1 10 R
++ 2 10 D
++ 1 8 R
+C 3 10 D
+C 3 9 L
+C 1 9 D
+C 1 1 R
+C 3 1 U
+C 3 7 D
++ 2 8 D
++ 2 6 R
++ 3 6 R
+M 9 10 D
++ 11 8 L
++ 9 8 U
++ 11 10 L
++ 9 10 D
++ 10 6 L
