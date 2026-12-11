@@ -1,0 +1,53 @@
+ground
+########################
+#.......O.OOOO.O.......#
+#.......O.OOOO.O.......#
+#.......O.OOOO.O.......#
+#OOOOOOOOOOOOOOOOOOOOOO#
+#.........OOOO.O.......#
+#OOOOOOOOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOOOOOOOO#
+#########OOOOO.........#
+        #OOOOO.........#
+        #.OOOO.........#
+        #..OOO.........#
+        #..OOO.........#
+        ################
+
+pieces
+........................
+..................a.....
+..b...c..............d..
+........................
+........................
+........................
+........................
+........................
+........................
+........................
+....................t...
+................e.....f.
+..................u.g.y.
+...............h........
+.........m.......i.jv.k.
+........................
+
+legend
+a b c d  girl2
+e f g h i j k  gay
+t u v  trampoline
+y  car
+m  male
+
+hint
+source: the user's screenshot, read enlarged (its ４ full-width: an 11 px advance, as the game's full-width digits; notes/hint-study/digit_width.py)
+ja:
+まぁ～ず、兄貴を兄貴にくっつけないように橋を作るのがコツかな？
+あとは女の子をどう運ぶのが良いかよぉ～く考えてみよぉ～
+クリアするポイントは男の子の上の穴で、４消し。
+en:
+Fiiirst, the knack is probably to build a bridge without letting a gay tile touch another gay tile?
+After that, think it over really hard: how is it best to carry the girls?
+The clearing point is the hole above the boy, with a four-clear.
