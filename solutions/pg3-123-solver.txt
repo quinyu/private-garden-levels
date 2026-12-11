@@ -1,0 +1,26 @@
+# level pg3-123, board 7f9a73899bfa141c
+# 24 moves, proven shortest by A* within the default search (12,995 positions); all eight searches the same moves (--relocate, --plan, --carry and --carry --relocate in both modes 12,995 positions, --relax 22,256); checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); the board found by two tests in the game (notes/pg3/pg3-123/tests.md): lying Karin pairs sunk in C4-D4 and D3-E3 under the frozen Biwas C4 and E3; the hint as read again: each middle Biwa a horizontal two with a frozen one (K3 round by rank 6 onto D4, a frozen pair C4-D4; G3 onto F3, a frozen pair E3-F3), the boy round by A3 into the pit C3 clears both buried Karin pairs first, the Biwa pair E3-F3 brought round by rank 1 and file A and dropped from the left into C3-D3 onto the boy C2: a frozen square C3-D4 with the fallen pair C4-D4
+M 7 6 L
+M 4 6 L
+M 3 6 L
+M 2 6 D
+M 2 5 L
+M 1 5 D
+M 1 4 D
+M 1 3 R
+G 11 3 U
+G 11 6 L
+G 4 6 D
+G 4 5 D
+G 7 3 L
+M 2 3 R
+G 5 3 D
+G 5 2 D
+G 5 1 L
+G 4 1 L
+G 3 1 L
+G 2 1 L
+G 1 1 U
+G 1 2 U
+G 1 3 R
+G 2 3 R
