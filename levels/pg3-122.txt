@@ -1,0 +1,59 @@
+ground
+####################
+#OOO..OOOOOOO____OO#
+#OO....OOOOO__OO__O#
+#O......OOO__OOOO__#
+#..O..O..OO_OOOOOO_#
+#OOO..OOOOO__OOOO__#
+#OO....OOOOO__OO__O#
+#O..OO..OOOOO____OO#
+#..OOOO..OOOOO__OOO#
+#.OOOOOO.OOO______O#
+#..OOOO..OOO______O#
+#O..OO..OOOOOO__OOO#
+##O....OOOOOOO__OO##
+####################
+
+pieces
+....................
+....km..............
+...t................
+....................
+....................
+....................
+...a..b.............
+....................
+....................
+....................
+....................
+....................
+...c..d......eeff...
+....................
+
+legend
+a b f  girl6
+c d e  girl7
+t  trampoline
+k  iceball
+m  male
+
+hint
+source: the user's screenshots (four), read enlarged (the ２ full-width; the third's first line 玉, "ball", first read 右)
+ja:
+氷床でできた♀の方へジャンプ台を利用して全部運ぶんだよ。
+右下側のさやを↑落とす。
+このさやの列に左から飛んでくるようにジャンプ台をセットする。
+ちょうど♂上にある右側檸檬の上側の穴に落とすといいね。
+飛ばす順番は玉、さや、檸檬の順だ。
+さやが飛んだところで落として２×２にする。
+さやの上にずらして檸檬の２×２を作る。
+あとは男の子を飛ばせばクリアー！
+en:
+Use the jump pad to carry everything over to the ♀ made of ice floor.
+Drop the lower-right Saya with ↑.
+Set the jump pad so that pieces fly in from the left into this Saya's row.
+It's best to drop it into the hole just above the right-hand Lemon on the ♂.
+The order of throwing: the ball, Saya, Lemon.
+Where the Sayas land, drop them to make a 2×2.
+Make the Lemon 2×2 shifted onto the Saya one.
+After that, just throw the boy and it's cleared!
