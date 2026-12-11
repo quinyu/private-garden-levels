@@ -1,0 +1,59 @@
+ground
+      ###
+      #.#
+      #.#
+      #.#
+      #.#
+      #.#
+      #O#
+      #O#
+#######_#
+#....OO_#
+#....OO_#
+#....O###
+#######  
+
+pieces
+.........
+.......a.
+.........
+.........
+.......m.
+.........
+.........
+.........
+.........
+.b.c.....
+.d..t....
+....gn...
+.........
+
+legend
+a b c d  girl1
+t  trampoline
+g  gay
+m n  male
+
+hint
+source: the user's screenshots (four), read enlarged (its ４ full-width: 9 px of ink, notes/hint-study/digit_width.py's measure)
+ja:
+るんるんるんっ♪
+落ちてる男の子の上の穴で４消し。
+右上の蜜柑をどうやって出そうかなぁ～ってとこが頭痛のタネ。
+あ、蜜柑しか下の穴に落としちゃいけないから
+縦穴にはジャンプ台と兄貴が落ちるのね！
+順番は考えればわかるよね。
+だって、アレが上にないと蜜柑が出せなくなっちゃうもん。
+最終的に右の男の子がジャマなのね。
+だから、そうそう〇〇〇と一緒に消しちゃうワケ。
+あとは蜜柑を出して・・・おしまい！
+en:
+La-la-la♪
+A four-clear in the hole above the fallen boy.
+The headache is how to get the top-right Mikan out.
+Oh, since only Mikans may be dropped into the lower hole, it's the jump pad and the gay tile that drop into the vertical hole!
+You'll see the order if you think about it.
+Because if that thing isn't on top, the Mikan can't be got out.
+In the end, the boy on the right is in the way.
+So, yes, yes: you clear him together with ○○○ (the hint's own blank, three characters).
+Then get the Mikan out... and that's it!
