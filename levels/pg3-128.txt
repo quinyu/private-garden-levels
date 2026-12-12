@@ -1,0 +1,45 @@
+ground
+##############
+#__________OO#
+#.OOOOOOOO.OO#
+#OOO###OOOOO.#
+#...#.##O.OO_#
+#.###OO#...O.#
+#.#..OO#..OO_#
+#.###.....OO.#
+#..........O_#
+##############
+
+pieces
+..............
+.f.a......d...
+.c........g...
+............h.
+...m..........
+.....ee.......
+.....ee.....b.
+..............
+............i.
+..............
+
+legend
+h i  girl1
+c d e  girl5
+f g  girl7
+m  male
+a b  ball
+
+hint
+source: the user's screenshots (two), read enlarged (its ２s full-width by notes/hint-study/digit_width.py)
+ja:
+サービス問題？
+基本をマスターしてたらカンタンだね。
+さやと花梨は縦2で、蜜柑は横2で。
+先に動かすのは玉だよ。
+組み方さえわかればあとはおっけ～～。あんあんあん！
+en:
+A freebie?
+If you've mastered the basics, it's easy.
+Saya and Karin as vertical twos, Mikan as a horizontal two.
+The first thing to move is the ball.
+Once you know how to put them together, the rest is a breeze~~. An-an-an!
