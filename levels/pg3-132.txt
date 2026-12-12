@@ -1,0 +1,52 @@
+ground
+########
+#OOOOOO#
+#OOOOOO#
+#__66__#
+#OO66OO#
+#O_33_O#
+#O_33_O#
+#3_33_3#
+#O_33_O#
+#O_OO_O#
+#O_OO_O#
+########
+
+pieces
+........
+........
+........
+.a.cd.b.
+........
+........
+........
+.m......
+........
+..p.....
+..p.....
+........
+
+legend
+a b  girl3
+c d  iceball
+m  male
+p  girl4
+
+hint
+source: the user's screenshots (four), read enlarged (the last line's ↑ first read as １ off the small screenshot)
+ja:
+やたら動かすとどんどん床がくずれていくので
+最小限の動きでクリアーしようね。
+玉は先に動かすと男の子が身動き取れなくなるので少しあとで。
+左上側の胡桃→。
+男の子→↑↑、左玉↓←。
+同様に右側も。
+桃↑・・・その後は(^---^) <-お口にチャック
+en:
+Move things about carelessly and the floor keeps crumbling away,
+so let's clear it in as few moves as possible.
+If you move the balls first the boy can't move any more, so move them a little later.
+The upper-left Kurumi →.
+The boy →↑↑, the left ball ↓←.
+Then the right side the same way.
+Momo ↑... after that (^---^) <- my lips are zipped.
