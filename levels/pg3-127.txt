@@ -1,0 +1,51 @@
+ground
+########     
+#.O....######
+##O....#....#
+#O_OO_____..#
+##_....#....#
+ #_....######
+ #_#####     
+##_##        
+#...#        
+#...#        
+##.##        
+ ###         
+
+pieces
+.............
+.....m.......
+..e......a.b.
+.n.d.........
+...........c.
+.............
+.............
+.............
+.............
+.f.g.........
+..h..........
+.............
+
+legend
+a b c d  girl1
+e f g h  girl2
+m n  male
+
+hint
+source: the user's screenshots (three), read enlarged (its ２s full-width by notes/hint-study/digit_width.py, its ４s 9 px of ink 11 px apart: full-width)
+ja:
+最初に蜜柑♪あっとは枇杷～♪
+蜜柑は立体4消し。
+穴に落ちた男の子の隣で枇杷の4消しができるように蜜柑を組もう。
+蜜柑を出す時、穴に落とさないよう気をつけるには
+最初に○２で出すんだよ。
+○には縦か横しかないじゃんっ！
+縦2で出せるわけないじゃんっ！
+en:
+Mikans first ♪, and then the Biwas~ ♪
+The Mikans: a 3D four-clear.
+Arrange the Mikans so that a Biwa four-clear can be made beside the boy who fell into the hole.
+When you bring the Mikans out, the way to take care not to drop them into the hole:
+you bring them out first as a ○2.
+○ can only be "vertical" or "horizontal"!
+You can't possibly bring them out as a vertical 2! (So ○ is "horizontal": a lying pair.)
