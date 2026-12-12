@@ -1,0 +1,54 @@
+ground
+   ################# 
+   #_______________# 
+   #_#############_# 
+####_OOOOOOOOOOOO#_##
+#__#_OOOOOOOOOOOO#__#
+#_______OOOOOOOOO#_##
+#_______OOOOOOOOO#_# 
+#_______OOOOOOOOO#_# 
+#_______OOOOOOOOO#_# 
+#_______OOOOOOOOO#_# 
+#__#_OOOOOOOOOOOO#_# 
+####_#############_# 
+   #_______________# 
+   #_############### 
+   #_#               
+   ###               
+
+pieces
+.....................
+.....................
+.....................
+.....................
+....m..............a.
+.....................
+.....................
+.......b.............
+.c...................
+.....................
+.....................
+.....................
+.....................
+.....................
+....d................
+.....................
+
+legend
+a b c d  girl3
+m  male
+
+hint
+source: the user's screenshots (two), read enlarged (its three ２ full-width: notes/hint-study/digit_width.py)
+ja:
+すい～すい～っと滑らせて、最後は縦2胡桃の間でクリア。
+クリアポイントは左下。
+真中の胡桃をどっち側で縦2にするかと
+丁度良い場所に胡桃を置くためにどうするか。
+下の胡桃はクリア直前まで縦2にしないと良いかもよ～。
+en:
+Slide them along, swish, swish, and at the end clear between the upright Kurumi pairs.
+The clear point is at the bottom left.
+The questions are which side to make the middle Kurumi an upright pair on, and
+how to get a Kurumi to just the right spot.
+It might be best not to make the bottom Kurumi an upright pair until just before the clear~.

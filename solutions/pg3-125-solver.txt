@@ -1,0 +1,14 @@
+# level pg3-125, board c8268b4d85639c02
+# 12 moves, proven shortest by A* within the default search (4,662 positions); all seven searches the same moves (--relocate, --plan, --carry and --carry --relocate in both modes, 4,662 positions each); 336 cells, so garden-big; checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); exactly the hint: the right Kurumi S11 round by R11 and R3 along rank 3 onto D3 (a Kurumi brought to just the right spot), the left Kurumi A7 right under G8 into an upright pair G7-G8 (the middle Kurumi made a vertical two from below), the pair down to G5-G6, left to D5-D6 and down onto the D3 Kurumi at D4-D5, the D3 Kurumi one down onto D1 (the bottom pair made last of the girls), the boy D11 round the ring by D14, R14 and R3 along rank 3 onto D3 between the two upright pairs (the clear point at the bottom left)
+K 19 11 L
+K 18 11 D
+K 18 3 L
+K 1 7 R
+K 7 8 D
+K 7 6 L
+K 4 6 D
+K 4 3 D
+M 4 11 U
+M 4 14 R
+M 18 14 D
+M 18 3 L
