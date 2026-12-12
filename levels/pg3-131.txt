@@ -1,0 +1,73 @@
+ground
+###############
+#OOOOOOOOOOOOO#
+#OOOOOO_OOOOOO#
+#O___________O#
+#OO_OOO_OOO_OO#
+#OO_OOO_OOO_OO#
+#OO_________OO#
+#OO_OOOOOOO_OO#
+#OO_________OO#
+#OO_OOO_OOO_OO#
+#OO_OOO_OOO_OO#
+#OO_OOO_OOO_OO#
+#O___________O#
+#OOOOOO_OOOOOO#
+#OOOOOOOOOOOOO#
+###############
+
+pieces
+...............
+...............
+.......a.......
+..b........c...
+...........d...
+...............
+.....m.........
+...............
+...............
+...........e...
+...............
+...............
+...f..k....t...
+.......n.......
+...............
+...............
+
+legend
+a b  girl8
+c d e f  girl7
+m n  male
+k  ball
+t  lesbian
+
+hint
+source: the user's screenshots (five), read enlarged (the 2s full-width by digit_width.py; the fourth three ↓ on lines of their own, movement arrows, the user's words, placed by the order sent)
+ja:
+きゃぁ～～～ムズぅ～～
+途中まで教えたげるね。
+右の上から２番目のさやを↓下ろしてくっつける。
+右上のさやを←↓でもう一つ縦２のさやを作る。
+レズを←に滑らし、玉にぶつかったら↑。落とす。
+左の夏実を→。縦２が出来たら↓。
+右のさやを←。玉を↑に落とす。
+さ～ここまでにしとこっかな。
+え？わかんない？
+↓
+↓
+↓
+先に夏実をクリアしてごらん。
+en:
+Kyaa~~~ it's hard~~
+I'll tell you up to halfway.
+Bring the second Saya from the top on the right ↓ down and stick her on.
+The top-right Saya ←↓: that makes one more vertical two of Sayas.
+Slide the lesbian ←, and when it bumps into the ball, ↑. Drop it.
+The left Natsumi →. Once the vertical two is made, ↓.
+The right Saya ←. Drop the ball ↑.
+Well~ shall I leave it here?
+Eh? You don't get it?
+↓
+↓
+↓
+Try clearing the Natsumis first.
