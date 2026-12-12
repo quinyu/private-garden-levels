@@ -1,0 +1,58 @@
+ground
+##################
+#OO............OO#
+#OO............OO#
+#OOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOO#
+#OO66666__66666OO#
+#OO66666__66666OO#
+#OO66666__66666OO#
+#OO66666__66666OO#
+#OO66666__66666OO#
+#OO66666__66666OO#
+#OOOOOOOOOOOOOOOO#
+#OOOOOOOOOOOOOOOO#
+##################
+
+pieces
+..................
+...........m......
+.....ij...........
+..................
+..................
+..................
+..................
+......a..e........
+..................
+..................
+....b.........f...
+...c....g.........
+.......d....h.....
+..................
+..................
+..................
+
+legend
+a b c d  girl8
+e f g h  girl5
+i j  trampoline
+m  male
+
+hint
+source: the user's screenshots (three), read enlarged (its digits full-width: the ２s by notes/hint-study/digit_width.py, the １ and the ４ by their advance)
+ja:
+ジャンプ台の１個はストッパー用。
+まず、左下側花梨の上側にジャンプ台が飛んでくるよう
+もう一つのジャンプ台を穴に落とす。
+あとは女の子が２×２になるようにする。
+右側花梨←、右下側花梨←、上側花梨↓で縦２が二個出来る。
+夏実で横２を作ってダブルの４消し。
+en:
+One of the jump pads is for use as a stopper.
+First, drop the other jump pad into a hole so that a jump pad comes flying
+onto the cell above the lower-left Karin.
+After that, get the girls into 2×2s.
+Right Karin ←, lower-right Karin ←, upper Karin ↓ makes two vertical twos.
+Make a horizontal two with the Natsumis, and a double four-clear.
