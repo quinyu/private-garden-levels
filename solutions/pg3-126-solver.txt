@@ -1,0 +1,15 @@
+# level pg3-126, board 6994b6746d43fe4c
+# 13 moves, proven shortest by A* within the default search (22,858 positions); all eight searches the same moves (--relocate, --plan, --carry and --carry --relocate in both modes 22,858 positions each, --relax 228,442); checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); exactly the hint: the Natsumi F5 dropped into the pit F4 first, so the Karin F6 can walk from F4 over the sunk gay tile E4 and the sunk Karin D4 into the pit C4 (a fallen Karin pair C4-D4: the Karin buried in the left hole); a Natsumi pair C1-C2 made below and raised to C2-C3, the Karin C6 standing on C4 as its stopper; the boy H4 onto the fallen Natsumi at F4 beside the Natsumi F3 (both gone); the Karin on C4 one step onto D4, the boy A4 onto C4 among the fallen Karin pair, that Karin and the Natsumi pair
++ 6 5 D
+N 6 6 D
++ 6 1 U
+N 6 4 L
+N 5 4 L
+N 4 4 L
++ 3 5 D
++ 3 4 D
+N 3 6 D
++ 3 2 U
+M 8 4 L
+N 3 4 R
+M 1 4 R

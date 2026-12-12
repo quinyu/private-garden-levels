@@ -1,0 +1,36 @@
+ground
+##########
+######_###
+###_##_###
+###_##_###
+#__OOOO__#
+###_##_###
+###_##_###
+###_##_###
+##########
+
+pieces
+..........
+..........
+...a..b...
+...c..d...
+.m..fg..n.
+..........
+..........
+...i..j...
+..........
+
+legend
+a b f  girl5
+c d i j  girl8
+g  gay
+m n  male
+
+hint
+source: the user's screenshot (one), read enlarged (no digits)
+ja:
+単純にやってると、穴に落ちた花梨が残っちゃうんだよね・・・しくしく(;_;)
+だから最初に右上の夏実を穴に落として花梨を左の穴に埋めちゃおう。
+en:
+If you just go at it plainly, the Karin who fell into the hole gets left over... sob sob (;_;)
+So first drop the top-right Natsumi into the hole, and bury the Karin in the left hole.
