@@ -1,0 +1,41 @@
+ground
+######################
+#....OOOOOO_OOOOO....#
+#....____________....#
+#....____________....#
+#....OOOOO_OOOOOO....#
+######################
+
+pieces
+......................
+...........m.....abcd.
+.................efgh.
+......................
+..........n........st.
+......................
+
+legend
+a b c d  girl5
+e f g h  girl8
+m n  male
+s  gay
+t  lesbian
+
+hint
+source: the user's screenshots (three), read enlarged (no digits; the second's two ↓ stand alone on its first two lines)
+ja:
+兄貴を使って氷床に穴を開ける。
+その穴にレズを落とせば女の子はフリーズするので
+ストッパーの役目になるのを利用すれば簡単に解ける。
+↓
+↓
+兄貴を氷床の下の列を左に滑らせる。
+兄貴の開けた穴にレズを落とす。
+en:
+Use the gay tile to open a hole in the ice floor.
+Drop the lesbian into that hole and the girls freeze,
+so if you make use of that, as a stopper, it is easily solved.
+↓
+↓
+Slide the gay tile left along the ice floor's lower row.
+Drop the lesbian into the hole the gay tile opened.
