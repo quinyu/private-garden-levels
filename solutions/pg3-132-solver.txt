@@ -1,0 +1,13 @@
+# level pg3-132, board c167d79a20a2ec65
+# 11 moves, proven shortest by the default search's rounds (first 20 after 307,099 positions; 880,922 in all, 4 s); all eight searches the same moves, each proven (--relocate, --carry --relocate and the dynamic --carry --relocate 875,193 positions, --carry and the dynamic --carry 880,922, --relax 486,629, --plan 960,677: its fifth ending built 15, then its rounds); GARDEN_WAY doesn't apply; checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); the hint in part: the upper-left Kurumi → (move 2) and the Momo ↑ (move 9) as it says, the boy's first → onto the rubble C4; but a ball moved first (D8 → against the right Kurumi; the hint says later) and neither ball ↓←: the balls fill the pits D8 and C8 their own moves break on rank 8, so the right Kurumi comes along it into a lying pair B8-C8, brought ↓ to B6-C6 (its B half over the pit B7, held by the crushed ice C7); the boy → → ↑ ← (C4, D4, D5, C5), not →↑↑, onto C5 under the Kurumi pair, beside the Momo pair B4-B5: all at once. Tidied and regrouped.
+I 4 8 R
+K 1 8 R
+I 3 8 R
+I 5 8 L
+K 6 8 L
+K 2 8 D
+M 1 4 R
+M 3 4 R
+J 2 2 U
+M 4 4 U
+M 4 5 L
