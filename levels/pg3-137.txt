@@ -1,0 +1,61 @@
+ground
+###########
+#OO66_66__#
+#OOOO_OOOO#
+#OOOO_OOOO#
+#OOO#_#OOO#
+#OOO#_#OOO#
+#OO_____OO#
+#OOOO_OOOO#
+#OOOO_OOOO#
+#...._....#
+#...._....#
+###########
+
+pieces
+...........
+.........m.
+...........
+...........
+...........
+...........
+...i...j...
+...........
+...........
+..e.b.c.h..
+.a.f...g.d.
+...........
+
+legend
+a b c d  girl6
+e f g h  girl1
+i  lesbian
+j  gay
+m  male
+
+hint
+source: the user's screenshots (five), read enlarged (the digits full-width: ２ by digit_width.py, １ by its 11 px advance; the third's two ↓ stand alone on its last two lines, moves whose piece it doesn't name: the user's reading)
+ja:
+消す場所は右側の割れる氷床を穴にしたところに２×２。
+それにズラして重ねて２×２。
+女の子はみんな縦２にしないと中央を通れないよね。
+上右側の割れる氷床はレズで割っておこう。
+最後の２個の出し方は・・・
+↓
+↓
+中央氷床の一番下に、蜜柑１コ。
+縦２の檸檬をその左、右側斜め上に蜜柑１コ。
+檸檬を↑→で氷床に乗せ↑。
+右斜め上の蜜柑を←で蜜柑の縦２にして↑へ。
+en:
+The place to clear: a 2×2 where the right-hand breakable ice has been made into a hole.
+Another 2×2 stacked on it, offset.
+The girls can't get through the centre unless every one of them is made a vertical two, right?
+Break the upper-right breakable ice with the lesbian beforehand.
+How to bring out the last two is…
+↓
+↓
+At the very bottom of the central ice, one Mikan.
+The vertical two of Lemons to its left, one Mikan diagonally up on the right.
+The Lemons ↑ → onto the ice, then ↑.
+The Mikan diagonally up-right: ← to make a vertical two of Mikans, then ↑.
