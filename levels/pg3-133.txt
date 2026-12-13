@@ -1,0 +1,45 @@
+ground
+##########
+#OO.OO.OO#
+#OO....OO#
+#..O^^O..#
+#O.^^^^.O#
+#O.^^^^.O#
+#..O^^O..#
+#OO....OO#
+#OO.OO.OO#
+##########
+
+pieces
+..........
+......m...
+....a.....
+..........
+..b.......
+.......c..
+..........
+.....d....
+..........
+..........
+
+legend
+a  girl3
+b  girl2
+c  girl5
+d  girl1
+m  male
+
+hint
+source: the user's screenshots (three), read enlarged (the Ｏｋ full-width, an 11-13 px advance)
+ja:
+男の子は最後まで動かしちゃだめ。
+男の子の下側の穴あたりでうまくセットすればクリアーできる。
+女の子をストッパーにしたり飛ばしたりするとうまい具合にできあがり。
+胡桃→、蜜柑↑、花梨↑、枇杷→、蜜柑←→↓→
+ここまで出来たらあとは組み方わかればＯｋだね。
+en:
+Don't move the boy until the very end.
+Set things up well around the hole below the boy and you can clear it.
+Use the girls as stoppers and throw them, and it comes together nicely.
+Kurumi →, Mikan ↑, Karin ↑, Biwa →, Mikan ← → ↓ →
+Once you've got this far, the rest is fine as long as you know how to put them together.
