@@ -1,0 +1,38 @@
+ground
+##################
+#_.^O^O_^O^OO^O^.#
+#O^OO^O^OO^O^OO^.#
+#_^_^_O^O^OO^_^._#
+##################
+
+pieces
+..................
+................a.
+.b.......c........
+.d..............e.
+..................
+
+legend
+d  girl5
+c  male
+a b e  car
+
+hint
+source: the user's three screenshots, read line by line, enlarged (the digit full-width: a 4-px glyph with 4- and 5-px gaps, a cell of about 13 px; kana here 1-2 px apart); the board: the merman B2 and the boy I2 down in pits, the car P3 standing on a fallen merman (floor, the user's words), every GO a fixed jump pad (red lettering, pg3-133's)
+ja:
+ぴょんぴょんぴょ～ン！
+コレは回す回す。途中でちょっとクセがあるけど。
+消すときは男の子の左隣に花梨を落とす形。
+
+最初に左下に全部集めて、とりあえず花梨から順番にガンガン回してみてちょ。
+そのうち、アイテムが１コ落ちるから
+落ちたアイテムの上にもう一コのアイテムを乗せてちょ。
+
+それから花梨を回してみ。
+そしたらもう見えるぴょ～～～～～ん。
+en:
+Boing, boing, boi~ng! This one's all about sending things round and round. There's a little quirk partway through, though. The clear: a Karin dropped into the cell to the boy's left.
+
+First gather everything in the bottom left. Then just try sending them round one after another, full tilt, starting with the Karin. Sooner or later one item will fall in. Put the other item on top of the fallen one.
+
+Then try sending the Karin round. By then you'll see it, boi~~~~~ng.
