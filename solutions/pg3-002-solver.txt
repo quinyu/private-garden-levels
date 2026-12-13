@@ -1,29 +1,26 @@
 # level pg3-002, board c66a37e8f13a9798
-# 28 moves by --refine (pass 2 nothing shorter) from a 29 built goal by goal (--ending) towards the hint's ending (a Natsumi square A2-B3, a Kurumi square A5-B6, the boy thrown onto A4 between them; it built the boy on B4 instead, A4 taken); five more hand endings 29-39 (--refine from the other 29 nothing shorter); from the start the default search and --relax 42 (with the order guide on trampoline levels), --plan 50, --relocate, --carry, --carry --relocate nothing; not proven shortest (a 40-million --improve round nothing shorter; with trampolines the estimate is only 1 or 0); checked rules only (tests 1-15)
+# 25 moves by --relocate with the no-boy-left dead test (pg3-133's post-mortem, its measurement on the levels with trampolines: 10,536,280 positions, 21 s; the binary before it 27, its first 30), not proven (with trampolines the estimate is only 1 or 0); C and Python play it alike, no unchecked rule; tidied and regrouped. A dark-haired (Kurumi) square A3-B4, a Natsumi pair fallen in C4-C5 and a Natsumi pair C3-D3 half over the pit D3, the boy thrown from L4 by K4 and F4, cut short by the square onto the fallen pair at C4. The 28 before it, played: pg3-002-played.txt.
 K 12 5 D
 K 12 4 L
-K 1 4 U
-K 1 5 U
-+ 2 3 L
-+ 1 3 U
-K 2 2 U
++ 2 3 R
++ 3 3 D
 + 12 6 U
 K 11 6 R
 K 12 6 D
 K 12 5 D
 K 12 4 L
-K 2 4 U
-K 2 5 U
+K 2 2 U
 + 11 5 R
 + 12 5 D
 + 12 4 L
-+ 2 4 D
-+ 2 3 D
 + 12 7 D
 + 12 6 D
 + 12 5 D
 + 12 4 L
-+ 2 4 D
++ 3 4 U
++ 1 2 R
++ 2 2 R
++ 3 2 U
 M 12 1 U
 M 12 2 U
 M 12 3 U
