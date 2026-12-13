@@ -1,0 +1,64 @@
+ground
+######################
+#OOOOOOOOOOOOOOOOOOOO#
+#OOOO.OO__O__OO.OOOOO#
+#O.__.___.OO2__.__.OO#
+#O.OO.OO__O__OO.OO.OO#
+#O.OOOOOOOOOOOOOOO.OO#
+#O_OOOOOOOOOOOOOOO_OO#
+#O_OOOO...3...OOOO_OO#
+#O_OO.O.O#.#O.O.OO_OO#
+#O_OO...OO.OO...OO_OO#
+#O.OOOO.......OOOO.OO#
+#O..___.O.O.O.___..OO#
+#OOOOOO..O.O..OOOOOOO#
+#OOOOOO.......OOOOOOO#
+#OOO.....OOO.....OOOO#
+######################
+
+pieces
+......................
+......................
+.....a.........b......
+.........ic...........
+......................
+......................
+......................
+..........h...........
+.....j.........m......
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+
+legend
+a b c  girl8
+h  gay
+i j  lesbian
+m  male
+
+hint
+source: the user's screenshots (four), read enlarged (the digit full-width: ２ by digit_width.py); the second screen's 穴埋め, hole filling, first read as digging
+ja:
+題して「ロボットに捕まった夏実」
+はにゃぁ～んロボットに潰されちゃうよ～ん
+よっしゃ待ってろ。助けにいくぞぉ～
+ってなわけでどうすりゃいいんだコレ。
+最後は穴に落ちて固まってる夏実の上に男の子を乗せてクリアになるよ。
+だとするとどういう風に組めば良いかわかるよね。
+まず、兄貴の登場。兄貴は穴埋めに使おう。
+夏実は横２にしてツイ～っと滑らせてレズがストッパーになって合体。
+全部右側から責めてねん。
+en:
+Titled "Natsumi Caught by the Robot".
+"Hanyaaan~, the robot's going to squash me~"
+"Right, hang on. I'm coming to save you~"
+So, what on earth do you do with this?
+In the end, the clear comes by putting the boy on top of the Natsumi who has fallen into the hole and is frozen.
+Then you can see how to put it together, right?
+First, enter Aniki (the gay tile). Use Aniki to fill holes.
+Make the Natsumis a horizontal two and slide them smoothly; the lesbian becomes the stopper and they join.
+Do it all from the right side, 'kay.
