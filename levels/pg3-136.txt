@@ -1,0 +1,50 @@
+ground
+####################
+#.OO_O.__O.O_OOOOO.#
+#.O_O_._O_._O_O__O.#
+#..___#__O._OOOOOO.#
+#.O_O_._O_._OOOOOO.#
+#.O_O_._O_._O_O__O.#
+#.O_O_#__O.O_OOOOO.#
+####################
+
+pieces
+....................
+....................
+.................c..
+...............bb...
+......e........bb...
+.....m...........d..
+.aa..f..............
+....................
+
+legend
+a  girl8
+b  girl3
+c d  gay
+e  trampoline
+f  iceball
+m  male
+
+hint
+source: the user's screenshots (three), read enlarged (no digits; the second's two ↓ stand alone on its first two lines, moves whose piece it doesn't name: the user's reading)
+ja:
+ジャンプ台は『B』の縦2マスの穴の中の上側に配置。
+あとは、氷玉と男の子を飛ばせば出来そうでしょ？
+わかんない人はもうちょっとだけヒントで～す。
+↓
+↓
+男の子を→(ジャンプ台の下)
+夏実を↑→で氷玉をジャンプ台の左につける。
+ジャンプ台、氷玉を順に→。
+夏実を・・・で、もうおっしま～い。
+en:
+Put the jump pad in the upper cell of the B's two-cell vertical hole.
+After that, sending the ice ball and the boy flying should do it, shouldn't it?
+For those who don't get it, here's just a little more hint.
+↓
+↓
+The boy → (below the jump pad).
+With Natsumi ↑ →, put the ice ball against the jump pad's left side.
+The jump pad, then the ice ball, → in that order.
+Natsumi ・・・ and that's the end!
