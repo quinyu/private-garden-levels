@@ -1,0 +1,57 @@
+ground
+##########
+##6###_###
+##6###_###
+##6###6###
+#6____666#
+##6###_###
+##6###_###
+##6###_###
+##########
+
+pieces
+..........
+..a.......
+..........
+......b...
+.c......d.
+......e...
+..........
+..f...g...
+..........
+
+legend
+a b e f  girl3
+c d  male
+g  lesbian
+
+hint
+source: the user's five screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py); 骨の中, in the bones, first read 穴の中, in the hole, from the small screenshot; the board trimmed to the fish skeleton the pieces are in (the user's words: the rest, the ball among it, can do nothing), its columns 6-13 and rows 2-8 of the screenshot inside a wall ring; the ground under the pieces the user's words: the lesbian tile and the Kurumi two cells above it on ice, the rest on crushed ice
+ja:
+さかなさかなさかなぁ～
+きゃぁ～～胡桃が飲み込まれちゃったぁ！
+でも大丈夫。胡桃はちょっと楽しそう(^。^)
+
+胡桃はそれぞれ縦２で骨の中（？）でクリアします。
+右の胡桃からやろうね。
+右の男の子で左側の胡桃を消し、
+
+左の男の子で右側の胡桃を消すことになります。
+う～んわかったかなぁ。わかんない人にはもうちょっとヒント。
+↓
+
+↓
+右の胡桃を縦２にしたら上にあげて左の男の子をそこにあいた穴に。
+左の胡桃を縦２にしてから
+
+レズを左の穴に落として・・・あ～もう大丈夫だね。
+en:
+Fish, fish, fishy~! Kyaa~~, the Kurumis got swallowed! But it's all right. The Kurumis look like they're having a bit of fun (^。^)
+
+Each pair of Kurumis is cleared as a vertical two inside the bones (?). Let's start with the right Kurumis. The right boy clears the left Kurumis,
+
+and the left boy ends up clearing the right Kurumis. Hmm, got it? For those who didn't, a little more hint. ↓
+
+↓ Once the right Kurumis are a vertical two, move it up, and put the left boy into the hole that opens there. After making the left Kurumis a vertical two,
+
+drop the lesbian tile into the left hole... ah~, you're fine from here, right.
