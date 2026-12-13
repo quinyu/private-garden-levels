@@ -1,0 +1,56 @@
+ground
+ ######################
+ #OOO6..OOOOOOOOOOOOOO#
+ #OOO6..OOOOOOOOOOOOOO#
+##OOO6..OOOOOOOOOOOOOO#
+#OOOO6..OOOOOOOOOOOOOO#
+#OOO6666666666666666..#
+#OOOOO66666666666666..#
+#OO6OO66666666666666..#
+#OOOO666666666666666..#
+#OOOO6..OOOOOOOOOOOOOO#
+##OOO6..OOOOOOOOOOOOOO#
+ #OOO6..OOOOOOOOOOOOOO#
+ #OOO6..OOOOOOOOOOOOOO#
+ ######################
+
+pieces
+.......................
+.......e...............
+.......................
+.......................
+.......................
+..aa.................g.
+..aabb.................
+.cc.bb.................
+.ccdd................m.
+...dd..................
+.......................
+.......................
+.......f...............
+.......................
+
+legend
+a  girl3
+b  girl5
+c  girl4
+d  girl6
+e  lesbian
+f  gay
+g  trampoline
+m  male
+
+hint
+source: the user's screenshots (two), read enlarged (the ２ full-width: notes/hint-study/digit_width.py)
+ja:
+ジャンプ台の配置は花梨の２マス右のところ。
+なので、男の子が右側からジャンプすると、飛び過ぎちゃうから、
+兄貴をストッパーにする。
+ジャンプ台は一番下側の割れる氷床を滑らせて、左側に運んでね。
+もちろん女の子の中央の割れる氷床は壊しておこうね。
+en:
+The jump pad goes two squares to the right of Karin.
+So if the boy jumps from the right side, he flies too far;
+use the gay tile as the stopper.
+Carry the jump pad to the left by sliding it along the bottom-most breakable ice.
+And of course, break the breakable ice in the middle of the girls first.
