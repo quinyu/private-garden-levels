@@ -1,0 +1,49 @@
+ground
+    ############
+    #OOO_____OO#
+    #OOOO...OOO#
+#####OOOOO#OOO_#
+#___#OOOOOOOO._#
+#______OOOOOO._#
+#___#OOOOOOOO._#
+#####OOOOO#OOO_#
+    #OOOO...OOO#
+    #OOO_____OO#
+    ############
+
+pieces
+................
+.........a.b....
+................
+..............c.
+.h.i....ee......
+..m.............
+.j.k............
+..............d.
+................
+.........f.g....
+................
+
+legend
+a b  girl7
+c d e  girl3
+f g  girl1
+h i j k  trampoline
+m  male
+
+hint
+source: the user's screenshots (two), read enlarged (the ２s and the ３ full-width: notes/hint-study/digit_width.py, the ３ by its advance)
+ja:
+胡桃の２×２を作ろう。
+まずは、ジャンプ台は３個目を飛ばすと右側の床上に届くよね？
+ジャンプ台をストッパーにして、片方の胡桃を床の上に出し、
+ジャンプ台は←へ飛ばし、胡桃も←へジャンプさせる。
+次にさやを縦２にしたらストッパーにして、左側に飛ばした胡桃を→。
+残った胡桃も同じようにすれば、２×２ができるでしょ？
+en:
+Let's make a 2×2 of Kurumis.
+First: the jump pads — if you send the third one flying, it reaches the floor on the right side, doesn't it?
+Using the jump pad as the stopper, bring one of the Kurumis out onto the floor,
+send the jump pad flying ←, and make the Kurumi jump ← too.
+Next, once you've made the Sayas a vertical two, use them as the stopper and move the Kurumi you sent to the left →.
+Do the same with the remaining Kurumi and you'll get a 2×2, right?
