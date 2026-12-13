@@ -1,5 +1,5 @@
 # level pg3-133, board bbef5aa31c9a8904
-# 37 moves, an alternative to pg3-133-solver.txt's 14 (the user's request to see it): --relax's route (the copy without the Mikans solved in 10, its first 7 moves carried over, the default search on from there 39, tidied 37; 10,644,829 positions in all), not proven; C and Python play it alike, no unchecked rule; the boy C8 down onto the Kurumi fallen in C6 among the Karin B6, the Mikan C5 and the Biwa D6.
+# 37 moves, an alternative to pg3-133-solver.txt's 14 (the user's request to see it): --relax's route (the copy without the Mikans solved in 10, its first 7 moves carried over, the default search on from there 39, tidied 37; 10,644,829 positions in all), not proven; C and Python play it alike, no unchecked rule; the boy C8 down onto the Kurumi fallen in C6 among the Karin B6, the Mikan C5 and the Biwa D6. Played by the user, as written.
 K 4 7 L
 K 3 7 D
 M 6 8 D
