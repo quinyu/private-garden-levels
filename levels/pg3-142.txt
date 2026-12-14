@@ -1,0 +1,65 @@
+ground
+   #########  
+   #.......#  
+   #.O.O...#  
+   #.......#  
+   ##......#  
+    #____##   
+    #_#__##   
+    #_#6#.#   
+#####_#_#_####
+#...#_#5__#..#
+#....___###..#
+#...#6#___...#
+###._6#O######
+#######O#     
+      ###     
+
+pieces
+..............
+..............
+.....a.b......
+..............
+..............
+..............
+..............
+.........c....
+..............
+.d.e.......fg.
+..............
+.h.........ij.
+..............
+..............
+..............
+
+legend
+b e f i  girl2
+d g h j  girl8
+a c  male
+
+hint
+source: the user's four screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py; １ and ４ written so too); the ground under the pieces the user's words: every movable on floor, the male included (I7 floor: the user's screenshot after moving him down, the cell he left drawn as floor; the hint's 氷上 "on the ice" taken as the ice he stands above)
+ja:
+ん～床に埋まった枇杷がいるから全部上に持っていくしかないねぇ。
+氷上の男の子はあのルートからしか上に持ってけないから
+氷の中央に穴が開いちゃうでしょ。
+
+そしたらもう、女の子達は縦２じゃないとだめだよね。
+えっと、どうやって２コくっつけようかなぁ・・・(^_^;)
+おっおう、右と左から滑らして・・・。
+
+あぁ～枇杷が１コ余っちゃう！
+そしたら、左のルートを使おうっと。
+あとはカンタンだね。夏実は４消しで、
+
+枇杷は変形立体４消し。(アニメなしだなぁ・・・)
+枇杷の１コを左に持ってけない人は、
+真中のルートに縦２全部並べてみて！
+en:
+Hmm, there's a Biwa sunk in the floor, so we have no choice but to take everything up there. The boy on the ice can only be taken up by that route, so a hole opens in the middle of the ice, right?
+
+So the girls have to be vertical twos, don't they. Um, how shall I stick two together… (^_^;) Oh, oh, slide them in from the right and the left…
+
+Ah~ one Biwa is left over! Then I'll use the left route. The rest is easy. The Natsumis a four-clear,
+
+the Biwas a deformed 3D four-clear. (No animation for it, huh…) If you can't take one Biwa to the left, try lining up all the vertical twos on the middle route!
