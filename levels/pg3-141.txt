@@ -1,0 +1,62 @@
+ground
+   #######   
+####.....####
+#..#.O...#..#
+#....O.O....#
+#..#OO.O.#..#
+####O.O..####
+   #....##   
+   #######   
+
+pieces
+.............
+....a.b.c....
+..d..e....fg.
+.....hij.....
+..k.lm.n..op.
+....qrs.t....
+......u......
+.............
+
+legend
+a j  girl5
+b f p u  girl8
+c r  girl6
+g o  girl3
+h t  girl2
+i m  girl1
+d k  male
+e n  lesbian
+l  car
+q s  gay
+
+hint
+source: the user's five screenshots, read line by line, enlarged (the digits full-width: notes/hint-study/digit_width.py; A, B, C full-width, each followed by a narrow full stop); the ground under the pieces the user's words: every movable on floor; the grey stone faces gay tiles, the grey cell (F3) a shade of floor (the user's words)
+ja:
+２回に分けて消すわけだけど、
+２回目は１回目に作った穴を利用するので
+Ａ.２回目の組み方を考えてから１回目の配置をすること。
+
+（２回目の女の子はスタンバイさせとく）
+Ｂ.男の子は最後どこから入れれば良いのか考えること。
+（ってことは、左側からじゃないよ）
+
+Ｃ.煮詰まったらトイレに行って気分転換すること。
+あ、それでもダメ？
+↓
+
+↓
+男の子は上真中から↓に下ろしてクリア。２回とも。
+だから最初に男の子を２つとも上部に入れて準備しておくこと。
+
+２回目が横２、穴の中、３つの組み合わせでクリアになるよ。
+en:
+You clear them in two goes, and the second uses the hole made by the first, so A. work out how the second is put together before you lay out the first.
+
+(Keep the second round's girls standing by.) B. Think about where the boys should come in from at the end. (Which means: not from the left.)
+
+C. If you get stuck, go to the toilet for a change of mood. Oh, still no good? ↓
+
+↓ The boys clear by coming ↓ down from the top middle. Both times. So first put both boys into the upper part and have them ready.
+
+The second is cleared by a combination of three: a horizontal two, in the hole.
