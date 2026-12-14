@@ -1,0 +1,106 @@
+ground
+####   #   #   
+#OOO###########
+##OO__OO.___O_#
+#########__##_#
+    #_____O_#_#
+ ####_#####_#_#
+ ## #_#___#_#_#
+    #___###_#_#
+ ####_#_____#_#
+ ## #_#######_#
+    #O________#
+ ##############
+
+pieces
+...............
+.m.............
+...............
+...............
+.....a....tb...
+...............
+.......k.......
+...............
+.......c...d...
+...............
+...............
+...............
+
+legend
+a b c d  girl1
+k  iceball
+t  lesbian
+m  male
+
+hint
+source: the user's twelve screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py; １ and ４ written so too); 玉 (the ball) in the third first read 蜜柑, and the eleventh's 玉を→↓← and 蜜柑Aを↓←↑ first read ↓← and ↓←↑↑, from the small screenshots; the board trimmed to the crab's body, columns 1-15 and rows 2-13 of the screenshot: its eyes, two balls walled in on all four sides by the claw blocks, and the walled-in pits right of the passage left out; the ground under the pieces the user's words: all movables on ice, the boy A10 and the lesbian tile J7 sunk
+ja:
+「カニちゃんシリーズ」
+うそ。カニちゃんは１面しかないよ。
+
+玉使いがミソ。
+ストッパーにもして、穴埋めにも使う。大忙しだね！
+じゃあ、上級者に(上級者はノーヒントで解いちゃうから中級者向けか)
+
+■その１:カンタン(！？)なヒント
+レズの上に玉を置く。玉は反時計回りでそこまで運ぶ。
+そのためには障害になってる蜜柑をどかす。
+
+レズの上に置く直前は、一旦避けた蜜柑を１コもってきてストッパーに使う。
+とりあえず、蜜柑を１コ出して次の蜜柑も出す為の準備。
+蜜柑はすべて左側からしか運べないので渦の中心に避けた蜜柑を出す為の
+
+ストッパー役で玉はまた中心に戻す。
+蜜柑を出せるようにスタンバイしたら、また玉はレズの上に戻す。
+(出す為に準備した蜜柑がストッパー)
+
+あとは上の通路に全部出して(横２を作る)
+玉は今度、穴埋めに使って蜜柑を運ぶ。
+ハイ、４消し。
+
+出来なかった人は・・・
+↓
+↓
+
+■その２:初心者の為のヒントっつ～か、途中まで教えてア・ゲ・ル！
+左下の蜜柑を↑←。
+右下の蜜柑を←。玉を↓←。右下の蜜柑を↑→で渦の中心に。
+
+右上の蜜柑(蜜柑Aとする)を↓←↑で渦の中心の蜜柑から１コ離れた位置に。
+(蜜柑Aは一旦出て、またこの位置にまた戻ってくるよ)
+玉を→↓→↑←。蜜柑Aを↓→↑でレズの右側に。
+
+それをストッパーにして、玉をレズの上に乗せる。
+蜜柑Aを戻す。
+左上の蜜柑を玉をストッパーにして上に出す。(→↑)
+
+左の蜜柑を↑→。(玉の左側)
+玉を→↓←。それをストッパーに、蜜柑Aを↓←↑。
+渦の中心の蜜柑を←↓←で左側通路に出す。
+
+玉をレズの上に戻す。一番上の蜜柑を←。玉左の蜜柑を・・・。
+もうわかるよね！
+en:
+「The Crab-chan series」 Just kidding, there's only one Crab-chan level.
+
+Using the balls is the key point. Use them as stoppers, and to fill holes too. Busy, busy! Well then, for advanced players (advanced players solve it with no hint, so for intermediate players, maybe)
+
+■ Part 1: an easy (!?) hint. Put the ball on top of the lesbian tile. Carry the ball there anticlockwise. For that, move the Mikan that's in the way.
+
+Just before putting it on the lesbian tile, bring back one of the Mikans you moved aside and use it as a stopper. For now, get one Mikan out, as preparation for getting the next Mikan out too. Since the Mikans can only be carried from the left side, in order to get out the Mikan moved aside to the centre of the swirl…
+
+To act as a stopper, the ball goes back to the centre. Once everything is standing by so the Mikan can be got out, the ball goes back onto the lesbian tile. (The Mikan made ready to be got out is the stopper.)
+
+Then get them all out into the upper passage (making horizontal twos). This time the ball is used to fill a hole, and the Mikans are carried over it. There: a four-clear.
+
+For those who couldn't do it… ↓ ↓
+
+■ Part 2: a hint for beginners, or rather, I'll te-ll you how it goes, partway! The bottom-left Mikan ↑←. The bottom-right Mikan ←. The ball ↓←. The bottom-right Mikan ↑→, into the centre of the swirl.
+
+The top-right Mikan (call her Mikan A) ↓←↑, to the cell one away from the Mikan in the centre of the swirl. (Mikan A goes out once and comes back to this cell again.) The ball →↓→↑←. Mikan A ↓→↑, to the right of the lesbian tile.
+
+With that as the stopper, put the ball on top of the lesbian tile. Bring Mikan A back. Get the top-left Mikan out upwards, with the ball as the stopper. (→↑)
+
+The left Mikan ↑→ (to the left of the ball). The ball →↓←. With that as the stopper, Mikan A ↓←↑. Get the Mikan in the centre of the swirl out into the left passage by ←↓←.
+
+Put the ball back on the lesbian tile. The topmost Mikan ←. The Mikan to the left of the ball… You get it by now, right!
