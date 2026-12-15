@@ -1,0 +1,59 @@
+ground
+###################
+#OOO..^OOO...O....#
+#OOO..^OOO..O.....#
+#.....^OOO.....O..#
+#.....^OOO....O...#
+#OOO..^OOO.......O#
+#OOO..^OOO......O.#
+###################
+
+pieces
+...................
+....aA.......c.....
+....bB......d......
+.m..eC.........g...
+.no.fD........h....
+....iE...........k.
+....jF..........l..
+...................
+
+legend
+a b c d  girl3
+e f g h  girl1
+i j k l  girl7
+m n o  male
+A B  bomb4
+C  bomb5
+D  bomb6
+E  bomb7
+F  bomb8
+
+hint
+source: the user's four screenshots, read line by line, enlarged (my first reading off the small ones had (×) for (><), 消し、 for 消す。 in line 5, 合わないなどの for 合わなくなる in line 8, 入るよぉ！ for 入るよ～。; the 2 full-width by notes/hint-study/digit_width.py, the 4 by its 11 px advance, the 1s written full-width as the 2); the board: 17x6 inside the walls, the grid at pixel (0, 0), the ground drawn 8 px down-right of the walls, dark riveted plates pits; the three blue crystal blocks with ♂ A4, A3, B3 boys standing on floor, free to move (the user's words); the GO column F1-F6 jump pads already in pits, its silver bar their raised side face (their words); the beige floor B4, C4, C3 and the checker J1-Q6 drawn; six single girls sunk in J-Q (Kurumi M6, L5; Mikan O4, N3; Saya Q2, P1); the ground under the pieces the user's words: all movables on floor
+ja:
+これは大変だよぉ～(><)ちょ～ムズ！？
+４消しはできないよ。
+２×１（横もしくは縦）と１、１で消すよ。
+胡桃を消したあとの穴を使って蜜柑を消し、
+蜜柑を消すので使った穴でさやを消す。
+胡桃から順番に行こう。
+胡桃が消えたあとの穴だけで蜜柑が消せるよ。
+爆弾の数が合わなくなるのがあるので
+ストッパーを使って数を狂わせよう。
+上手に穴を開けるのと
+最後に男の子が入る場所をちゃんと作ってあげるのがポイント。
+一番上の爆弾で開ける穴の場所に最初の男の子が入るよ～。
+en:
+This one's tough~ (><) super-hard!?
+You can't do a four-clear.
+You clear with a 2×1 (lying or upright) and a 1 and a 1.
+Use the hole left after clearing the Kurumis to clear the Mikans,
+and clear the Sayas in the hole used for clearing the Mikans.
+Go in order, starting with the Kurumis.
+The hole left after the Kurumis vanish is all you need to clear the Mikans.
+Some of the bombs' counts will end up not matching, so
+use stoppers to throw the counts off.
+Opening the holes well,
+and properly making the place the boy goes into last, is the point.
+The first boy goes into the place of the hole opened by the topmost bomb~.
