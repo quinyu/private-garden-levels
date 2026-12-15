@@ -1,0 +1,56 @@
+ground
+##############
+##OOOOOOOOOO##
+##O..65652OO##
+#O6O____6O6OO#
+##22OOOO6O6O##
+##OOOOOO66OO##
+##OOOOOO_66O##
+##OO666663OO##
+##OO666663OO##
+##OOOOOO_66O##
+##O6OOOO666O##
+#O2.OOOO666OO#
+##2_____666O##
+##O..66666OO##
+##OOOOOOOOOO##
+##############
+
+pieces
+..............
+..............
+..............
+..............
+..At......m...
+..............
+.........u....
+..............
+..............
+..............
+..............
+..vi..........
+....abcd......
+..............
+..............
+..............
+
+legend
+a c  girl8
+b d  girl5
+m  male
+t u v  trampoline
+i  iceball
+A  bomb4
+
+hint
+source: the user's two screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py); the board: 12x14 inside the walls, the side openings A12, L12, A4, L4 pits; the ground drawn 8 px down-right of the walls, dark riveted plates pits, the blue crystals crushed ice (damaged ice, last stage), F13 and H13 smooth ice with crack lines read as cracked ice (damaged ice, stage 2), the orange crackle cracked floor (damaged floor, stage 2), the rocks I7-I8 rubble, the beige C13-D13 and C2-D2 floor; the ground under the pieces the user's words: the girls D3-G3 on ice, the box B4 on cracked floor, the ice ball C4 on floor, the box I9 on crushed ice, the bomb B11 (showing 4) and the box C11 on cracked floor, the boy J11 on crushed ice
+ja:
+ジャンプ台を上手に使って女の子を左上の床に飛ばす。
+横２同士で床の上でずらして配置か
+縦２になら立体消しが可能。
+右側のジャンプ台を↑に落として男の子を←でクリア！
+en:
+Use the jump pads well to send the girls flying onto the floor at the top left.
+Either lay them out as horizontal twos, offset against each other on the floor,
+or, as vertical twos, a three-dimensional clear is possible.
+Drop the right-hand jump pad ↑ (into the pit), and the boy ← for the clear!
