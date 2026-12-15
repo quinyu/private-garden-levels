@@ -1,0 +1,51 @@
+ground
+###########
+#.........#
+#.........#
+#.........#
+#.........#
+#.........#
+###########
+
+pieces
+...........
+.AaBbCcDdE.
+.FeGfHgIhJ.
+.tiKjLkMlN.
+..nOoPpQqR.
+.m.........
+...........
+
+legend
+a b c d  girl2
+e f g h  girl3
+i j k l  girl5
+n o p q  girl1
+m  male
+t  trampoline
+A B C D E F G H I J K L M N O P Q R  bomb20
+
+hint
+source: the user's four screenshots, read line by line, enlarged (the digits full-width by their 11-13 px advance and notes/hint-study/digit_width.py's 2s; the parentheses narrow); the ground under the pieces the user's words: all movables on floor
+ja:
+きゃっ！ばくだぁ～ん！
+ふむふむこれはたっくさ～ん穴を開ければいいんだよね。
+４消しがよっつ一斉に見られるぞ～！
+上側から１列目の左側から６マス目に穴を開ける。
+その穴が２×２の左上になるように右側、下側、右下側に穴を開ける。
+その２×２の穴に女の子を埋めて２×２を作る。
+２×２女の子の下側に穴を開ける。(３列目の右側から３マス目)
+最後にこの穴に男の子をジャンプさせて女の子を全部消すので
+この穴の周りに２×２の穴を開けて女の子を埋める。
+ジャンプ台は上から３列目の左から２マス目に穴を開けて落とす。
+en:
+Kyaa! A bo~mb!
+Hmm, hmm, so here you just have to open lo~ts of holes, right?
+You'll get to see four four-clears all at once~!
+Open a hole in the 1st row from the top, the 6th cell from the left.
+Open holes to its right, below it and to its lower right, so that this hole is the top left of a 2×2.
+Fill that 2×2 hole with girls to make a 2×2.
+Open a hole below the 2×2 of girls (row 3, the 3rd cell from the right).
+At the end you make the boy jump into this hole and clear all the girls, so
+open 2×2 holes around this hole and fill them with girls.
+For the jump pad: open a hole in the 3rd row from the top, the 2nd cell from the left, and drop it in.
