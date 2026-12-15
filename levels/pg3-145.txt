@@ -1,0 +1,68 @@
+ground
+###########
+#.........#
+#.........#
+#.........#
+#.........#
+#.........#
+###########
+
+pieces
+...........
+.AaBbCcDdE.
+.FeGfHgIhJ.
+.tiKjLkMlN.
+..nOoPpQqR.
+.m.........
+...........
+
+legend
+a b c d  girl2
+e f g h  girl3
+i j k l  girl5
+n o p q  girl1
+m  male
+t  trampoline
+A  bomb19
+B  bomb17
+C  bomb13
+D  bomb9
+E  bomb5
+F  bomb18
+G  bomb16
+H  bomb12
+I  bomb8
+J  bomb4
+K  bomb15
+L  bomb11
+M  bomb7
+N  bomb3
+O  bomb14
+P  bomb10
+Q  bomb6
+R  bomb2
+
+hint
+source: the user's four screenshots, read line by line, enlarged (the digits full-width by their 11-13 px advance; the parentheses and the two ﾟ of the face narrow); the ground under the pieces the user's words: all movables on floor
+ja:
+おっ？(ﾟﾟ)さっき見たぞ！
+よぉ～く見ると爆弾の数字が違うね。
+前の面と消し方は一緒。
+穴の開ける位置もジャンプ台のセットの位置も一緒。
+でもね、チェッカーフラッグのように穴が開いちゃうでしょ？
+と、いう訳で今回は最初にジャンプ台の穴を開けて
+ジャンプ台をセット！
+ジャンプさせると爆発の位置が隣にズレるんだよ。
+ジャンプさせた爆弾を他のブロックで
+１，３マス目に落ちるように邪魔しても隣に爆発の位置がズレるよ。
+en:
+Oh? (°°) I just saw this one!
+But look ve~ry closely: the bombs' numbers are different.
+You clear it the same way as the previous stage.
+The places where you open holes and where you set the jump pad are the same too.
+But, you see, the holes open in a checkered-flag pattern, don't they?
+So this time, first open the jump pad's hole
+and set the jump pad!
+If you make a bomb jump, the place where it explodes shifts over to the next cell, you know.
+And if you block a jumped bomb with other blocks
+so it comes down on the 1st or 3rd cell, the place where it explodes still shifts over to the next cell.
