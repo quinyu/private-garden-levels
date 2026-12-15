@@ -1,0 +1,78 @@
+ground
+########################
+#3OOOOOOOOOOOOOOOOOOOOO#
+#322O3322223222333OOOOO#
+#3OOOOOOOOO3OOOOOOOOOO3#
+#3OOOOOOOOO3OOOOOOOOOO3#
+#3OOOOOOOO222OOOOOOOOO3#
+#3OOOOOOOO222OOOOOOOOO3#
+#3OOOOOOOO222OOOOOOOOO3#
+#3OOOOOOOOOOOOOOOOOOOO3#
+########################
+
+pieces
+........................
+.....................b..
+....l................cc.
+........................
+........................
+..........def...........
+..........ghi...........
+..........jkn...........
+.a....................m.
+........................
+
+legend
+a b c  girl1
+m  male
+l  lesbian
+d e f g h i j k n  trampoline
+
+hint
+source: the user's eight screenshots, read line by line, enlarged (the letters and digits full-width by their 11-12 px advance, the parentheses narrow; the dash a 16 px bar, written ―); 出せれば, if you can bring out, first read 残せば, and Ｂ―２を↑↓↑ and Ｂ―３を↑ first read ↑↓↑↓ and ↓↑, from the small screenshots; the chart's names: columns A-C the boxes' files J-L, rows 1-3 their ranks 4-2 (A-1 J4, C-3 L2); the board: the ground drawn 8 px down-right of the walls, dark riveted plates pits; the ground under the pieces the user's words: the Mikan A1 and the boy V1 on rubble, the nine boxes on cracked ground; the lesbian tile D7, the Mikan U8 and the Mikan pair U7-V7 sunk
+ja:
+橋を渡すのは一番奥(画面上)の壁際。
+ジャンプ台が必要な数(３コ残す)出せればあとは簡単。
+蜜柑が元気良く飛ぶのを見よう。
+↓
+↓
+ジャンプ台の出し方
+　ＡＢＣ
+１　□□□
+２　□□□
+３　□□□
+
+▲元の位置はこう名前をつけます。
+Ｂ―１を↑。　Ｂ―２を↑↓↑。
+Ａ―１を→↓。　Ｂ―２の上のを↓↑。
+Ａ―２、Ａ―３を↑。
+Ｃ―１を←↓↑。
+Ｃ―２、Ｃ―３を↑。
+Ａ―１を→↓↑で落ちたものを右にずらす。
+Ａ―２を→↑。
+Ｂ―３を↑でジャンプしてから左にずらす。
+Ｃ―２を↓←↑でジャンプしてから左にずらす。
+あとは女の子がジャンプできるように奥の壁際に配置する。
+en:
+The bridge goes along the wall at the very back (the top of the screen).
+If you can bring out as many jump pads as you need (keeping 3), the rest is easy.
+Watch the Mikan go flying, full of beans.
+↓
+↓
+How to bring out the jump pads
+   A B C
+1  □ □ □
+2  □ □ □
+3  □ □ □
+
+▲ The starting positions are named like this.
+B-1 ↑. B-2 ↑ ↓ ↑.
+A-1 → ↓. The one on top of B-2 ↓ ↑.
+A-2 and A-3 ↑.
+C-1 ← ↓ ↑.
+C-2 and C-3 ↑.
+A-1 → ↓ ↑, shifting the fallen one to the right.
+A-2 → ↑.
+B-3 ↑: jump, then shift it left.
+C-2 ↓ ← ↑: jump, then shift it left.
+After that, place them along the back wall so the girl can jump.
