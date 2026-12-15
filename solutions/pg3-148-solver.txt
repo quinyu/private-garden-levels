@@ -1,14 +1,13 @@
 # level pg3-148, board 7c4864b93dd6e65e
-# 15 moves, not proven shortest: the --plan search (first 16 after 8,653,482 positions, tidied to 15; 18,653,485 in all); the default search and --relax 25, --relocate nothing (10.3 million positions); 12x14, pits round a ring of ice and crushed ice, the four girls D3-G3 on ice (Natsumi D3, F3; Karin E3, G3), the boxes B4, C11, I9, the ice ball C4, the bomb B11 (4), the boy J11; the hint's second way, a three-dimensional clear: the ice ball fills D4, the Natsumi pair D2-D3 up into the pits D5-D6, the Karin pair C3-D3 up onto it (C5-D5); the box C11 made a pad in D11 with the bomb behind it on C11, the right-hand box I9 pushed up into I11 (the hint's ↑); the boy ← thrown from I11 onto the pad D11, held there by the bomb, up to D13, down, thrown from D11 onto the sunk Natsumi D6 beside the Karin pair
+# 14 moves, not proven shortest: --refine from the --plan search's 15 (played by the user, as written: pg3-148-played.txt), 14 after 43,913,181 positions (--refine from the dynamic --carry --relocate's 17 the same moves in another order); --tidy nothing to cut; the 15's ending with the Karin pair one move shorter: D3-E3 straight up onto D5-E5 (D5 on the sunk Natsumi pair, E5 over the pit), not C3-D3 by C4; 12x14, the ice ball fills D4, the Natsumi pair D2-D3 up into the pits D5-D6, the box C11 a pad in D11 with the bomb behind it on C11, the right-hand box I9 up into I11 (the hint's ↑); the boy ← thrown from I11 onto the pad D11, held there by the bomb, up to D13, down, thrown from D11 onto the sunk Natsumi D6 beside the Karin pair: all gone
 I 3 4 R
 + 4 3 D
 N 5 3 L
 + 6 3 L
-N 2 3 R
-+ 4 3 U
 N 7 3 L
-N 3 3 U
-N 3 4 U
++ 4 3 U
+N 2 3 R
+N 4 3 U
 ~ 3 11 R
 4 2 11 R
 ~ 9 9 U

@@ -1,0 +1,17 @@
+# level pg3-148, board 7c4864b93dd6e65e
+# The 15 played by the user, as written (it clears the board, their words); the best since is pg3-148-solver.txt (14, by --refine from it). 15 moves, not proven shortest: the --plan search (first 16 after 8,653,482 positions, tidied to 15; 18,653,485 in all); the default search and --relax 25, --relocate nothing (10.3 million positions); 12x14, pits round a ring of ice and crushed ice, the four girls D3-G3 on ice (Natsumi D3, F3; Karin E3, G3), the boxes B4, C11, I9, the ice ball C4, the bomb B11 (4), the boy J11; the hint's second way, a three-dimensional clear: the ice ball fills D4, the Natsumi pair D2-D3 up into the pits D5-D6, the Karin pair C3-D3 up onto it (C5-D5); the box C11 made a pad in D11 with the bomb behind it on C11, the right-hand box I9 pushed up into I11 (the hint's ↑); the boy ← thrown from I11 onto the pad D11, held there by the bomb, up to D13, down, thrown from D11 onto the sunk Natsumi D6 beside the Karin pair
+I 3 4 R
++ 4 3 D
+N 5 3 L
++ 6 3 L
+N 2 3 R
++ 4 3 U
+N 7 3 L
+N 3 3 U
+N 3 4 U
+~ 3 11 R
+4 2 11 R
+~ 9 9 U
+M 10 11 L
+M 4 11 U
+M 4 13 D
