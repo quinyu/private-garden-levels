@@ -1,0 +1,71 @@
+ground
+######################
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^O^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+#^^^^^^^^^^^^^^^^^^^^#
+######################
+
+pieces
+......................
+.a....................
+......................
+......................
+......................
+......................
+..........b...........
+......................
+......................
+......................
+......................
+......................
+......................
+......................
+.c..................d.
+......................
+
+legend
+b  girl7
+c  male
+a d  car
+
+hint
+source: the user's five screenshots, read line by line, enlarged (３ and ４ full-width by their 11 px advance; the parentheses narrow); the fourth's second line (左側の半魚人を時計回りで半魚人の右側へ) left out of my first translation, from the small screenshot; 列 the girl's row (the hint's route stops the boy on A9, her rank); the board: 20x14, the Saya J9 down in a pit, every other cell a fixed jump pad, under the boy and both half-mermen too (the user's words); the half-mermen cars (the merman, as before)
+ja:
+こんなところに埋まっちゃって・・・さやっ・・・(T_T)
+まず男の子を↑。
+右下の半魚人を←↑。
+男の子を時計回り→↓←↑。半魚人の下側に来るでしょ？
+今度は、男の子の上の半魚人を時計回りさせて男の子の下側へ。
+次は男の子を時計回り。女の子と同じ列に来たでしょ？
+そしたら男の子を→。
+左上隅の半魚人を→↓←。半魚人の右側に来たら今度は左側の
+半魚人を時計回り↑→↓←で、半魚人の右側へ。
+左側の半魚人を時計回りで半魚人の右側へ。
+左から３マス目と４マス目に半魚人が並んだ？
+そしたら左側の半魚人を↓。
+男の子を↓←↑→って解けちゃったよ！(さま～ず三村のツッコミ風に)
+en:
+She's got herself buried in a place like this... Saya... (T_T)
+First, the boy ↑.
+The half-merman at the bottom right ← ↑.
+The boy clockwise: → ↓ ← ↑. He comes to the half-merman's underside, doesn't he?
+Now send the half-merman above the boy clockwise, to the boy's underside.
+Next, the boy clockwise. He's in the same row as the girl now, isn't he?
+Then the boy →.
+The half-merman in the top-left corner → ↓ ←. Once it's on the right side of the other half-merman, now the left
+half-merman clockwise, ↑ → ↓ ←, to the right side of the other half-merman.
+The left half-merman clockwise, to the right side of the other half-merman.
+Are the half-mermen lined up on the 3rd and 4th cells from the left?
+Then the left half-merman ↓.
+The boy ↓ ← ↑ → and, whaddaya know, it's solved! (said like Mimura of Summers doing his tsukkomi)
