@@ -43,7 +43,7 @@ i  iceball
 A  bomb4
 
 hint
-source: the user's two screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py); the board: 12x14 inside the walls, the side openings A12, L12, A4, L4 pits; the ground drawn 8 px down-right of the walls, dark riveted plates pits, the blue crystals crushed ice (damaged ice, last stage), F13 and H13 smooth ice with crack lines read as cracked ice (damaged ice, stage 2), the orange crackle cracked floor (damaged floor, stage 2), the rocks I7-I8 rubble, the beige C13-D13 and C2-D2 floor; the ground under the pieces the user's words: the girls D3-G3 on ice, the box B4 on cracked floor, the ice ball C4 on floor, the box I9 on crushed ice, the bomb B11 (showing 4) and the box C11 on cracked floor, the boy J11 on crushed ice
+source: the user's two screenshots, read line by line, enlarged (the 2s full-width: notes/hint-study/digit_width.py); the board: 12x14 inside the walls, the side openings A12, L12, A4, L4 pits; the ground drawn 8 px down-right of the walls, dark riveted plates pits, the blue crystals crushed ice (damaged ice, last stage), F13 and H13 smooth ice with crack lines read as cracked ice (damaged ice, stage 2), rank 13 then as the user gave it (B13 pit, C13-D13 floor, E13 crushed ice, F13 cracked ice, G13 crushed ice, H13 cracked ice, I13 cracked floor, J13-K13 pits), the orange crackle cracked floor (damaged floor, stage 2), the rocks I7-I8 rubble, the beige C13-D13 and C2-D2 floor; the ground under the pieces the user's words: the girls D3-G3 on ice, the box B4 on cracked floor, the ice ball C4 on floor, the box I9 on crushed ice, the bomb B11 (showing 4) and the box C11 on cracked floor, the boy J11 on crushed ice
 ja:
 ジャンプ台を上手に使って女の子を左上の床に飛ばす。
 横２同士で床の上でずらして配置か
