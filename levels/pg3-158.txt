@@ -1,0 +1,41 @@
+ground
+  ###########  
+  #OOOO66OOO#  
+###_OOOOOOOO###
+  #_OOOO____#  
+  #_#OOOOO#_#  
+  #O#OOOOO#O#  
+  #_#OOOOO#_#  
+###_#######_###
+#_6___# #_____#
+#__6__# #_____#
+#_____# #_____#
+####### #######
+
+pieces
+...............
+....pqr..stu...
+...............
+........m......
+.....vwy.......
+...g.......h...
+...............
+...............
+.c...d...e...f.
+..a.b.....i.j..
+.k...l.........
+...............
+
+legend
+a b i j  girl2
+c d e f k l  car
+g h  gay
+p q r s t u v w y  lesbian
+m  male
+
+hint
+source: the user's screenshot, read enlarged (both ２ full-width: notes/hint-study/digit_width.py); the board: the user's trimmed copy of the screenshot (the decorative wall tiles outside the purple ring left out but for the blue-grey blocks beside rank 9, written as wall), 13x10 inside the walls, the grid at pixel (0, 0), the ground drawn 8 px down-right, read off each cell by script: ice, crushed ice (the blue crystal shards, pg3-155's look) G10, H10 (H10's lighter shards checked enlarged: they cover it), B3, C2, dark riveted plates pits; lesbian tiles frozen (the violet tint) sunk in D10-F10, I10-K10 and E7-G7, gay tiles (the faces) sunk in C6 and K6, the boy H8, the glass-domed robots A3, E3, A1, E1, I3, M3 cars, Biwas B2, D2, J2, L2 (cyan frames, singles); every movable on ice (the user's words)
+ja:
+消す場所は男の子を左側に落として、その上で２×２にする。
+en:
+For the place of the clear, drop the boy on the left side, and make the 2×2 on top of him.
