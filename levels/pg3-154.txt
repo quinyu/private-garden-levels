@@ -1,0 +1,43 @@
+ground
+######
+#____#
+#____#
+#____#
+#____#
+#____#
+#____#
+######
+
+pieces
+......
+.p.q..
+..a.e.
+.b.f..
+..g.c.
+.h.d..
+..r.m.
+......
+
+legend
+a b c d  girl6
+e f g h  girl8
+p q r  lesbian
+m  male
+
+hint
+source: the user's three screenshots, read enlarged (the ２s full-width: notes/hint-study/digit_width.py); the board: 4x6 inside the walls, the grid at pixel (1, 0) (kind_check.py, by the girls' frames: 8 of 8 agree, 0 problems), the walls frosted stone in two shades, every empty cell plain ice (read off each cell by script: 12 cells, one colour); Lemons B5, A4, D3, C2 (white frames), Natsumis D5, C4, B3, A2 (red frames), lesbian tiles A6, C6, B1, the boy D1; every piece on ice (the user's words)
+ja:
+消す場所は、男の子が最後に←でレズにぶつかって、
+↑に行ったときに２×２の夏実と檸檬に同時にさわって消えるところ。
+なので、下側のレズと男の子は最後まで動かさないよ。
+最初の一手は、右上の夏実を↓で横２で、これを←。
+次はレズを→。
+上の檸檬を→でレズとくっ付けて固める。
+左上のレズも→で固める。
+en:
+Where to clear: the boy, at the very end, goes ← and bumps into the lesbian tile, then, going ↑, touches the 2×2 Natsumis and the 2×2 Lemons at the same time, and they vanish.
+So the lower lesbian tile and the boy don't move until the end.
+The first move: the upper-right Natsumi ↓, making a horizontal two; then this pair ←.
+Next, the lesbian tile →.
+The upper Lemon →, sticking it to the lesbian tile and freezing it.
+The upper-left lesbian tile → as well, freezing.
