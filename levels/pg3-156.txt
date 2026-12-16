@@ -1,0 +1,41 @@
+ground
+################## #####
+#O#OOOO#OOOOOO#OO###OOO#
+#OOO_________#O#O___O#O#
+#OOO__OO_O___OOOO___OOO#
+#____________OOOO___OOO#
+#OOO__OO_____OOOO___O#O#
+#OOOOO#OOOOO#OO#O###OOO#
+################## #####
+
+pieces
+........................
+........................
+..aa.............p.q....
+..aa......cm......r.....
+....x............g.s....
+..bb..............t.....
+..bb....................
+........................
+
+legend
+a  girl6
+b  girl7
+c  car
+g  trampoline
+p q r s t  lesbian
+x  bomb4
+m  male
+
+hint
+source: the user's two screenshots, read enlarged (no digits; the ！ full-width); the board: 22x6 inside the walls, the grid at pixel (1, 0), the ground drawn 8 px down-right, read off each cell by script: dark riveted plates pits, ice; the wall's top and bottom middle (above and below R) outside the board; a Lemon square sunk in B4-C5 (its frame (149,149,198)) and a Saya square sunk in B1-C2 (frame (0,0,198)) on the left, the bomb D3 showing 4, the white vaulting box J4 a car, the boy K4, the blue-striped white GO tile Q3 a standing box, lesbian tiles Q5, S5, R4, S3, R2 in the ice room Q2-S5; every movable on ice (the user's words); 「BOM！」 a blast, a bang (the user's words)
+ja:
+ジャンプ台は一番下の左側に落として、レズを全部←。
+レズの壁が出来るでしょ？
+爆弾は←で、男の子の下側に時計回りで移動。
+爆弾で女の子の間をBOM！
+en:
+Drop the jump pad into the bottom-left spot, then send all the lesbian tiles (レズ) ←.
+That makes a wall of lesbian tiles, see?
+The bomb: ←, then move it clockwise round to below the boy.
+With the bomb, blast the space between the girls: bang!
