@@ -1,0 +1,52 @@
+ground
+########################
+#__OOO._OOO__OOOOOO#__##
+#__OOO._OOO__OOOOO#____#
+#__OOO_.OOO__OOOOO#_#__#
+#__OOO_.OOO__O__..OOO__#
+#__O__OO..O__O__..OO#__#
+#__O..OO__O__OOOOOOO___#
+#__OOO._OOO__O..__O#__##
+#__OOO._OOO__O..__#__###
+#__OOO_.OOO__OOOOOO____#
+#__OOO_.OOO__OOOOO#____#
+########################
+
+pieces
+........................
+.a..........e...........
+..b.....................
+........................
+.................m......
+......ii...f............
+......ii....g...........
+........................
+........................
+..c.....................
+.d.........h........jkl.
+........................
+
+legend
+a  girl6
+b  girl6
+c  girl6
+d  girl6
+e  girl3
+f  girl3
+g  girl3
+h  girl3
+i  girl1
+j  trampoline
+k  trampoline
+l  trampoline
+m  male
+
+hint
+source: the user's two screenshots, read enlarged (the ２s full-width: notes/hint-study/digit_width.py); the board: 22x10 inside the walls, the grid at pixel (0, 0) (kind_check.py, by the girls' frames, (0, -1); 0 problems), the ground drawn 8 px down-right of the walls, read off each cell's lower right quarter (0 cells flagged), dark riveted plates pits, beige floor, ice; files A-L the same turned half round; a Mikan square sunk in F5-G6 in the middle of a cross of floor and ice; the three blue-striped white GO tiles T1, U1, V1 standing boxes (kind_check: the box, distance 0.000); the ground under the pieces the user's words: the boy Q7 on floor, every other movable on ice
+ja:
+ジャンプ台は男の子を運ぶためのものです。
+なので、女の子は横２にします。
+檸檬を横２にして蜜柑のところに運んでくるには胡桃の横２が必要です。
+en:
+The jump pads are for carrying the boy. So the girls are made into horizontal twos. To make the Lemons a horizontal
+two and bring them to where the Mikan is, you need a horizontal two of Kurumis.
