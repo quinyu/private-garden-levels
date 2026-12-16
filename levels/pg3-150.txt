@@ -1,0 +1,42 @@
+ground
+################
+#OOOO6.....OOOO#
+#OOO66..666666.#
+#OOOOO66_66666.#
+#OOOOO6_O_OOOOO#
+#OOOO666_6666^.#
+#OOOO6.....OOOO#
+################
+
+pieces
+................
+..........e.....
+..aa..........g.
+..aabb..........
+.cc.bb..........
+.ccdd.........m.
+...dd.....f.....
+................
+
+legend
+a  girl7
+b  girl1
+c  girl2
+d  girl4
+e  lesbian
+f  lesbian
+g  trampoline
+m  male
+
+hint
+source: the user's two screenshots, read enlarged (the ２ full-width: notes/hint-study/digit_width.py); the board: 14x6 inside the walls, the grid at pixel (0, 0) (kind_check.py, by the girls' frames; 0 problems); four girl squares sunk in a pinwheel round the pit C3 (Saya B4-C5, Mikan D3-E4, Biwa A2-B3, Momo C1-D2), dark riveted plates pits, the blue crystal ice crushed ice, the plus of plain ice H4, G3, I3, H2 round the pit H3, the beige floor F6-I6, F5-G5, F1-I1, N4, the red GO M2 a jump pad already in a pit; the ground under the pieces the user's words: the lesbian tiles J6 and J1, the box N5 and the boy N2 on floor, all else in pits
+ja:
+ジャンプ台は氷床の中央に配置する前に、男の子が女の子の
+ところまで滑らないように男の子を止めるためのストッパーにする。
+男の子を止めたら下側の床に運ぶんだけど
+レズは２個とも男の子をジャンプ台へ運ぶための床になるから
+順番を間違えるとできないよ。
+en:
+Before the jump pad is placed in the middle of the ice, use it as a stopper that keeps the boy from sliding all the
+way to the girls. Once it has stopped the boy, you carry it to the lower floor, but… both lesbian tiles become the
+floor that carries the boy over to the jump pad, so if you get the order wrong it can't be done.
