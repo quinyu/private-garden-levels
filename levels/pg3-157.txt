@@ -1,0 +1,56 @@
+ground
+#######                 
+#O____##################
+#O____________^____^___#
+############_#OOOOOOO#_#
+           #_OOOOOOOO#_#
+           ###########_#
+                   #OOO#
+                   #OOO#
+                   #OOO#
+                   #####
+
+pieces
+........................
+..abcd..................
+..efhi...............x..
+........................
+........................
+........................
+........................
+........................
+....................m.n.
+........................
+
+legend
+a b c d  girl3
+e f h i  girl1
+x  bomb2
+m n  male
+
+hint
+source: the user's five screenshots, read enlarged (every 2 full-width: notes/hint-study/digit_width.py, 7 of 7; line 5's ↓ first misread as a 1); the board: 22x8 inside the walls, the grid at pixel (0, 0), the background (the PRIVATE GARDEN lettering) outside, read off each cell by script: ice, dark riveted plates pits, the red-lettered GO tiles N7 and S7 fixed jump pads (pg3-155's look); four Kurumis B8-E8 over four Mikans B7-E7, singles each in her own frame, the pits A8, A7 beside them; the bomb U7 showing 2; the boys T1 and V1 down in the pit room T1-V3 (the user's words), reached by the ice V7-V4; every movable on ice (the user's words)
+ja:
+蜜柑と胡桃を交互に２の爆弾のところに詰めよう。
+胡桃が最後に残ったら→↓でストッパーにする。
+左側の蜜柑から全部←へ。
+爆弾も←、→とやればジャンプ台の上で爆発するでしょ？
+蜜柑は↓、胡桃を→↓で穴に落とす。
+次に下に動かした蜜柑を↑→↓で胡桃の上に乗ったら左に落とす。
+落ちた蜜柑は次の蜜柑で横２にする。
+ここから２×２を作ろう。
+↓
+胡桃は縦２から２×２を作ってね。
+▲コレって重要。
+en:
+Pack Mikans and Kurumis in turn into the place of the bomb 2.
+When a Kurumi is the last one left, make her a stopper with → ↓.
+Starting with the Mikan on the left, all of them ←.
+Do the bomb ←, → too, and it explodes on the jump pad, see?
+Mikan ↓; drop a Kurumi into the hole with → ↓.
+Next, take the Mikan you moved down ↑ → ↓; once she is on top of the Kurumi, drop her to the left.
+Make the fallen Mikan a horizontal two with the next Mikan.
+From here, make a 2×2.
+↓
+Make the Kurumis' 2×2 from vertical twos.
+▲ This is important.
