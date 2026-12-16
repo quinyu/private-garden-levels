@@ -1,0 +1,35 @@
+ground
+  ###################  
+###OOOOOOOOOOOOOOOOO###
+#______OOOO.OOOO______#
+#______OOOO.OOOO______#
+#_#OOOOOOOOOOOOOOOOO#_#
+#OOO###############OOO#
+#OOO#             #_OO#
+#####             #####
+
+pieces
+.......................
+.......................
+..a.b.............e.f..
+.x.c...............g.h.
+.......................
+.......................
+...m...................
+.......................
+
+legend
+a b c  trampoline
+x  bomb5
+e f g h  girl7
+m  male
+
+hint
+source: the user's two screenshots, read enlarged (the ２, ３ and ５ full-width: notes/hint-study/digit_width.py for the ２, the others by their advance, 12-14 px); the board: 21x6 inside the walls, the grid at pixel (0, 0) (kind_check.py, by the girls' frames; 0 problems), the ground drawn 8 px down-right of the walls, read off each cell by script: dark riveted plates pits, ice, a 1x2 beige patch K5-K4 in the middle of the pits, both plain floor (the user's words; K5 the same tile as pg3-152's floor, K4 a warmer one); the bottom middle outside the board; the three blue-striped white GO tiles B5, D5, C4 standing boxes, the bomb A4 showing 5; four Sayas R5, T5, S4, U4; the ground under the pieces the user's words: the boy C1 down in a pit, every other movable on ice
+ja:
+まず、ジャンプ台の２個は上段から→へ。
+３個目のジャンプ台は、
+ちゃんと５マスごとになるところに穴を開けてセットする。
+en:
+First, the two jump pads go from the upper row, →.
+The third jump pad: open a hole exactly where the pads come out every 5 cells, and set it in there.
