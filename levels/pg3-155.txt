@@ -1,0 +1,59 @@
+ground
+#####                 
+#___#                 
+#___#                 
+#___#                 
+##O###################
+#6O6OOO^____OOOO^____#
+#6O6OOO^6666OOOO^____#
+#6O6OOO^____OOOO^____#
+#6O6OOO^____OOOO^____#
+#6O6OOO^6666OOOO^____#
+#666OOO^____OOOO^____#
+##O###################
+##_##                 
+#___#                 
+#___#                 
+#####                 
+
+pieces
+......................
+.a.b..................
+..c...................
+.d.e..................
+..p...................
+..r...............ijg.
+......................
+..s...................
+..q...................
+..t...................
+..................klh.
+..u...................
+......................
+......................
+..m...................
+......................
+
+legend
+a b c d e  girl5
+g h  gay
+i j k l  iceball
+p q u  lesbian
+r s t  gay
+m  male
+
+hint
+source: the user's three screenshots, read enlarged (the ２ and ３ full-width: notes/hint-study/digit_width.py and the ３'s advance, 11 px); the board: 22x16 with the background outside, 352 cells (garden-big), the grid at pixel (1, 0) (kind_check.py, by the girls' frames: 5 of 5 agree, 0 problems), the ground drawn 8 px down-right, read off each empty cell by script (334 cells, 1 flagged: x=5 y=3, the background in the bottom room's wall shadow, outside): the Karin room A12-C14 (Karins A14, C14, B13, A12, C12; ice B14, A13, C13, B12), file B down to the boy's room A1-C2 (the boy B1) through the sunk lesbian tiles B11 and B4; the big room ranks 5-10: crushed ice A5-A10, C5-C10, B5, file B pits holding sunk gay tiles B10, B8, B6 and a sunk lesbian tile B7 (B9 an empty pit), pits D-F, fixed jump pads (red GO boxes in pits) G5-G10, ice H-K with crushed ice on ranks 9 and 6, pits L-O, pads P5-P10, the ice room Q-T with ice balls R10, S10, R5, S5 and gay tiles T10, T5; every movable on ice (the user's words)
+ja:
+右側壁沿いに上から、
+氷玉、兄貴、氷玉、兄貴、氷玉、ひとマス空ける。
+右から３列目一番上に氷玉の配置にしてから左に飛ばす。
+但し、上から２番目の兄貴を一番最後にし、
+一番上の氷玉は花梨の所に一旦入れておく。
+あとは見えたかな？
+en:
+Along the right wall, from the top: ice ball, gay tile (兄貴), ice ball, gay tile, ice ball, then leave one cell empty.
+Once that arrangement is made, with an ice ball at the top of the third column from the right, send them flying to the left.
+However, make the second gay tile from the top the very last;
+the topmost ice ball is first put into the Karins' place for a while.
+Can you see the rest now?
