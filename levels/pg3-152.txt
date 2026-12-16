@@ -1,0 +1,55 @@
+ground
+#########
+#_O.O.O_#
+#O.OOO.O#
+#.O.O.O.#
+#OOO.OOO#
+#.O.O.O.#
+#O.OOO.O#
+#_O.O.O_#
+#########
+
+pieces
+.........
+.a.....b.
+....j....
+...e.f...
+..i.m.l..
+...g.h...
+....k....
+.c.....d.
+.........
+
+fallen
+.........
+.........
+....q....
+.........
+..p...s..
+.........
+....r....
+.........
+.........
+
+legend
+a b c d  girl4
+m  male
+e f g h  iceball
+i j k l  iceball
+p q  lesbian
+r s  gay
+
+hint
+source: the user's three screenshots, read enlarged (the ２s full-width: notes/hint-study/digit_width.py); the board: 7x7 inside the walls, the grid at pixel (0, 1) (kind_check.py, by the girls' frames; 0 problems; the sunk tiles covered, their edges pink under B4 and D6, blue under D2 and F4), a checkerboard round the boy D4: beige floor and dark riveted plates (pits, as on pg3-066's board), the ground drawn 8 px down-right of the walls, read off each cell by script (0 cells flagged: every empty cell one of two colours, 12 floor, 24 pits); four Momos in the corners; the ground under the pieces the user's words: the Momos A7, G7, A1, G1 on ice, the boy D4 and the ice balls C3, E3, C5, E5 on floor, the ice balls B4 and D6 on lesbian tiles sunk in pits, D2 and F4 on gay tiles sunk in pits
+ja:
+消す場所は、男の子を左側の穴に落として、女の子を運んでくる。
+まず、右側の上の桃と下の桃で縦２を作る。
+一手目は一番右側の玉を→。
+次に動かすのは男の子の右上か右下の氷玉・・・。
+縦２の桃を上手に移動させよう。
+en:
+Where to clear: drop the boy into the pit on the left, and bring the girls to him.
+First, make a vertical two from the upper Momo and the lower Momo on the right side.
+The first move: the rightmost ball →.
+The next thing to move is the ice ball up-right or down-right of the boy...
+Move the vertical-two Momos skilfully.
