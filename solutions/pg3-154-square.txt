@@ -1,0 +1,14 @@
+# level pg3-154, board 650528c0914dfd88
+# 12 moves, the fewest ending in two squares (the hint's 2×2 Natsumis and 2×2 Lemons; the square alternates after pg3-120), proven: a scratch build that refuses clearing the last girl until two 2×2s of one colour have been cleared, other clears allowed (notes/hint-study/at-least-squares.patch, GARDEN_SQUARES=2, --no-mirror), the default search, --relocate, --carry and --carry --relocate in both modes the same 12, each proven (the default search 7,296,845 positions, 31 s), and a 40-million --improve round in it nothing shorter (6,893,234 positions, 28 s); C and Python alike, checked rules only (notes/hint-study/square_check.py); one move more than pg3-154-solver.txt (11), an alternative to it. The hint's ending: a frozen Natsumi square A4-B5 and a frozen Lemon square C3-D4, the boy ← against a lesbian tile and ↑ between them, both cleared at once; its opening in part: a Natsumi ↓ into a horizontal two (C4 onto C3, a pair B3-C3, later ←), but the freezing comes from the upper-left lesbian tile A6, a Natsumi ↑ against it, not the upper Lemon; the lesbian tile C6 ← onto B6, frozen beside A6; the lower lesbian tile B1 moved ← to A1 just before the boy, so he stops on B1, not C1
++ 3 4 D
+S 2 5 D
+S 1 4 R
++ 1 2 U
+L 3 6 L
++ 4 5 L
++ 2 3 L
++ 1 3 U
+S 3 2 U
+L 2 1 L
+M 4 1 L
+M 2 1 U
