@@ -1,0 +1,22 @@
+# level pg3-150, board bbf3ca8e3701b2b9
+# 20 moves, proven shortest by the default search's rounds (3,675,294 positions, 8 s; first 21 after 348,422); --relocate, --relax, --carry and --carry --relocate in both modes, GARDEN_GUIDE=natural --relocate and --boxes-as-cars with both the same moves, each proven; --plan another 20, the same moves in another order (the lesbian tile J1 first), proven; GARDEN_WAY doesn't apply; checked rules only (survey_unchecked.py: 0 marks, after the user's test: a lesbian tile moved onto a pad under a wall stays on it; --play marks none, C and Python alike); 14x6, four girl squares sunk in a pinwheel round the pit C3 (Saya B4-C5, Mikan D3-E4, Biwa A2-B3, Momo C1-D2), a plus of plain ice round the pit H3, crushed ice, the pad M2; the hint's way: the box carried to the lower floor (G1, H1) and up into the pit H3 in the middle of the ice as the pad, both lesbian tiles the boy's floor to it (J1 up into the pit J3, the other into J2 beside it), the boy thrown left from H3 into C3 among all four squares; but the boy's stopper on the ice H2 is a lesbian tile on G2 (the box G1 below it its own stopper), not the box itself
+~ 14 5 L
+~ 7 5 L
+~ 6 5 D
+~ 6 1 R
+L 10 6 L
+L 9 6 L
+L 8 6 L
+L 7 6 D
+L 7 5 D
+L 10 1 U
+M 14 2 L
+M 8 2 D
+M 8 1 R
+M 9 1 R
+L 7 2 R
+~ 7 1 R
+~ 8 1 U
+M 10 1 U
+M 10 2 U
+M 10 3 L
