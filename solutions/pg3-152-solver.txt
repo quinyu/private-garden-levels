@@ -1,0 +1,27 @@
+# level pg3-152, board c82cb5ba9e43136c
+# 25 moves, not proven (refines and a 40-million --improve round still to end): --refine from --relocate's 29 (its first 30 tidied), the 25 after 3,707,729 positions; the default search 26 (12,273,010 positions), --carry 38, dynamic --carry --relocate 38, GARDEN_WAY=1 44; --plan, dynamic --carry, --carry --relocate, GARDEN_WAY=1 --relocate nothing; no --relax (one colour), no box or pad searches (none on the board); checked rules only (survey_unchecked.py: nothing on the board touches one; --play 0 marks); C and Python alike; ice balls fill the pits round both lower corners and D7, D5, B7; the boy over the sunk lesbian D6 to the top and into the pit F7; a lying Momo pair from the bottom corners up column E-F; the ending a Momo square E6-F7 on the boy fallen in F7; not the hint's route (its first move the ball F4 →, here F4 ↓)
+I 5 3 R
+I 6 4 D
+I 4 2 D
+I 3 3 L
+I 2 4 D
+J 1 1 R
+J 3 1 R
+I 4 6 U
+I 5 5 L
+M 4 4 U
+M 4 6 U
+M 4 7 R
+M 5 7 R
+J 7 1 L
+J 5 1 U
+J 5 2 U
+J 5 3 U
+J 5 4 U
+I 3 5 R
+I 4 5 U
+I 4 7 L
+J 1 7 R
+J 3 7 R
+J 5 5 U
+J 7 7 L
