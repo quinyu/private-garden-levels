@@ -1,0 +1,92 @@
+ground
+        ###     
+        #6##    
+        #__#    
+        #6_#### 
+        #_____##
+        #6##___#
+        #_# ##_#
+        #6#  #_#
+  ##### #_#  ## 
+ #_____##6#     
+#_______#_#     
+#________6#     
+#___O_____#     
+#________#      
+ #______#       
+  ######        
+
+pieces
+................
+.........a......
+..........b.....
+..........c.....
+..........defg..
+............hij.
+..............k.
+..............l.
+................
+................
+...m.n..........
+................
+................
+........o.......
+..pqr...........
+................
+
+legend
+b e g k  girl1
+d f i j  girl3
+a c h l  girl7
+m n  iceball
+p  bomb12
+q  bomb13
+r  bomb14
+o  male
+
+hint
+source: the user's seven hint screenshots (two messages; the user's "there is more to it"), read line by line, enlarged (my first reading had していれば for してれば on the sixth screen's second line, corrected; every ２ full-width: notes/hint-study/digit_width.py; the ３s and ＰＧ full-width by their 9-10 px of ink; the parentheses narrow, written half-width); the board: the user's screenshot, a musical note, 16x16 with the outer walls (files A-O, ranks 1-14), the grid at pixel (0, 0), read off each cell by script: mossy walls (four shades), ice, crushed ice (the blue crystal shards) on the stem I14, I12, I10, I8, I6, I4 (ice between, I13 to I3), the pit D3 (the hole in the centre of the note's head); the girls' frames read by script, each its own frame (all singles; M10-N10 two frames): the Sayas (blue) I14, J12, L10, N8, the Mikans (orange) J13, K11, M11, N9, the Kurumis (green) J11, L11, M10, N10; the ice balls (deep blue) C5, E5; the bombs 12, 13, 14 on B1, C1, D1; the boy H2; the topmost girl I14 on crushed ice, every other movable on ice (the user's words)
+ja:
+るんるんらんらんＰＧ３は　たっのしいなぁ～っと。
+口を開けたおんぷがちょっとお間抜け。
+女の子は全員縦２にして縦の直線の通路に一列に並べてから運ぼう。
+クリアポイントは、中心の穴のまわり。
+一人分だけ穴をあけ、２×２を３つ立体に組合わせる。
+女の子の出し方は慎重にねん。
+最初は、蜜柑、胡桃、さやの順で縦２になるよ。
+↓
+↓
+上の蜜柑を←。
+さやを↑。
+胡桃を↑。
+蜜柑を←。
+上の蜜柑を↓。(合体！)
+胡桃の上のさやを←。(合体！)
+中央の胡桃を←。(合体！)
+あとは狭いところで縦２にくっつかないようにしてれば
+すべて縦２の出来あがり。
+中央の部分は
+縦２の女の子と氷玉をストッパーに
+今あいている穴の周りに３つ穴をあけま～す。
+en:
+La-la-la, la-la, PG3 is such fu~n.
+The musical note with its mouth open looks a bit silly.
+Make every girl part of a vertical two, line them up in single file in the straight vertical passage, then carry them.
+The clear point is around the hole in the centre.
+Open a hole just one person's worth (one cell), and combine three 2×2s in three dimensions.
+Take care how you bring the girls out, 'kay.
+First, they become vertical twos in the order Mikan, Kurumi, Saya.
+↓
+↓
+The upper Mikan ←.
+The Saya ↑.
+The Kurumi ↑.
+The Mikan ←.
+The upper Mikan ↓. (They merge!)
+The Saya above the Kurumi ←. (They merge!)
+The Kurumi in the middle ←. (They merge!)
+After that, as long as you keep them from sticking to the vertical twos in the narrow places,
+they all end up as vertical twos.
+As for the central part:
+with the vertical-two girls and the ice balls as stoppers,
+we open three more holes around the hole that is open now~.
