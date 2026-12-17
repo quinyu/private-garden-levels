@@ -1,0 +1,71 @@
+ground
+    ###   ###    
+  ##___# #666##  
+ #______#666666# 
+#_______#6666666#
+#_______66666666#
+#_______66666666#
+ #______6666666# 
+ #______6666666# 
+  #_____666666#  
+   #____66666#   
+    #___6666#    
+     #__666#     
+      #_66#      
+       #6#       
+        #        
+
+pieces
+.................
+...........f.....
+...........f.....
+....b.c......a...
+.................
+.................
+.....d......g....
+.................
+.................
+.....e......h....
+.................
+.................
+.................
+.................
+.................
+
+legend
+a  male
+b c d e  girl1
+f g h  girl4
+
+hint
+source: the user's four hint screenshots (one message), read line by line, enlarged (my first reading, unenlarged, had the emoticon as (^_^)/~ and 。 ending the second screen's last line; corrected: (^-^)/″, ．); the third screen's empty line between its two lines left out; the fourth screen opens with a line of 42 half-width hyphens running to the screenshot's edge, and the user's words: an extra line of hyphens follows the last line, copied here as the last line; the board: the user's screenshot, 17x15, the grid at pixel (0, 0) by the girls' frames, the ground not offset, read off each cell's colour by script: a heart walled by raised mauve blocks, its left half plain ice (pale), its right half crushed ice (the blue crystal ice), the seam on file I below the notch; the pieces: Mikan singles D11, F11, E8, E5 on ice, an upright Momo pair K13-K12, the boy M11 and Momo singles L8, L5 on crushed ice (the user's words: the four movables on the left on ice, the four on the right on crushed ice)
+ja:
+消す場所はハートの左側の一番上に２×２と、
+その右下側に２×２を作る。
+
+右下の桃を←。蜜柑に当たるでしょ？当たった蜜柑は↑で縦2。
+桃を→↓←。縦2蜜柑に当たるでしょ？
+桃を縦2にして↓。縦2蜜柑は一番上まで移動して２×２．
+
+次に男の子を→↓←。
+あとは桃を２×２にしてね。
+
+------------------------------------------
+これでパズルは全部おしまいで〜す！
+遊んでくれてどぉ〜もありがとぉ〜っ(^-^)/″
+------------------------------------------
+en:
+Where to clear: make a 2×2 at the very top of the heart's left side,
+and a 2×2 down and to the right of it.
+
+The bottom-right Momo ←. She runs into a Mikan, right? That Mikan ↑: a vertical two.
+The Momo → ↓ ←. She runs into the vertical-two Mikans, right?
+Make the Momos a vertical two and ↓. Move the vertical-two Mikans all the way to the top: a 2×2.
+
+Next, the boy → ↓ ←.
+All that's left is to make the Momos a 2×2.
+
+------------------------------------------
+And with this, the puzzles are all over!
+Thank you sooo much for playing (^-^)/″
+------------------------------------------
