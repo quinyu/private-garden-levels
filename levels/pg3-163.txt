@@ -1,0 +1,69 @@
+ground
+  ###        ###  
+ #OOO#      #OOO# 
+ #OOO# #### #OOO# 
+  #OOO#OOOO#OOO#  
+ #OOOOOOOOOOOOOO# 
+#OOOO.OOOOO.OOOOO#
+#OOOOOO.#.OOOOOOO#
+#OOOOO__6__OOOOOO#
+#OOO____5____OOOO#
+#OOO____5____OOOO#
+#OOO_6__5__6_OOOO#
+ #OO__66_66__OOO# 
+  #OO_______OOO#  
+   ############   
+
+pieces
+..................
+..................
+..................
+..................
+..................
+.....a.....b......
+.......c.d........
+..ee....f....gg...
+..ee...h.i...gg...
+....j..k.l..m.....
+.....no...pq......
+..................
+..................
+..................
+
+legend
+a b  ball
+c d  male
+e g  girl4
+f h i  car
+j k l m n o p q  girl1
+
+hint
+source: the user's five hint screenshots (one message, the user's "Well, there is this much"), read line by line, enlarged (my first reading had 言うのは誰 for 言うのはっ on the first screen's second line, 桃の上下に for 桃の上に on the second screen's third line, 蜜柑の上に for 蜜柑を上に on the third screen's second line and にしてね for にして on its third, corrected; the digits' widths not checked, the user's words with pg3-162's hint; くまちゃん, Kuma-chan, the bear's face the board makes, its eyes the two balls); the board: the user's screenshot, 18x14 with the outer walls (files A-P, ranks 1-12), the grid at pixel (0, 0), the ground drawn 8 px down-right, read off each cell by script: a bear's head of blue stone walls (the ears B11-D12 and M11-O12; the cells outside its outline written as spaces), pits (the dark grey stone) everywhere inside but the floor under the balls and the boys and the ice in the middle (ranks 1-6), cracked ice (the cyan hexagons) H5, H4, H3, crushed ice (the blue crystal shards) F2, G2, I2, J2; the green block H7 between the boys a wall (the user's words); the pieces: the balls E8, K8 and the boys G7, I7 on floor, the cars (glass-domed robots, as pg2-024's) H6 on crushed ice and G5, I5 on ice, the Mikans (orange frames, singles) D4, G4, I4, L4 on ice, E3 and K3 on crushed ice, F3 and J3 on ice (the user's words for every movable's ground), the Momo squares (pink hair, one picture over 2x2) sunk in the pits B5-C6 and M5-N6 (the user's words)
+ja:
+くまちゃんで～～～す。
+誰っ？変な顔なんて言うのはっ。
+いいんだも～ん。
+消すポイントは左側は桃の右で右側は桃の左。
+4消しが、よっつ！見ごたえ充分ね！
+ってことは桃の上に蜜柑を持ってくるのね。
+最初にくまちゃんの目をそれぞれ下に下ろして
+蜜柑を上に滑らせて脇に落としてね。
+あ、運ぶ時は蜜柑はみんな縦2にして。
+左からやるといいんだけど、最初のロボットは→↓←ね。
+左右対称に同じやり方すると失敗するわよ。ロボットは1個ダミーだから。
+上手にやると下に綺麗に穴が開いて再度くまちゃん登場！
+ん～やっぱ変な顔かなぁ・・・。
+en:
+It's Kuma-chan~~~!
+Who?! Who's the one calling it a weird face?!
+I don't care~.
+The places to clear: on the left side, to the right of the Momo; on the right side, to the left of the Momo.
+Four 4-clears! Well worth watching!
+Which means you bring Mikans onto the Momos.
+First, bring each of Kuma-chan's eyes down,
+slide the Mikans up and drop them off at the side.
+Oh, and when you carry them, make all the Mikans vertical twos.
+It's best done from the left, but the first robot goes → ↓ ←.
+If you do it the same way, left-right symmetrically, you'll fail, because one robot is a dummy.
+Do it well and holes open neatly below, and Kuma-chan appears again!
+Hmm~ maybe it is a weird face after all...
