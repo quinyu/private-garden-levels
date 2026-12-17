@@ -1,0 +1,21 @@
+# level pg3-163, board 7faad15de40d24d5
+# 19 moves by --refine from the default search's 24 (10,481,483 positions, 151 s): 20 within its 15 minutes, at its cap while still finding shorter ones (--refine from GARDEN_WAY=1 --relocate's 26 the same 20), tidied to 19 (one move cut: the Mikan G4 waits until the car H6 is down, then ↓ G3, → G3-H3, ↓ G2-H2); --refine from the 19 nothing shorter (a whole pass, 67,572,098 positions, 631 s); not proven (a 40-million --improve round from the 19 nothing shorter); --relocate, --relax, --carry, --carry --relocate and the dynamic --carry both ways 24 (two move sets, the same ending), GARDEN_WAY=1 25 (refined to 24, another ending; --refine from that 24, 15 minutes, crossed to the best's ending, 20 at its cap, tidied to the same 19), GARDEN_WAY=1 --relocate 26 (refined to the same 20); --plan nothing (20,300,013 positions); checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); 18x14 (files A-P, ranks 1-12), Kuma-chan's face: ice in files D-L, ranks 1-6, with crushed ice H6, E3, K3, F2, G2, I2, J2 and cracked ice H5-H3, the floor E8, K8 (the balls) and G7, I7 (the boys) either side of the wall H7, pits elsewhere; the cars H6 (crushed ice), G5, I5, the Mikans D4, G4, I4, L4, E3, K3 (crushed ice), F3, J3, all singles, Momo squares sunk in B5-C6 and M5-N6; the route: the Mikan pairs D3-E3 and K3-L3 ← and → into the pits B3-C3 and M3-N3; the car H6 ↓ to H1 (H6 breaks, H5-H3 wear), the stopper on rank 2; the pair F3-G3 → onto G3-H3 and ↓ onto G2-H2 (H3 breaks), the car G5 ↓ to G3 against it, the pair ← into the pits B2-C2 under the fallen pair: a Mikan square B2-C3; the boy G7 ↓ to G4 against the car G3 and ← into the pit C4 between the Mikan square and the Momo square B5-C6: both gone with him; the same on the right (the pair I3-J3 ← H3-I3, ↓ H2-I2, the car I5 ↓ I3, the pair → into M2-N2: a square M2-N3; the boy I7 ↓ to I4 against the car I3, → into M4); the hint's four 4-clears (two squares at each boy's clear), not its route: the clears below the Momo squares (C4, M4), between each and a Mikan square fallen under it, where the hint has them right of the left Momo and left of the right one with the Mikans brought onto the Momos; the Mikans carried as lying pairs, not vertical twos; the first car only ↓, not → ↓ ←; the balls E8, K8 never move
+F 4 4 D
+F 4 3 L
+F 9 4 D
+F 12 4 D
+F 11 3 R
+C 8 6 D
+F 7 4 D
+F 6 3 R
+F 7 3 D
+C 7 5 D
+F 7 2 L
+M 7 7 D
+M 7 4 L
+F 9 3 L
+F 8 3 D
+C 9 5 D
+F 8 2 R
+M 9 7 D
+M 9 4 R
