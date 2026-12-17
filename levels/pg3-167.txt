@@ -1,0 +1,60 @@
+ground
+#################
+#OOOO________OOO#
+#OO.__.______OOO#
+#OO__.OOOOOOOOOO#
+#O__.OOOOOOOOOOO#
+#O__OOO______OOO#
+#O__OO._.__._.OO#
+#O__OO_.OOOO.__O#
+#O__OO._.OOOO__O#
+#O__OOO.__.OO_.O#
+#O__.OOOOOOOO__O#
+#OO__.OOOOOO.__O#
+#OO.__.______.OO#
+#OOOO________OOO#
+#OOOOOOOOOOOOOOO#
+#################
+
+pieces
+.................
+............a....
+............b....
+.................
+.................
+.................
+.................
+..cc.............
+.........dd......
+...........e.....
+.................
+.................
+.................
+.................
+.................
+.................
+
+legend
+a  male
+b  bomb20
+c d  girl6
+e  girl7
+
+hint
+source: the user's three hint screenshots (one message), read line by line, enlarged (my first reading, unenlarged, had 1 for the ↑ ending the second screen's first line and ↓ for the boy's ← on its second line; corrected); 消える's subject unsaid; the board: the user's screenshot, 17x16, the grid at pixel (0, 0), the ground drawn 8 px down-right, read off each cell by script against earlier boards' ground: a G of ice and floor (beige) in a field of pits (the dark crossed plates); the pieces: the boy L14 and the bomb L13 (showing 20) on ice, a Lemon pair B8-C8 standing on ice (the user's words: every movable on ice), a Lemon pair sunk in I7-J7 and Saya sunk in K6 (drawn at the ground's offset)
+ja:
+さやの左側の床を爆弾で穴を開け、そこに男の子を落とした時に
+消えるようにする。
+檸檬をストッパーにして爆弾を←へ…床の左の氷のところで↑。
+その爆弾をストッパーに男の子を←。
+檸檬を逃がしつつ、男の子を埋まっている檸檬の左側へ運ぶ。
+爆弾も運んで、男の子の左側の床まで来たら男の子を左下の床に移動。
+爆弾を爆破させるのですが、檸檬をストッパーにして数を調整してね。
+en:
+Blow a hole with the bomb in the floor to the left of Saya, so that, when you drop the boy into it,
+(they) disappear.
+With the Lemon as the stopper, the bomb ←… and at the ice left of the floor, ↑.
+With that bomb as the stopper, the boy ←.
+Letting the Lemon get away, carry the boy to the left of the buried Lemon.
+Carry the bomb along too; once it reaches the floor to the boy's left, move the boy to the floor at the lower left.
+You set the bomb off, but adjust its count with the Lemon as the stopper.
