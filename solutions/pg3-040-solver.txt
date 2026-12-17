@@ -1,5 +1,6 @@
 # level pg3-040, board 4b37a698887420f1
 # 13 moves by the default search --from the hint's five opening moves (both lower boys up, the merman down, the lower-left boy right, the upper-right boy left), tidied and regrouped; every search from the start 13 too (seven searches, two other move sets; --plan nothing); not proven (--refine, a 40-million --improve round and A* 30 million nothing shorter); checked rules only; the girls never move: each boy glides out along an arm's lane and clears both pairs at its end, the merman (a car) down to G1 out of the lanes, then back up to G6 and left to E6 as the stopper: the last boy left from F8 to E8 and down onto E7 against it, then out along rank 7
+# Proven shortest the night after pg3-092: A* with the males' and girls' moves added up, 2,380,324 positions (README "The males' and girls' moves added up"); this line added after the SAT prover's stage 1, which found the header above out of date.
 M 8 6 U
 C 7 7 D
 M 6 6 U

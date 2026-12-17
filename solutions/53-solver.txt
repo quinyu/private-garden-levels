@@ -5,6 +5,7 @@
 # male, merging with the waiting one into a square that reacts with him. Tanned with the male at (1,4)
 # first, then girl1 with the male at (10,7).
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# Proven shortest the night after pg3-092: A* with the males' and girls' moves added up, 19,691,251 positions; again since the Fills test's fix in pg3-127's session by a 60-million --improve round, 32,167,687 positions (README rows); this line added after the SAT prover's stage 1, which found the header above out of date.
 F 8 5 R
 M 1 4 U
 N 6 1 U
