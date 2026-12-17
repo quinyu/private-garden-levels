@@ -1,0 +1,68 @@
+ground
+         ###       
+         #_#       
+######   #_#       
+#__OO#   #_#       
+###OO#####_########
+  #_______________#
+  ########_########
+         #_#       
+         #_#       
+         #_#       
+         ###       
+
+pieces
+...................
+...................
+..........a........
+.b........c........
+..........d........
+.......efg.hij.....
+..........k........
+..........l........
+..........m........
+...................
+...................
+
+legend
+b      male
+a g j k  girl3
+d e h m  girl5
+c f i l  gay
+
+hint
+source: the user's six hint screenshots (two messages), read line by line, enlarged (my first reading, unenlarged, had ↓ for the upper Kurumi's ↑ on the second screen's second line and 左の花梨を↑ for 兄貴を↑ at the start of the third screen, and missed the ↓ ending the fourth screen's second line; corrected); the ↓ alone ending the fourth screen and the ↓ starting the fifth written as two lines, as the screenshots show them; the board: the user's screenshot, 19x11, the grid at pixel (1, 0), read off each cell by script against earlier boards' ground: a cross of one-wide ice, the column J1-J9 and the row C5-Q5, the room A7-B7 (ice) with the hole C6-D7 (pits, the dark crossed plates); the pieces: the boy A7, the Kurumis J8, I5, M5, J4, the Karins J6, G5, K5, J2, the gay tiles J7, H5, L5, J3, all singles, standing, all on ice (the user's words)
+ja:
+左右の3個ずつを左右の端に詰める。
+上側の花梨を↓←、兄貴↓、胡桃↓。
+兄貴を←、右側の3つを←。
+左の花梨を↑で穴に落として横列を左に1マスずらす。
+下側の3つを↑、上側の胡桃を↑。
+右側の胡桃2個を右に詰めて横2にする。
+兄貴を↑、横2胡桃を←、兄貴を↓、横2胡桃を→。
+下側の花梨を↑。
+これで後は、上手く穴に落としていこう。
+がぁ～ん！ここまでぇ～！？
+とお嘆きのアナタに↓
+↓
+↓
+兄貴のストッパーに胡桃の横2。
+胡桃のストッパーにその兄貴。で出たでしょ？
+そのあと左に詰めてくけど、兄貴が邪魔になるので気をつけて。
+en:
+Pack the three pieces on each side, left and right, against the left and right ends.
+The upper Karin ↓←, the gay tile ↓, the Kurumi ↓.
+The gay tile ←, the three on the right ←.
+Drop the left Karin into the hole with ↑, and shift the horizontal row one cell to the left.
+The lower three ↑, the upper Kurumi ↑.
+Pack the two Kurumis on the right to the right and make them a horizontal two.
+The gay tile ↑, the horizontal-two Kurumis ←, the gay tile ↓, the horizontal-two Kurumis →.
+The lower Karin ↑.
+After this, all that's left is to drop them neatly into the hole.
+"Gaaan! Only this far?!"
+For you who lament so ↓
+↓
+↓
+The horizontal-two Kurumis as the gay tile's stopper.
+That gay tile as the Kurumis' stopper. And out it came, didn't it? (the subject unsaid)
+After that you go on packing them to the left, but mind the gay tile: it gets in the way.
