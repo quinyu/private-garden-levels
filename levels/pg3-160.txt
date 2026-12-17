@@ -1,0 +1,61 @@
+ground
+        ######   
+        #6666#   
+        #6666#   
+        #6666#   
+    #####O6OO####
+#####OOOOO6OOOO_#
+#....OOOOO6OOOO_#
+#....^OO^_______#
+#....OOOOO6OOOO_#
+#####OOOOO6OOOO_#
+    #####O6OO####
+        #6..6#   
+        #6666#   
+        #6OO6#   
+        #6666#   
+        ######   
+
+pieces
+.................
+.................
+.................
+.................
+.................
+.................
+.a.b.............
+..c.d............
+.e.f.............
+.................
+.................
+.................
+..........g......
+..........hi.....
+.................
+.................
+
+legend
+b c e g  girl4
+a f  gay
+d  ball
+h  lesbian
+i  male
+
+hint
+source: the user's three hint screenshots, read line by line, enlarged (my first reading off the small screenshots had 兄貴は1つ止めて for 兄貴を↑、 and ←して for で止めたら, corrected; every ２ full-width: notes/hint-study/digit_width.py; the １s, 4 px of ink, spaced between the two widths, written full-width like the ２s; the parentheses half-width, 8-px cells); the board: the user's screenshot, 17x16 with the outer walls (files A-O, ranks 1-14), the grid at pixel (0, 0), the ground drawn 8 px down-right, read off each cell by script: purple walls, ice (the bridge I8-O8 and file O, O10-O6), crushed ice (the blue crystal shards: the top room I12-L14, file J J11-J9 and J7-J5, the bottom room but J4-K4), pits (dark riveted plates), floor (orange, two shades: the left room A7-D9, J4-K4), the fixed GO pads E8, H8 (drawn 8 px down-right, in the pits); the Momos (pink frames) C9, B8, A7, J3, the gay tiles (bearded faces, green frames) A9, C7, the ball D8; the lesbian tile J2 and the boy K2 sunk; the boy and the lesbian tile in pits, the Momo J3 on crushed ice, the other pieces on floor (the user's words)
+ja:
+まず、桃を１つ→でジャンプさせて↑。
+もう１つ桃を→で、さっき上にあげた桃を↓で縦２を作る。
+次に桃、兄貴、玉、兄貴の順にジャンプさせる。
+最後(一番左側)の兄貴を↑、ここに縦２を止めるので、全部←。
+縦２を兄貴のところで止めたら、桃を下側の桃のところへ。
+その後、壊れてしまった通路に兄貴と玉を落として縦２の桃を下ろすけど
+もう大丈夫だよねっ。
+en:
+First, send one Momo → so that she jumps, then ↑.
+Send another Momo →, and bring the Momo you sent up earlier ↓, making a vertical two.
+Next, make a Momo, a big bro (the gay tiles), the ball and a big bro jump, in that order.
+The last big bro (the leftmost one) ↑: the vertical two will be stopped here, so everything ←.
+Once the vertical two is stopped at the big bro, the Momo to where the lower Momo is.
+After that, drop the big bro and the ball into the passage that has broken, and bring the vertical two of Momos down, but
+you can manage from here, can't you?!
