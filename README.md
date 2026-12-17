@@ -1,8 +1,9 @@
 # Private Garden levels and solutions
 
 The levels of the puzzle games *Private Garden* (levels 01 to 150, and the special levels cho-muzu01 to
-cho-muzu12), *Private Garden 2* (pg2-001 to pg2-231) and *Private Garden 3* (from pg3-001), decoded from screenshots,
-each with its best known solution.
+cho-muzu12), *Private Garden 2* (pg2-001 to pg2-231, and the lessons pg2-lesson01 to pg2-lesson12) and *Private
+Garden 3* (pg3-001 to pg3-168, and the lessons pg3-lesson01 to pg3-lesson12), decoded from screenshots, each with its
+best known solution: 585 levels, every one solved.
 
 - `levels/NAME.txt`: a level.
 - `solutions/NAME-solver.txt`: its best known solution, played through in the game. Its second line says how it was
@@ -12,7 +13,32 @@ each with its best known solution.
 
 A move is one input: a whole glide or roll counts as one move.
 
+`diagrams/NAME/`: the best solution drawn step by step (see Diagrams below).
+
 `HANDBOOK.md`: the game's rules, the habits that make solving work, and the notation, for a reader learning the game.
+
+## Diagrams
+
+`diagrams/NAME/NAME-steps-1.png`, `-2.png`, ...: the level's best solution (`solutions/NAME-solver.txt`) drawn step by
+step, six pictures a sheet (three on a wide board), every position replayed by the rules. The first picture is the
+start; then one picture for each run of one piece's moves, ended by a move that changes a piece's state (a merge, a
+fall, freezing or thawing, a clear, a filled pit), showing the board after it.
+
+- Title: the steps and the piece; under it each move's arrow and the cell it ended on (chess names), then what
+  happened (merges, falls, what is gone, ground broken or filled).
+- The moving piece's start is boxed in red; each move is a red arrow numbered with its step. A single going through a
+  warp: an arrow into the entry warp, a dotted jump to the other warp, an arrow out of it. The pieces the run's last
+  move cleared are outlined dashed where they stood.
+- Girls: tiles in their colour (Mikan orange, Biwa cyan, Kurumi green, Momo pink, Karin pale yellow, Lemon white,
+  Saya blue, Natsumi red; in Private Garden 1 brown-haired, blonde, dark-haired, pink-haired and tanned are drawn as
+  Mikan, Biwa, Kurumi, Momo and Karin), numbered within their colour in reading order at the start (the legend under
+  the first title says where each started); a pair's blocks joined by a bar. A fallen piece is drawn darker, a piece
+  standing on one inset over it, a frozen girl with a pale blue rim.
+- Other pieces: ♂ a boy (male), ⚣ a gay tile, ⚢ a lesbian tile, `car` a car, `GO` a box (a standing trampoline), grey
+  and cyan discs balls and ice balls, black discs bombs showing their count.
+- Ground: green wall, light grey outside, tan floor, pale blue ice, dark grey pit, damaged floor and ice in deeper
+  shades marked with their stage (`1` to `6`), purple `@` a warp, yellow `^` a trampoline; `filled` marks a pit
+  filled since the start.
 
 ## Level files
 
