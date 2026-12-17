@@ -1,0 +1,85 @@
+ground
+##############
+#____________#
+#_#__#_O#__#_#
+#_#__#O_#__#_#
+#_####_O####_#
+#____________#
+#__O_#__#__O_#
+#_O__#__#_O__#
+#__O_####__O_#
+#____________#
+#_#__#_O#__#_#
+#_#__#O_#__#_#
+#_####_O####_#
+#5_5_5_5_5_5_#
+#_5_5_5_5_5_5#
+##############
+
+pieces
+..............
+..............
+...a...b.c....
+...de.f..gh...
+.......i......
+..............
+...j..k....l..
+..m...no..p...
+...q.......r..
+..............
+...st..u.vw...
+...xy.z..AB...
+.......C......
+..............
+............D.
+..............
+
+legend
+d k y A  girl3
+a g v x  girl5
+c n s B  girl8
+e h o t  gay
+b f i j l m p q r u z C  lesbian
+w  car
+D  male
+
+hint
+source: the user's six hint screenshots (two messages; the user's "We are not done yet with it"), read line by line, enlarged (my first reading had 右真中は for 右真中で on the first screen's first line and ストッパーに、 for ストッパーにし、 on the second screen's second line, corrected; 半漁人 as written, for the usual 半魚人; the fifth screen's third line a lone 。; the digits' widths not checked, the user's words with this hint; the parentheses narrow, written half-width); the board: the user's screenshot, 14x16 with the outer walls (files A-L, ranks 1-14), the grid at pixel (-1, 0) (kind_check: (0, 0)), the ground drawn 8 px down-right, read off each cell by script: blue stone walls (two shades in a checker), ice, five rooms of four cells open at the top (C13-D12, I13-J12, F9-G8, C5-D4, I5-J4), twelve lesbian tiles sunk in pits, in four zigzags of three, each the same shape (G13, F12, G11; C9, B8, C7; K9, J8, K7; G5, F4, G3), cracked ice (the cyan hexagon cracks) in a checker on ranks 2 and 1 (A2, C2, E2, G2, I2, K2; B1, D1, F1, H1, J1, L1); the girls' frames read by script, each its own frame (all singles): the Karins (pale yellow) C13, I12, I5, C4, the Natsumis (red) I13, F8, C5, J4, the Kurumis (green) C12, F9, D4, I4; gay tiles D12, J12, G8, D5; the car J5 (a grey merman, the hint's 半漁人); the boy L1 (the teal male tile) on cracked ice, every other movable on ice (the user's words: "the movables are fully on ice"; the boy's cracked ice "in the continuation of that pattern")
+ja:
+右真中で２×２が２コと横２を２つ組み合わせ、
+横２のうちの一つは穴を開けて埋める。
+穴をあける場所は右下ポケットの出口の部分(出たとこ)、横に。
+最後は男の子を左からすべらせてクリア。
+早いうちに横２(縦２でもいいかな)の女の子を埋めてストッパーにし、
+残りのアイテムでくるくる回しながら頑張ろう。
+女の子はギリギリまで１コで動かすのがコツ。
+最後までレズブロックで固まらないように組み合わす順番を考えよう。
+↓
+↓
+真ん中は兄貴を↑。それをストッパーにして全部出す。
+上部は天井(上の壁)と右の壁を利用。
+真ん中上の横通路、上の通路、右壁沿いを利用して、１コでくるくる回そう。
+右下ポケットの上のレズに半漁人や兄貴を置いて、これもまたストッパーにする
+。
+くるくるまわしてるとストッパーが多いから出来ちゃうんだな。これが。
+最後は残りの兄貴と男の子を回してストッパーにし、
+左の壁から一気にクリア～～！
+en:
+In the middle on the right, combine two 2×2s and two horizontal twos;
+one of the horizontal twos fills a hole you open.
+The place to open the hole is the mouth of the lower-right pocket (just where you come out of it), lying sideways.
+At the end, slide the boy in from the left to clear.
+Early on, bury a horizontal-two girl (a vertical two would do too, I guess) as a stopper,
+and keep at it, going round and round with the remaining items.
+The trick is to move the girls as singles until the very last moment.
+Think about the order you put them together in, so they don't get frozen by the lesbian blocks before the end.
+↓
+↓
+In the middle, the big bro (兄貴, the gay tile) ↑. Using it as a stopper, get everyone out.
+For the top part, use the ceiling (the top wall) and the right wall.
+Using the horizontal passage at the top middle, the top passage and the way along the right wall, go round and round one at a time.
+Put the merman (半漁人) and the big bro on the lesbian tiles above the lower-right pocket, and make them stoppers too
+.
+Go round and round like that and there are lots of stoppers, so it just works out, you see. That's the thing.
+At the end, bring the remaining big bro and the boy round as stoppers,
+and clear in one go from the left wall~~!
