@@ -20,7 +20,11 @@ A move is one input: a whole glide or roll counts as one move.
 ## Diagrams
 
 `diagrams/NAME/NAME-steps-1.png`, `-2.png`, ...: the level's best solution (`solutions/NAME-solver.txt`) drawn step by
-step, six pictures a sheet (three on a wide board), every position replayed by the rules. The first picture is the
+step, six pictures a sheet (three on a wide board), every position replayed by the rules. The square alternates
+(`solutions/NAME-square.txt`, `NAME-square-hole.txt`: routes made to clear a 2×2 square, mostly where the hint asks for
+one and the best makes none; 54 files) are drawn beside them as `diagrams/NAME/NAME-square-steps-1.png`, ... and
+`NAME-square-hole-steps-1.png`, ..., every sheet under an amber band saying it is a square alternate, how many squares
+it clears, and the best solution's file and length. The first picture is the
 start; then one picture for each run of one piece's moves, ended by a move that changes a piece's state (a merge, a
 fall, freezing or thawing, a clear, a filled pit), showing the board after it.
 
