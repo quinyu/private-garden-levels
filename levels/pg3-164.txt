@@ -1,0 +1,63 @@
+ground
+    ####### ## 
+ #####___##### 
+# ####___##### 
+ #####___##### 
+######6O6######
+#OOOO#6O6#OOOO#
+#.55552_25555.#
+#_OOOO___OOOO_#
+#_OOOO___OOOO_#
+#_OOOO___OOOO_#
+#_OOOO#_#OOOO_#
+#.__._.?._.__.#
+#OOOOO#.#OOOOO#
+#OOOOO#.#OOOOO#
+###############
+
+pieces
+...............
+......a.b......
+...............
+...............
+.......c.......
+.......d.......
+...............
+...............
+...............
+...............
+...............
+......efg......
+.......h.......
+.......i.......
+...............
+
+legend
+a b      male
+c d e g  girl2
+f        girl1
+h        lesbian
+i        trampoline
+
+hint
+source: the user's four hint screenshots (one message), read line by line, enlarged (my first reading, unenlarged, had 消すだけだよ for 消すんだよ on the second screen's second line, corrected); the board: the user's screenshot, trimmed to the house's outer walls (15x15: the old files E-Q, A-M here), the grid at pixel (1, 0), the ground drawn 8 px down-right, read off each cell by script against earlier boards' ground: ice, floor (orange) A8, M8, A3, D3, J3, M3, cracked ice (the cyan cracked) B8-E8 and I8-L8, cracked floor (the brown cracked) F8, H8, shattered ice (the blue crystal) F9, F10, H9, H10, pits (the dark metal plates); the pieces: the boys F13, H13 on ice (the user's words), Biwa singles sunk in G10 and G9 (their frames the sunk single's shade, one frame each), the Biwas F3, H3 and the Mikan G3 standing, frozen with the lesbian tile G2 (the tint), the box G1 (a standing piece, the user's words); the ground under F3, H3, G2 and G1 floor, found by the user's test in the game (notes/pg3/pg3-164/tests.md: a boy clears the Mikan, the Biwas and the lesbian tile thaw, each moved off its cell, then the box; every screenshot as the engine has it); under the Mikan G3 not known, written ?: a crater once she is cleared, so it doesn't matter (the user's words)
+ja:
+すぅい～とほぉ～むぅ～！
+枇杷が～蜜柑が～待っているぅぅ～♪
+男の子をまず中央に出してしまおう。
+そのあとは蜜柑を消すんだよ。
+すると、あっ枇杷が・・・
+ジャンプ台を利用して枇杷を上の氷床に乗せてから
+穴の中の枇杷と合体。
+残りの枇杷は逆側から上にあげて、がったぁ～い。
+そして4消し。
+en:
+Swe~et ho~me~!
+The Biwas~ and the Mikans~ are waiti~ng ♪
+First, let's get the boy out into the middle.
+After that, you clear the Mikans.
+And then, oh, the Biwas...
+Use the jump pad to put a Biwa onto the upper ice floor, then
+join her with the Biwa in the hole.
+Bring the remaining Biwa(s) up from the opposite side, and me~rge.
+And then a four-clear.
