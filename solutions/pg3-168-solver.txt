@@ -1,0 +1,13 @@
+# level pg3-168, board e514f0081c48d82f
+# 11 moves, proven shortest by the default search's rounds (4,824,444 positions); seven searches 11, each proven, the same moves in two orders (--relocate, --carry --relocate and the dynamic --carry --relocate 4,870,303; --relax 4,521,383, the Momos first); --plan nothing (10,437,124 positions); GARDEN_WAY doesn't apply; checked rules only; the hint's two 2×2s and the boy's → ↓ ← (after an ↑), not their place: a Momo square K5-L6 made on the crushed ice (L8 ↓ onto L5, the pair K13-K12 ↓ beside it), the crushed ice broken into pits along file K and L8-L7, two Mikan pairs E5-F5 and D8-E8 brought → along ranks 7 and 8 into a fallen square K7-L8, the boy M11 ↑ → ↓ ← onto L7 on it, touching both squares
+F 4 11 D
+J 12 8 D
+J 11 13 D
+F 6 11 D
+F 5 5 U
+F 5 7 R
+F 4 8 R
+M 13 11 U
+M 13 12 R
+M 14 12 D
+M 14 7 L
