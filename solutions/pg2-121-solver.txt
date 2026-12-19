@@ -1,6 +1,7 @@
 # level pg2-121, board a5a58bf49c60db3d
 # 12 moves, not proven: --plan (first 12 after 437,415 positions), exactly the hint; the default search, --relocate, --relax and --carry in both modes another 12 (pg2-121-search.txt); nothing shorter in a 40-million --improve round; A* 30 million nothing (9 moves deep). No unchecked rule (--play, C and Python the same).
-# SAT prover, stage 3 (after pg3-168): at most 11 moves (sat/prover.py levels/pg2-121.txt 11 --timeout 1800): 1 round of drops, 412,599 variables, 1,494,098 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 394 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# SAT prover, stage 3 (after pg3-168): at most 11 moves (sat/prover.py levels/pg2-121.txt 11 --timeout 1800): 1 round of drops, 412,599 variables, 1,494,098 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s. Not decided in the time; asked again (the next line).
+# SAT prover, stage 3, ask 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg2-121.txt 11 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 412,599 variables, 1,497,114 clauses (with 216 forward and 2,800 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 308 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 10 3 L
 K 1 2 R
 K 5 2 R
