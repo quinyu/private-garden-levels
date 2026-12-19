@@ -8,6 +8,7 @@
 # glide at (4,1)-(4,2). The pinks glide up until the car at (4,5) stops them at (4,3)-(4,4); that car
 # then fills (3,5). The left ash pair glides down the left ice and steps onto the car at (3,4)-(3,5); the
 # right ash pair glides back up to (5,4)-(5,5), and the male steps down into (4,5) among all three.
+# SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/89.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 557,805 variables, 2,017,013 clauses (with 1,100 forward and 4,352 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 1,342.8 s, its 14 moves resting on more drops than followed (after move 9), which in rules.py is refused by the engine (move 10: no C piece at (8,4)); then 2 rounds of drops, 700,531 variables, 2,546,616 clauses (with 1,100 forward and 4,352 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 884 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 J 2 1 U
 J 7 1 L
 C 5 5 R

@@ -4,6 +4,7 @@
 # leaves craters in the ice, where the second blonde pair falls in beside the first, making a
 # square for the left male, who drops into the pit beside it.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/23.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 510,504 variables, 1,848,697 clauses (with 560 forward and 3,840 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 588.5 s, its 17 moves resting on more drops than followed (after moves 11, 16, 17), which in rules.py is refused by the engine (move 12: no K piece at (7,5)); then 2 rounds of drops, 638,009 variables, 2,324,765 clauses (with 560 forward and 3,840 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 808 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 G 6 2 L
 G 3 2 U
 K 7 2 L

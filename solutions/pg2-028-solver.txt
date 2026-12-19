@@ -1,5 +1,6 @@
 # level pg2-028, board df905e7208670c97
 # 19 moves, not proven: the default search (first 23; 18,813,196 positions), --relocate (first 22) and --relax the same moves; nothing shorter in a 40-million --improve round; A* 30 million nothing; --plan nothing. Checked rules only (a male through the portals).
+# SAT prover, stage 3 (after pg3-168): at most 18 moves (sat/prover.py levels/pg2-028.txt 18 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 784,668 variables, 2,848,300 clauses (with 1,362 forward and 5,508 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 566 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 M 3 7 L
 M 2 7 L
 K 2 5 U

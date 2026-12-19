@@ -1,5 +1,6 @@
 # level pg3-113, board feb9ee2b3be6743f
 # 18 moves, not proven shortest: six searches the same moves (the default search, --relocate, --carry and --carry --relocate in both modes; --plan nothing); --refine from it (11,960,044 positions) and a 40-million --improve round (35,700,001 positions, its 4 GB cap) nothing shorter; tidied and regrouped
+# SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/pg3-113.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 500,652 variables, 1,825,994 clauses (with 557 forward and 2,080 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 365 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 + 1 10 R
 + 2 10 D
 + 1 8 R
