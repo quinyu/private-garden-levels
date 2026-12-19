@@ -80,5 +80,9 @@ One move a line: the piece's kind letter, one of its cells as `x y`, and a direc
 - Cells: `x` the column from the left edge, `y` the row from the bottom edge, both counted from 0 at the grid's edge.
   With the walls on the edges, `x` is the chessboard file (A = 1) and `y` the rank: `3 6` is C6.
 - Lines starting with `#` are comments. The first, `# level NAME, board HEX`, ties the file to its level's board.
+- `# SAT prover, stage N ...` lines record each run of the SAT prover on the level (a formula asking whether a
+  solution of at most T moves exists): the formula's size, the solver's answer and time, partial results too
+  ("no answer in 1,800 s"); a level proven shortest that way says so in a `# Proven shortest ... by the SAT
+  prover` line, with its checked proof's details.
 
 Example, level 06 (5 moves): `F 3 6 D` moves the girl pair on C6-D6 down one cell.
