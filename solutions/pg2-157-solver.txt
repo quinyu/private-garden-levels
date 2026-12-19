@@ -1,5 +1,6 @@
 # level pg2-157, board 94332a954a20dc22
 # 11 moves, proven shortest: every search but --plan proves 11 (the default search's rounds 1,337,727 positions, 13 s; --relax 1,031,744, 10 s); three different 11s: this one --relax's (the hint's ending: a fallen Biwa square C2-D3 with a Kurumi pair standing on it); GARDEN_WAY=1 with and without --relocate another (the Kurumi pair half on the square); the default search, --relocate and the four --carry runs a third (a fallen Biwa pair D3-E3, the Kurumi pair half on it, a Biwa pair D1-D2); --plan nothing. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg2-157.txt 10 --timeout 1800): 1 round of drops, 67,782 variables, 241,199 clauses, CaDiCaL 3.1.1 SATISFIABLE in 8.8 s, its 7 moves resting on more drops than followed (after move 7), which in rules.py does not solve the level; then 2 rounds of drops, 86,324 variables, 308,513 clauses, CaDiCaL 3.1.1 SATISFIABLE in 111.9 s, its 10 moves resting on more drops than followed (after move 10), which in rules.py does not solve the level; then 3 rounds of drops, 104,866 variables, 375,827 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 830.4 s; peak memory 150 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 2 3 R
 C 3 3 L
 G 3 4 D

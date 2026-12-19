@@ -1,5 +1,6 @@
 # level pg2-219, board f1d4abe239d8f7ed
 # 11 moves, proven shortest by the default search's rounds (822,948 positions, 7 s); all nine searches 11, each proven, the same moves in two orders (this one GARDEN_WAY=1's, a pair at a time)
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg2-219.txt 10 --timeout 1800): 1 round of drops, 571,579 variables, 2,114,158 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 544 MB. Not decided in the time (notes/sat/stage2.md).
 K 4 7 R
 K 5 8 D
 K 5 7 R

@@ -1,5 +1,6 @@
 # level pg3-047, board 0c23b5d93c4958b6
 # 18 moves, proven shortest by A* within the default search (18,770 positions; all eight searches the same moves); checked rules only; the hint's plan in an order of its own: lying pairs only, two squares one row apart cleared at once; a Kurumi pair C4-D4 made top right and moved left to A4-B4, a Biwa pair C3-D3 up to C4-D4, the Biwa pair A3-B3 right under it (a square C3-D4), the Kurumi pair A4-B4 down onto A2-B2 (a square A2-B3), the boy up into C2 between them
+# SAT prover, stage 2 (after pg3-168): at most 17 moves (sat/prover.py levels/pg3-047.txt 17 --timeout 1800): 1 round of drops, 82,720 variables, 292,490 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 206.1 s; peak memory 93 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 3 3 R
 K 4 3 U
 G 3 4 D

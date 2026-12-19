@@ -3,6 +3,7 @@
 # right, meet down in the pit channel: a car bridges the pit for the upper one, who drops in above
 # the lower one's pit; the male glides down the ice and drops in beside their pair.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/28.txt 15 --timeout 1800): 1 round of drops, 224,356 variables, 819,244 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 83.8 s; peak memory 214 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 6 1 U
 K 6 2 U
 K 6 3 L

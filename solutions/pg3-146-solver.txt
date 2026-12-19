@@ -1,5 +1,6 @@
 # level pg3-146, board 432dda2f75c44f71
 # 27 moves, proven shortest by A* within the default search (72,469 positions, under a second); all eleven searches the same moves, each proven; checked rules only (survey_unchecked.py: 100,000 positions, 0 marks; --play marks none, C and Python alike); 20x14 of fixed pads, the Saya J9 sunk, the half-mermen (cars) A14 and T1, the boy A1; every piece thrown on from pad to pad, five cells a flight, till a wall or a standing piece stops it; the hint's mechanism (the half-mermen sent round the board as stoppers, the boy thrown from D9 by E9 onto the sunk Saya J9), but its stoppers along rank 9 itself (the car A9 holding the boy on B9, the boy holding the car on C9, the car C9 holding the boy on D9) where the hint's are a pair of half-mermen C10-D10 and the one dropped to C1; the hint's route, 32, plays in the engine as written
+# SAT prover, stage 2 (after pg3-168): at most 26 moves (sat/prover.py levels/pg3-146.txt 26 --timeout 1800): 1 round of drops, 1,164,576 variables, 4,543,945 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 981 MB. Not decided in the time (notes/sat/stage2.md).
 C 1 14 R
 C 20 1 U
 C 20 14 L

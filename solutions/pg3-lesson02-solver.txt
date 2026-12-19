@@ -1,5 +1,6 @@
 # level pg3-lesson02, board 4f05fa7124ef532c
 # 5 moves, proven shortest by A* within the default search (300 positions); all seven searches the same moves (one colour, nothing to carry, no males' way, no boxes); checked rules only; the lesson's two points: the boy H3 left over the ice onto the floor E3; the pair L4-M4 left along rank 4 over the ice and across the pit G4 (held by its other block) until half on the floor F4; the pair A4-B4, half on floor, one step at a time to C4-D4; the boy up onto E4 between the pairs
+# SAT prover, stage 2 (after pg3-168): at most 4 moves (sat/prover.py levels/pg3-lesson02.txt 4 --timeout 1800): 1 round of drops, 216,286 variables, 804,410 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 19.7 s; peak memory 197 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 8 3 L
 K 12 4 L
 K 1 4 R

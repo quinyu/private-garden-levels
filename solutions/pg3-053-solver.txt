@@ -1,5 +1,6 @@
 # level pg3-053, board 07e40eb36952498a
 # 9 moves, proven shortest by A* within the default search (621 positions; all nine searches the same moves); checked rules only; exactly the hint: the ice ball first (left onto the pad I1, held there by the Mikan H1, J1 breaking behind it, then back into the pit J1), the Mikans dropped in the middle with a lying pair underneath: the Mikan H1 off the fallen gay tile onto the sunk one at F1, the Mikan L1 thrown from I1 into the pit G1, the F1 Mikan onto her, the gay tile M1 thrown from I1 onto the fallen gay tile H1 (both gone, a pit), the Mikan N1 thrown into it (a fallen pair G1-H1), the G1 Mikan on to H1; the boy A1 thrown from D1 onto the pair at G1, beside the Mikan H1
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-053.txt 8 --timeout 1800): 1 round of drops, 29,303 variables, 96,958 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 3.0 s; peak memory 41 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 I 11 1 L
 I 9 1 R
 F 8 1 L

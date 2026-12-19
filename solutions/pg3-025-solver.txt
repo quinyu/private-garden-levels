@@ -1,5 +1,6 @@
 # level pg3-025, board f1a38011b91854a9
 # 12 moves, proven shortest (with trampolines no estimate: a full breadth-first search, 62,410 positions; all nine searches the same moves); checked rules only; the hint's route but for the topmost Karin: the lower two left onto the floor C3 and the rubble D2, the leftmost up the shattered column to the floor C12, the topmost left onto the rubble D13 and down beside her (a lying pair C12-D12; straight down she would fall into the pit F10), I12 left and down column E beside D2 (a lying pair D2-E2); the top pair down twice, stopped by the trampoline D10, then onto the sunk lesbian tile D8 (frozen); the bottom pair up, stopped by the trampoline D5, one left and up onto the sunk boy D7 under the frozen pair: a square C7-D8 as it lands, all gone
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg3-025.txt 11 --timeout 1800): 1 round of drops, 735,005 variables, 2,753,851 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 667 MB. Not decided in the time (notes/sat/stage2.md).
 N 6 3 L
 N 3 3 U
 N 6 13 L

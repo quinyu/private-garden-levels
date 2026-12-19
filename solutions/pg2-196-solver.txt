@@ -1,5 +1,6 @@
 # level pg2-196, board 33ea9bc22c6cf79c
 # 16 moves, proven shortest by the default search's rounds (4,193,222 positions, 47 s); --relocate, --plan, --carry, --carry --relocate and the dynamic --carry, both, the same moves, GARDEN_WAY=1 with the default search and --relocate the same moves in another order, each proven. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/pg2-196.txt 15 --timeout 1800): 1 round of drops, 651,634 variables, 2,405,847 clauses, CaDiCaL 3.1.1 no answer in 1,800.3 s; peak memory 608 MB. Not decided in the time (notes/sat/stage2.md).
 H 10 6 U
 H 14 5 L
 G 14 6 D

@@ -1,5 +1,6 @@
 # level pg3-016, board a4c15dd0ee5d76d2
 # 13 moves, proven shortest by A* within the default search (69,310 positions; all eight searches 13, each proven: seven the same moves, --relax's another route, this one); checked rules only (the other 13 rests on a girl beside a frozen girl of another colour, not yet seen: a Karin onto the frozen Kurumi pair); exactly the hint: the Momos a lying pair F1-G1 up to F4-G4, the stopper for the Kurumi F7 on F5, the Kurumis a pair E5-F5 dropped into E4-F4; the Momo pair on G4-H4 the stopper for the Karin K4 on I4, then dropped up into G5-H5; the Karins an upright pair I4-I5 over the Momos and down into H3-H4, frozen beside the sunk lesbian tile H2; the boy B1 along rank 1 and up into the pit G4 between the three pairs
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/pg3-016.txt 12 --timeout 1800): 1 round of drops, 552,106 variables, 2,044,139 clauses, CaDiCaL 3.1.1 SATISFIABLE in 521.3 s, its 12 moves resting on more drops than followed (after move 12), which in rules.py does not solve the level; then 2 rounds of drops, 684,315 variables, 2,545,616 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 878 MB. Not decided in the time (notes/sat/stage2.md).
 J 7 3 D
 J 6 1 U
 K 6 7 D

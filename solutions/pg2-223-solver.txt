@@ -1,5 +1,6 @@
 # level pg2-223, board e49320c942ac54d4
 # 11 moves, proven shortest by A* within the default search (109,349 positions, under a second); all nine searches the same moves
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg2-223.txt 10 --timeout 1800): 1 round of drops, 283,393 variables, 1,035,042 clauses, CaDiCaL 3.1.1 SATISFIABLE in 114.6 s, its 10 moves resting on more drops than followed (after move 10), which in rules.py does not solve the level; then 2 rounds of drops, 354,755 variables, 1,307,748 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 462 MB. Not decided in the time (notes/sat/stage2.md).
 B 15 3 R
 K 13 4 L
 K 2 4 D

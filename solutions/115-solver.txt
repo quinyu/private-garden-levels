@@ -1,5 +1,7 @@
 # level 115, board b01c59e068f551e4
 # 21 moves, proven shortest by A* (12,796,324 positions); the default search, --relocate and --plan found a 21 too (another order of the same kind). Regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 20 moves (sat/prover.py levels/115.txt 20 --timeout 1800): 1 round of drops, 530,476 variables, 1,927,592 clauses, CaDiCaL 3.1.1 SATISFIABLE in 536.1 s, its 20 moves resting on more drops than followed (after moves 19, 20), which in rules.py is refused by the engine (move 20: no M piece at (16,6)); then 2 rounds of drops, 664,637 variables, 2,433,050 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 822 MB. Not decided in the time (notes/sat/stage2.md).
+# SAT prover, stage 2's re-ask (after pg3-168): at most 20 moves (sat/prover.py levels/115.txt 20 --rounds 7 --timeout 5400): 7 rounds of drops, 1,335,442 variables, 4,960,360 clauses, CaDiCaL 3.1.1 no answer in 5,400.4 s. Not decided in the time, with more drops followed (the drops fix, 44fdbef; notes/sat/stage2-reasks.log).
 C 9 8 D
 C 9 7 R
 C 10 3 U

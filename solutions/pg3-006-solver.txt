@@ -1,5 +1,6 @@
 # level pg3-006, board 9123bbc8b323b99f
 # 9 moves, proven shortest by A* within the default search (8,407 positions; all seven searches 9, each proven, two move sets; --relax and GARDEN_WAY don't apply); checked rules only (the red GO boxes are trampolines: test 1 in the game); exactly the hint: the boys lined up on rank 6 (J6, K6), the last one down on the red box I6, stopped by them, then off it into the pit H6 beside the square
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-006.txt 8 --timeout 1800): 1 round of drops, 144,778 variables, 537,358 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1.8 s; peak memory 122 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 7 12 L
 M 1 12 D
 M 1 7 R

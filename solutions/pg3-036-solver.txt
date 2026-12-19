@@ -1,5 +1,6 @@
 # level pg3-036, board da40756f6d6b7890
 # 10 moves, proven shortest by A* (3,389,604 positions, 28 s); seven searches 10, each proven (six the same moves, --relax the same with two moves swapped; the males' way doesn't apply; --plan stopped after 2 minutes, nothing built); checked rules only; the hint in part: the girls moved down, one Saya dropped on her own into the crater B5, the boys gliding along the shattered strips of ranks 3 and 5 (breaking them): the Kurumis an upright pair A1-A2 moved to B1-B2, the Lemons an upright pair B4-B5, the boy R3 along rank 3 onto B3 among them and the Saya A3; the other Saya into the crater B5, the Biwas an upright pair A4-A5, the boy R5 along rank 5 onto the fallen Saya at B5 beside them
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/pg3-036.txt 9 --timeout 1800): 1 round of drops, 732,035 variables, 2,724,217 clauses, CaDiCaL 3.1.1 SATISFIABLE in 566.3 s, its 9 moves resting on more drops than followed (after move 9), which in rules.py does not solve the level; then 2 rounds of drops, 915,230 variables, 3,424,607 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,206 MB. Not decided in the time (notes/sat/stage2.md).
 K 2 4 D
 K 2 2 L
 S 2 1 U

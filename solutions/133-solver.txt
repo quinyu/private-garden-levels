@@ -1,5 +1,6 @@
 # level 133, board ad9e2785a0187a5b
 # 9 moves, proven shortest by A* within the default search (1,362 positions); --relocate, --plan with and without the finish shapes, and A* alone prove 9 too. Regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/133.txt 8 --timeout 1800): 1 round of drops, 59,379 variables, 217,479 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 9.7 s; peak memory 63 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 N 2 4 D
 N 2 5 D
 N 3 4 D

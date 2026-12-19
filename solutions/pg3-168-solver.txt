@@ -1,5 +1,6 @@
 # level pg3-168, board e514f0081c48d82f
 # 11 moves, proven shortest by the default search's rounds (4,824,444 positions); seven searches 11, each proven, the same moves in two orders (--relocate, --carry --relocate and the dynamic --carry --relocate 4,870,303; --relax 4,521,383, the Momos first); --plan nothing (10,437,124 positions); GARDEN_WAY doesn't apply; checked rules only; the hint's two 2×2s and the boy's → ↓ ← (after an ↑), not their place: a Momo square K5-L6 made on the crushed ice (L8 ↓ onto L5, the pair K13-K12 ↓ beside it), the crushed ice broken into pits along file K and L8-L7, two Mikan pairs E5-F5 and D8-E8 brought → along ranks 7 and 8 into a fallen square K7-L8, the boy M11 ↑ → ↓ ← onto L7 on it, touching both squares
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg3-168.txt 10 --timeout 1800): 1 round of drops, 653,797 variables, 2,380,850 clauses, CaDiCaL 3.1.1 SATISFIABLE in 1,251.8 s, its 10 moves resting on more drops than followed (after move 10), which in rules.py does not solve the level; then 2 rounds of drops, 815,569 variables, 2,993,032 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,059 MB. Not decided in the time (notes/sat/stage2.md).
 F 4 11 D
 J 12 8 D
 J 11 13 D

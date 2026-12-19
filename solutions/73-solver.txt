@@ -5,6 +5,7 @@
 # (7,2)-(7,3). The bottom girls make a horizontal pair and drop it into the pits (6,1)-(7,1). The male walks
 # left and glides onto the fallen pair at (7,1), touching it and the vertical pair above him.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/73.txt 13 --timeout 1800): 1 round of drops, 120,192 variables, 417,906 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 79.4 s; peak memory 121 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 F 6 10 R
 F 7 10 D
 F 7 9 D

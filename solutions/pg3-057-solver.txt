@@ -1,5 +1,6 @@
 # level pg3-057, board 74bdcbbcd3a2d011
 # 28 moves, proven shortest by a 40-million --improve round (15,468,113 positions); all seven searches the same moves; 330 cells, so garden-big; checked rules only; the hint's going round in part: the Kurumi T2 round by rank 3 and up column I onto the gay tile fallen in I12 as a stopper, the gay tile P4 the same way up to I11 (held there by her), right to J11 and back to I11 once she has slid down, the Kurumi up to I10 under it; the Kurumi A9 along rank 9 into an upright pair I9-I10; the Kurumis T7 and T9 an upright pair slid along ranks 8-9 to J8-J9; the boy T4 round by rank 3 and up column I into I8 under the first pair and beside the second: two offset upright pairs, not a 2x2; the fallen lesbians never touched
+# SAT prover, stage 2 (after pg3-168): at most 27 moves (sat/prover.py levels/pg3-057.txt 27 --timeout 1800): 1 round of drops, 1,266,018 variables, 4,612,852 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,167 MB. Not decided in the time (notes/sat/stage2.md).
 K 20 2 L
 K 19 2 U
 K 19 3 L

@@ -1,5 +1,6 @@
 # level pg2-lesson01, board fbe051e6f4524250
 # 8 moves, proven shortest by A* within the default search (269 positions; all seven searches the same moves); checked rules only; the lesson's basics: the boy I2 left along rank 2 to D2; the Biwa A3 down onto A2, an upright pair A1-A2, moved right to B1-B2; the Biwa C3 down onto C2 beside it, the Biwa C1 and the boy: all gone
+# SAT prover, stage 2 (after pg3-168): at most 7 moves (sat/prover.py levels/pg2-lesson01.txt 7 --timeout 1800): 1 round of drops, 63,231 variables, 229,872 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 7.6 s; peak memory 65 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 9 2 L
 M 8 2 L
 M 7 2 L

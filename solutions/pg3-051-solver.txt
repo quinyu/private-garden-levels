@@ -1,5 +1,6 @@
 # level pg3-051, board 7c878bf3ff8fb64b
 # 13 moves, proven shortest by A* within the default search (7,751 positions; all eleven searches the same moves); checked rules only: move 9 an ice ball rolled onto the pad E7 and thrown (the user's test, two moves from the start: unmarked since in both programs); exactly the hint: the car into the pit H11 as the stopper, the box H9 up onto the car, along rank 11 to C11 and down into the pit C10 as a pad, the Biwa H8 up onto the car, the Biwa B10 thrown from C10 onto H10 into an upright pair H10-H11, the pair down to H7-H8; the box E6 into the pit E7 (the lower pad), the ice ball thrown from it onto G7 against the pair and rolled back into the pit F7; the pair left onto the pad E7, down a cell, and down into the pits E2-E3 onto the boy E1
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/pg3-051.txt 12 --timeout 1800): 1 round of drops, 385,295 variables, 1,426,837 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 180.6 s; peak memory 361 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 5 11 R
 ~ 8 9 U
 ~ 8 11 L

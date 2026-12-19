@@ -1,5 +1,6 @@
 # level pg2-093, board 08848a9106a199d8
 # 11 moves, proven shortest by A* (20,384,771 positions, 273 s) and by --improve rounds from the searches' 12 (52,991,806 positions); every search but --plan (the default search, --relocate, --carry and --carry --relocate in both modes, --relax) the same 12, --plan nothing. Checked rules only (cracked ice wearing and breaking; girls stopping on ice by merging; a destroyed piece's cell left a crater; a single falling into it; the male onto a fallen girl). Two males used: the one at (1,2) goes round by (11,2) to (11,7) and clears the Biwa pair (1,7)-(2,7) and the Kurumi (3,6) from (3,7); the Kurumi (2,6) drops into (3,6)'s crater; the one at (2,1) goes round by (11,1) to (11,6) and clears the rest from on top of it. The girls never leave the 3x3, as the hint says, but not the hint's one male (it calls two of the three decoys).
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg2-093.txt 10 --timeout 1800): 1 round of drops, 324,838 variables, 1,163,584 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 354 MB. Not decided in the time (notes/sat/stage2.md).
 M 1 2 R
 M 11 2 U
 M 2 1 R

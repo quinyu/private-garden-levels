@@ -1,5 +1,6 @@
 # level pg3-045, board 972a6e980e1233f2
 # 12 moves, proven shortest by A* within the default search (66,729 positions; all nine searches the same moves); checked rules only (move 6, a Momo thrown over the crushed ice H9 and H10, leaving it as it was: the user's test in this level's session); exactly the hint: lying pairs, the left and right Momos one, the top and bottom ones the other; the top Momo to G11, the bottom one up column H, thrown from the pad H6 onto H11 beside her (a pair G11-H11), down column H onto G8-H8 above the boy; the left Momo along rank 7 to F7, the right one thrown from the pad I7, cut short by her onto the pad G7 (a pair F7-G7); that pair right onto the boy at H7 under the other: a square G7-H8
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg3-045.txt 11 --timeout 1800): 1 round of drops, 663,326 variables, 2,483,163 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1,536.5 s; peak memory 627 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 J 8 12 L
 J 7 12 D
 J 3 7 R

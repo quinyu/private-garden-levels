@@ -1,5 +1,6 @@
 # level pg2-025, board 70d310112089591e
 # 11 moves, proven shortest by the default search (2,721,152 positions, 24 s, under the portal rules as now); --relocate the same moves; played in the game by the user. Found after the user's play showed a single reacting beside an entry portal stops there (the earlier 10 and 12 went through it). Rests on a gay tile going through the portals with nothing beside the entry (move 3) and a male stopping on an entry whose exit is taken (moves 7-8, checked pg2-012): checked rules only.
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg2-025.txt 10 --timeout 1800): 1 round of drops, 166,036 variables, 591,434 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 35.7 s; peak memory 159 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 H 6 3 U
 M 10 2 U
 H 4 3 R

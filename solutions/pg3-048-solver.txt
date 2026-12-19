@@ -1,5 +1,6 @@
 # level pg3-048, board 5d02a0b7d1976b1d
 # 10 moves, proven shortest by A* within the default search (111,815 positions; all eight searches the same moves, --relax's in another order); checked rules only; the hint's idea, not its moves: the bomb up to B5 and right onto the sunk Mikan square at F5, the upper ball rolled left against it onto G5 and down to G1, the bomb on to G5 and H5, where it blows a pit between the squares; the lower ball into the alcove pit O1 out of the boy's way, the boy down to N1, left against the ball to H1 and up into the pit H5 between the Mikan and Karin squares
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/pg3-048.txt 9 --timeout 1800): 1 round of drops, 351,148 variables, 1,273,812 clauses, CaDiCaL 3.1.1 SATISFIABLE in 25.8 s, its 9 moves resting on more drops than followed (after move 9), which in rules.py does not solve the level; then 2 rounds of drops, 439,631 variables, 1,610,216 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 145.6 s; peak memory 575 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 4 2 2 U
 3 2 5 R
 B 14 5 L

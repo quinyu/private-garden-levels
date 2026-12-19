@@ -1,5 +1,6 @@
 # level pg3-063, board 57abe2485eae700b
 # 11 moves, proven shortest by A* within the default search (3,569 positions); all seven searches the same moves (no males' way, one colour, no boxes); checked rules only; exactly the hint: the right Kurumi E6 onto the floor C6 first, then the bottom one C3 up over the crushed ice against her into an upright pair C5-C6 (the ice C3, C4 breaking behind her, none above the boy), the pair down into the pits C3-C4; the top Kurumi down to C7 and the left one right into a second upright pair C6-C7, down onto the fallen pair (C4-C5): the 3D vertical two; the boy up over C2 onto the fallen pair at C3
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg3-063.txt 10 --timeout 1800): 1 round of drops, 29,956 variables, 99,364 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 8.6 s; peak memory 41 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 3 9 D
 K 3 8 D
 K 1 6 R

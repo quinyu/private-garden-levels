@@ -7,6 +7,7 @@
 # the column 4 half passes over pits, stops at row 5 (neither half on ice), glides on to row 8, and
 # right into the male at (8,8).
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/57.txt 15 --timeout 1800): 1 round of drops, 371,087 variables, 1,368,806 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 277.8 s; peak memory 348 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 N 3 1 R
 C 1 6 R
 C 1 7 D

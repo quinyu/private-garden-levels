@@ -2,6 +2,7 @@
 # Level 105, 16 moves, proven shortest by A* (1,528 positions, under a second); --relocate the same.
 # With A* off, --plan builds its second round's ending 16 in 17 moves and shortens it to 16, with or without
 # the finish shapes. The first male's contact leaves craters, which the remaining cars fill for the second.
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/105.txt 15 --timeout 1800): 1 round of drops, 69,286 variables, 227,987 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 40.6 s; peak memory 64 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 15 1 L
 J 5 1 R
 C 4 1 R

@@ -4,6 +4,7 @@
 # standing either side of it, and the male walks up onto the bridge between them.
 # Relies on the ground under the car at (2,4) being floor, to be checked.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/26.txt 15 --timeout 1800): 1 round of drops, 199,032 variables, 712,387 clauses, CaDiCaL 3.1.1 SATISFIABLE in 133.3 s, its 15 moves resting on more drops than followed (after move 15), which in rules.py does not solve the level; then 2 rounds of drops, 250,866 variables, 903,565 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 531.7 s; peak memory 326 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 6 6 L
 K 5 7 D
 K 5 6 D

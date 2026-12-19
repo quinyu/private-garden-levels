@@ -6,6 +6,7 @@
 # on the fallen single at (4,4), then on the fallen pair at (3,4)) to fill (2,2), where the male's
 # glide down the ice stops.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 22 moves (sat/prover.py levels/44.txt 22 --timeout 1800): 1 round of drops, 313,510 variables, 1,138,380 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 349 MB. Not decided in the time (notes/sat/stage2.md).
 C 5 4 R
 K 6 5 L
 K 5 5 D

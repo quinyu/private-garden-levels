@@ -1,5 +1,6 @@
 # level pg3-lesson01, board 5756ae55951820c5
 # 9 moves, proven shortest by A* within the default search (992 positions); all seven searches the same moves (one colour, nothing to carry, no males' way, no boxes); checked rules only; the tutorial's lesson in practice: the boy J5 one step at a time along rank 5 to D5, the Biwa A6 down into an upright pair A4-A5, the pair one step right to B4-B5, the Biwa C6 down onto C5 between the pair, the Biwa C4 and the boy: all four Biwas at once
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-lesson01.txt 8 --timeout 1800): 1 round of drops, 339,204 variables, 1,261,317 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 144.0 s; peak memory 305 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 10 5 L
 M 9 5 L
 M 8 5 L

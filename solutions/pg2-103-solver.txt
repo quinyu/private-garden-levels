@@ -1,5 +1,6 @@
 # level pg2-103, board 94066cad40c4e68a
 # 7 moves, proven shortest by A* within the default search (16,981 positions, 2 s; mirror images as one); every search the same moves. Checked rules only. Part of the hint: the ball unused, the four Biwas becoming a square as they touch the buried male; but no hole broken round him first: two singles merge into a lying pair each side, one pair slides under the male to (3,4)-(4,4), the other comes along rank 5 onto him, the square standing on the ice and on the male.
+# SAT prover, stage 2 (after pg3-168): at most 6 moves (sat/prover.py levels/pg2-103.txt 6 --timeout 1800): 1 round of drops, 58,752 variables, 213,555 clauses, CaDiCaL 3.1.1 SATISFIABLE in 12.0 s, its 6 moves resting on more drops than followed (after move 6), which in rules.py does not solve the level; then 2 rounds of drops, 73,294 variables, 268,770 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 21.7 s; peak memory 113 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 3 6 L
 G 2 6 D
 G 5 6 R

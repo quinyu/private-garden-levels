@@ -1,5 +1,6 @@
 # level pg2-lesson03, board 0bec4452ead795bd
 # 10 moves, proven shortest by A* within the default search (1,134 positions; all nine searches the same moves); checked rules only; exactly the hint's 3D simultaneous clear: the upright Biwa pair A1-A2 to C2-C3 and right over the ice into the trench G2-G3; the lying pair A4-B4 to C3-D3 and right over the ice onto F3-G3, half on the fallen pair; the boy I2 left onto the fallen pair at G2, touching both
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/pg2-lesson03.txt 9 --timeout 1800): 1 round of drops, 120,163 variables, 439,358 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 54.6 s; peak memory 119 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 1 2 R
 G 2 2 R
 G 3 2 U

@@ -1,5 +1,6 @@
 # level pg3-008, board e2c4a48bfdefa0dc
 # 34 moves, proven shortest by the default search's rounds (7,723,582 positions; seven searches 34, each proven, three move sets; --plan nothing; GARDEN_WAY doesn't apply); checked rules only; exactly the hint: the stone ball C4 fills B4 (the boy's road in from the left), the ice ball A2 (ice, so the bomb glides A3 to A1 in one move), the stone ball D5 fills D2 (the bomb's floor below the sunk Mikan); the bomb shows 1 on D3 and blows D4, between the sunk Karin, Lemon and Mikan; the boy round by G1, A1, A4 and C4 into D4: all three at once
+# SAT prover, stage 2 (after pg3-168): at most 33 moves (sat/prover.py levels/pg3-008.txt 33 --timeout 1800): 1 round of drops, 1,123,746 variables, 4,130,353 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,076 MB. Not decided in the time (notes/sat/stage2.md).
 B 3 4 L
 f 4 4 L
 e 3 4 L

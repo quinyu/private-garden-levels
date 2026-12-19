@@ -1,6 +1,7 @@
 # level pg3-021, board 1a0cd6accc44ae6c
 # 14 moves by the default search (--relocate, --relax and the four --carry searches the same moves; --plan nothing), not proven (--refine, a 40-million --improve round and A* 30 million nothing shorter); checked rules only; the hint in part: the girls first, squares of each colour (Natsumi G6-H7, Saya F2-G3, Momo D1-E2, Lemon F4-G5), but the boys' moves not small: the boy E9 down into E3 between the Momo and Saya squares, the boy G9 round by K9 and K5 into H5 between the Lemon and Natsumi squares
 # Proven shortest the night after pg3-092: A* with the males' and girls' moves added up, 8,871,201 positions (README "The males' and girls' moves added up"); this line added after the SAT prover's stage 1, which found the header above out of date.
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg3-021.txt 13 --timeout 1800): 1 round of drops, 869,278 variables, 3,227,835 clauses, CaDiCaL 3.1.1 no answer in 1,800.2 s; peak memory 775 MB. Not decided in the time (notes/sat/stage2.md).
 + 7 1 U
 S 11 6 L
 S 9 6 D

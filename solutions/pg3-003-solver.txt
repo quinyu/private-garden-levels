@@ -1,5 +1,6 @@
 # level pg3-003, board f55f3df04a9ce757
 # 8 moves, proven shortest by A* within the default search (2,318,591 positions; all nine searches 8, each proven, the same moves in two orders: the Mikans' side first or the Momos'); checked rules only; exactly the hint: each car dropped into the pit beyond its corner (C10, J2), the left Mikan up and the right Momo down onto it, the other girl of each colour gliding over the shattered ice into a pair with her, each pair gliding along the ring into a boy
+# SAT prover, stage 2 (after pg3-168): at most 7 moves (sat/prover.py levels/pg3-003.txt 7 --timeout 1800): 1 round of drops, 385,322 variables, 1,409,702 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 799.9 s; peak memory 358 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 3 9 U
 F 3 5 U
 F 8 9 L

@@ -1,5 +1,6 @@
 # level pg3-099, board bd34a7037792df05
 # 11 moves, proven shortest by A* within the default search (25,473 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint in part, its colours' roles swapped: the Mikans carried up one at a time into a lying pair A9-B9 in the top left (A5 by C5, B5 and up column B, D1 by B1 and up column B), the Karins a lying pair B5-C5 made in the middle (A1 up to A5, D5 left to C5) moved up to B8-C8, not upright; the boy D9 left onto C9 between the two pairs
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg3-099.txt 10 --timeout 1800): 1 round of drops, 133,163 variables, 474,323 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 175.4 s; peak memory 155 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 F 1 5 R
 F 4 1 L
 N 1 1 U

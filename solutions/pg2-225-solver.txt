@@ -1,5 +1,6 @@
 # level pg2-225, board 942ef3f22c3e8cf0
 # 13 moves, proven shortest by a 40-million --improve round (32,548,120 positions, 287 s); eight searches the same moves (--plan nothing)
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/pg2-225.txt 12 --timeout 1800): 1 round of drops, 762,437 variables, 2,836,015 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 694 MB. Not decided in the time (notes/sat/stage2.md).
 K 5 9 L
 K 4 10 R
 K 5 10 D

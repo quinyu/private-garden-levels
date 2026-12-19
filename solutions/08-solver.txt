@@ -1,6 +1,7 @@
 # level 08, board c81163c1bbaecf4d
 # Level 08, 11 moves, shortest (263 positions looked at): A* (the default search). Saved at level 62 so every level has an NN-solver.txt.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/08.txt 10 --timeout 1800): 1 round of drops, 80,712 variables, 278,719 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 11.2 s; peak memory 77 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 3 4 R
 F 1 2 U
 F 3 9 D

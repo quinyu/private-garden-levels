@@ -1,5 +1,6 @@
 # level pg2-148, board 7de156a1a6f54698
 # 32 moves, proven shortest: the three areas that never meet solved one by one, each proven shortest (the left island 22, the top room 6, the bottom room 4; 212,641 positions in all, 1 s); the default search, --relocate, --carry and the dynamic --carry with and without --relocate, GARDEN_WAY=1 with and without --relocate, all the same moves; --plan (the whole board) stopped after 13 of its 64 endings, none built (the level proven by then). No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 31 moves (sat/prover.py levels/pg2-148.txt 31 --timeout 1800): 1 round of drops, 543,614 variables, 1,912,756 clauses, CaDiCaL 3.1.1 no answer in 1,800.3 s; peak memory 566 MB. Not decided in the time (notes/sat/stage2.md).
 G 3 9 L
 G 2 9 U
 G 1 8 U

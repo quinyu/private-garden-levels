@@ -3,6 +3,7 @@
 # positions; at 3 million it found the same 31 without proving it). Saved at level 62 so every level
 # has an NN-solver.txt; the hand-built ending is endings/09-hand.txt.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 30 moves (sat/prover.py levels/09.txt 30 --timeout 1800): 1 round of drops, 500,783 variables, 1,820,108 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 463 MB. Not decided in the time (notes/sat/stage2.md).
 M 3 1 U
 F 6 2 U
 F 6 3 U

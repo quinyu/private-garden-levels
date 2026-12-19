@@ -5,6 +5,7 @@
 # drops into (7,6)-(7,7), and the last single falls into (6,7), making a pair and then the square.
 # The way in is one tile wide and the pair blocks it, so the pair first goes up to the top-left room
 # (the only place a single can get past it) while the cars fill the bottom pits as a bridge.
+# SAT prover, stage 2 (after pg3-168): at most 58 moves (sat/prover.py levels/43.txt 58 --timeout 1800): 1 round of drops, 613,006 variables, 2,162,306 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 567 MB. Not decided in the time (notes/sat/stage2.md).
 C 1 6 D
 C 2 6 L
 C 1 6 D

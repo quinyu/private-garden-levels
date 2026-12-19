@@ -1,5 +1,6 @@
 # level pg2-lesson07, board f87dbff268fbf155
 # 8 moves, proven shortest (three rooms that never meet, solved one by one: the right room 8 by A* within the default search, 759 positions, the other two 0; all nine searches the same moves); checked rules only; the hint's way in the right room: the gay tile L5 down onto L4 beside K4 (both gone, pits), the gay tile N3 up to N4 out of the way, the Biwa K5 walked right to M5, down to M3, right to N3 and down onto N2 beside the boy N1
+# SAT prover, stage 2 (after pg3-168): at most 7 moves (sat/prover.py levels/pg2-lesson07.txt 7 --timeout 1800): 1 round of drops, 110,451 variables, 406,119 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 30.1 s; peak memory 110 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 H 12 5 D
 H 14 3 U
 G 11 5 R

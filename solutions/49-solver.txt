@@ -5,6 +5,7 @@
 # piece). The top pair drops onto it, making a fallen square; the two singles fall in beside it as a
 # pair; the car crosses the pits on the girls' backs to fill (3,2); and the male glides up the ice
 # into the empty pit at (3,5), touching the square and the pair at once.
+# SAT prover, stage 2 (after pg3-168): at most 21 moves (sat/prover.py levels/49.txt 21 --timeout 1800): 1 round of drops, 604,849 variables, 2,232,953 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 582 MB. Not decided in the time (notes/sat/stage2.md).
 N 2 8 R
 N 3 8 D
 N 5 5 U

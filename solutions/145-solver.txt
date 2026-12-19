@@ -1,5 +1,6 @@
 # level 145, board 3947b55a5096e62f
 # 10 moves, shortest: proven by A* at once (32,110 positions); --relocate the same; --plan builds it with and without the finish shapes (42,435 and 42,316 positions, proven by its rounds). Regrouped. (The first reading of the level had row y = 6 shifted one cell right; its 11 moves were for that wrong board.)
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/145.txt 9 --timeout 1800): 1 round of drops, 127,614 variables, 466,200 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 140.0 s; peak memory 127 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 7 5 R
 K 8 10 D
 K 8 5 L

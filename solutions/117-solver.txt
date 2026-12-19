@@ -1,5 +1,6 @@
 # level 117, board 38797f74e0d91c21
 # 30 moves, proven shortest: A* alone (5,643,598 positions), and the default search, --relocate and --plan with and without the finish shapes prove 30 too; this is the solution four of them share. Regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 29 moves (sat/prover.py levels/117.txt 29 --timeout 1800): 1 round of drops, 1,040,236 variables, 3,818,319 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 880 MB. Not decided in the time (notes/sat/stage2.md).
 J 2 10 R
 J 15 1 U
 J 14 2 L

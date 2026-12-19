@@ -5,6 +5,7 @@
 # (8,1); the top pair falls into (6,2)-(7,2); the bottom pair rides the ice onto it and steps down beside
 # the male, making a square with the fallen pair as it touches him.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 28 moves (sat/prover.py levels/36.txt 28 --timeout 1800): 1 round of drops, 682,448 variables, 2,485,386 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 624 MB. Not decided in the time (notes/sat/stage2.md).
 C 14 5 L
 C 13 5 L
 C 12 5 L

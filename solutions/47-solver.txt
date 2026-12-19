@@ -3,6 +3,7 @@
 # too, 48,697). Every piece on ice, as given. From the middle, the male sits beside both girls' only
 # glides, so whichever girl moves first reaches him alone. He gets out of their way first, the
 # cars set up the stops, the girls make a pair, and he glides up into it. Nothing falls into the pits.
+# SAT prover, stage 2 (after pg3-168): at most 5 moves (sat/prover.py levels/47.txt 5 --timeout 1800): 1 round of drops, 103,089 variables, 377,049 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 13.9 s; peak memory 104 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 4 5 D
 C 4 8 D
 C 4 3 R

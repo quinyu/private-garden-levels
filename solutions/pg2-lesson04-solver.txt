@@ -1,5 +1,6 @@
 # level pg2-lesson04, board 3613ab23481a2a2f
 # 14 moves, proven shortest by the default search's rounds (4,126,599 positions, 25 s; all nine searches 14, each proven, five move sets); checked rules only; exactly the hint: the merman (a car), the grey ball and the ice ball left in turn over the ice into G3, F3 (floor) and E3 (ice); the boy along that road into the pit D3; the pair A4-B4 to C4-D4, half over the pit D4; the pair A2-B2 up and right onto C3-D3, on the fallen boy: a square C3-D4 hanging over the pits as it lands, all gone
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg2-lesson04.txt 13 --timeout 1800): 1 round of drops, 343,011 variables, 1,257,272 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 495.2 s; peak memory 373 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 11 3 L
 B 12 3 L
 I 13 3 L

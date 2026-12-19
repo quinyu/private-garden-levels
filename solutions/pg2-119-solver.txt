@@ -1,5 +1,6 @@
 # level pg2-119, board 90f260623a38d6aa
 # 12 moves, proven shortest by A* within the default search (25,091 positions, 2 s); every search the same moves. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg2-119.txt 11 --timeout 1800): 1 round of drops, 57,262 variables, 201,537 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 38.6 s; peak memory 62 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 2 2 U
 G 2 1 U
 K 3 1 L

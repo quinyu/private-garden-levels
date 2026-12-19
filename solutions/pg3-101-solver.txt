@@ -1,5 +1,6 @@
 # level pg3-101, board 0beb8abbc753d334
 # 14 moves, proven shortest by A* within the default search (17,864 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); exactly the hint: the car G3 left onto D3 against the boy, the Biwa K3 left onto E3 against it; the Kurumi G1 round by M1 and M3 onto F3 against the Biwa; the Biwa down to E1, the car right onto E3 against the Kurumi; the Kurumi back round by M3 and M1 onto F1 against the Biwa; the Biwa up into the passage E2 under the car; the boy C3 round by A3 and A1 along rank 1 onto E1, touching both
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg3-101.txt 13 --timeout 1800): 1 round of drops, 129,913 variables, 438,791 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 518.0 s; peak memory 127 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 7 3 L
 G 11 3 L
 K 7 1 R

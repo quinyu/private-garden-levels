@@ -4,6 +4,7 @@
 # drops into (8,2), the left single walks over and stops on her, the pair comes down behind, the single
 # steps down to make a fallen pair, and the male walks along row 2 onto it, under the pair.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 17 moves (sat/prover.py levels/39.txt 17 --timeout 1800): 1 round of drops, 489,048 variables, 1,798,673 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 434 MB. Not decided in the time (notes/sat/stage2.md).
 C 2 3 D
 C 2 2 R
 M 1 2 U

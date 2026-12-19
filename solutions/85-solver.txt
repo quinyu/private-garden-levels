@@ -6,6 +6,7 @@
 # glides along row 2 and stops on her; the room's ash girl follows and stops beside it at (5,2); the pink
 # pair glides along row 1 to (4,1)-(5,1). The car drives on into the pit at (2,2), the male steps onto it
 # and walks right onto the fallen ash girl at (4,2): the other ash girl beside him, the pink pair below.
+# SAT prover, stage 2 (after pg3-168): at most 21 moves (sat/prover.py levels/85.txt 21 --timeout 1800): 1 round of drops, 730,950 variables, 2,602,681 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 657 MB. Not decided in the time (notes/sat/stage2.md).
 C 7 4 D
 J 7 5 D
 J 7 4 D

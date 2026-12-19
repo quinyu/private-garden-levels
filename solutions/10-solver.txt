@@ -4,6 +4,7 @@
 # the 27 found on the board with every covered cell as floor (proven there): the male now glides from
 # (7,5) up to (7,9) in one move, over the ice the car leaves at (7,7). The girls build a square in their
 # pocket; the cars bridge (6,5) and (7,9); the male comes up and along row 9 to it.
+# SAT prover, stage 2 (after pg3-168): at most 25 moves (sat/prover.py levels/10.txt 25 --timeout 1800): 1 round of drops, 384,225 variables, 1,368,170 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 362 MB. Not decided in the time (notes/sat/stage2.md).
 F 2 9 R
 F 3 9 D
 C 1 9 R

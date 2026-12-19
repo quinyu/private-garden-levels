@@ -2,6 +2,7 @@
 # Level 104, 29 moves, proven shortest by A* (7,247 positions, under a second); --relocate the same.
 # With A* off, --plan builds this very solution only with the finish shapes (its fourth round's ending 4,
 # level 43's shape: the male down in his pit with every group fallen beside him); without them nothing.
+# SAT prover, stage 2 (after pg3-168): at most 28 moves (sat/prover.py levels/104.txt 28 --timeout 1800): 1 round of drops, 426,408 variables, 1,502,104 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 814.7 s; peak memory 363 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 1 1 R
 C 16 1 U
 J 1 2 R

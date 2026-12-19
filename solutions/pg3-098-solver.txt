@@ -1,5 +1,6 @@
 # level pg3-098, board b06565d9ef5d3fda
 # 11 moves, proven shortest by A* within the default search (8,867 positions); all eight searches the same moves (--relocate, --plan, --relax, the four --carry searches; GARDEN_WAY doesn't apply, no boxes); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint in part, its shape mirrored and its colours swapped: the car the stopper twice, on I1 for the Biwa J3 brought round by M3 and M1 back along rank 1 onto J1, then up on I3 for the Kurumi G1 going right onto I1 and up into the passage I2; the boy D3 round by A3 and A1 along rank 1 onto I1 against the Biwa J1, touching the Kurumi I2 above: the Kurumi in the second passage from the right, the Biwa diagonally down-right of it
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg3-098.txt 10 --timeout 1800): 1 round of drops, 97,934 variables, 330,899 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 134.9 s; peak memory 106 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 7 3 R
 C 9 3 D
 G 10 3 R

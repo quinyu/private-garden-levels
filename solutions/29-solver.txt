@@ -2,6 +2,7 @@
 # Level 29, 10 moves, proven shortest by A* (8,405 positions). The male glides into the pit ring; the
 # girls use his two floor tiles to stop and pair up in twos, glide over, and the last pair steps onto him,
 # merging with the other into a square as it does.
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/29.txt 9 --timeout 1800): 1 round of drops, 422,830 variables, 1,562,812 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 219.6 s; peak memory 388 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 9 6 R
 K 1 6 R
 K 8 6 R

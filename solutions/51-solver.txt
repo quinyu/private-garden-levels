@@ -5,6 +5,7 @@
 # ground, the two girls meet on it as a pair, and the pair slides right (left) into the middle pits;
 # the male, whose every move ends in a pit, glides down into (5,5) between the two fallen pairs last.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 16 moves (sat/prover.py levels/51.txt 16 --timeout 1800): 1 round of drops, 516,022 variables, 1,912,043 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 487 MB. Not decided in the time (notes/sat/stage2.md).
 C 2 6 D
 C 2 5 L
 N 1 7 D

@@ -1,5 +1,6 @@
 # level pg3-010, board 4de4e418ebe590f7
 # 9 moves, proven shortest by the default search's rounds (1,528,163 positions; all seven searches 9, each proven, two move sets; --relax and GARDEN_WAY don't apply); checked rules only; the hint's 2x2 and vertical 2, without the bomb (its last line): a Biwa square B5-C6 made against the top wall, an upright pair B3-B4 under it, the boy E4 glides left into C4 touching both
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-010.txt 8 --timeout 1800): 1 round of drops, 190,573 variables, 705,156 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 773.2 s; peak memory 216 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 2 6 D
 G 10 6 L
 G 9 2 L

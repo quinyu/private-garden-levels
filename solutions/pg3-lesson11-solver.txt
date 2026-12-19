@@ -1,5 +1,6 @@
 # level pg3-lesson11, board c6217570e2c1ecd9
 # 5 moves, proven shortest by A* within the default search (60 positions; all nine searches the same moves); checked rules only; exactly the hint: the Biwa B5 right over the ice of rank 5 sticks to the Biwa F6 and stops on F5 (an upright pair F5-F6), down column F to F2-F3 held up by the ice F3, right along the ice of rank 3 to L2-L3 held up by the sunk pair's top at L2, down onto the sunk pair at L1-L2, left into the pits K1-K2 beside it and the boy J1: all gone
+# SAT prover, stage 2 (after pg3-168): at most 4 moves (sat/prover.py levels/pg3-lesson11.txt 4 --timeout 1800): 1 round of drops, 50,191 variables, 190,288 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 0.3 s; peak memory 58 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 2 5 R
 G 6 6 D
 G 6 3 R

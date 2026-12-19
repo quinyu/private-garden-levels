@@ -1,5 +1,6 @@
 # level pg2-036, board eab631b9fc7e95e4
 # 6 moves, proven shortest: A* within the default search (164,858 positions) proves 6, and the default search with GARDEN_STRICT=m found this 6 (189,075 positions), which needs no male, gay tile and girl destroyed in one move; move 1 rests on a gay tile taking three others at once (two checked, pg2-018's play).
+# SAT prover, stage 2 (after pg3-168): at most 5 moves (sat/prover.py levels/pg2-036.txt 5 --timeout 1800): 1 round of drops, 45,972 variables, 167,004 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 13.6 s; peak memory 53 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 H 5 1 U
 G 2 2 R
 G 3 2 R

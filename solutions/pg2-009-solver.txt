@@ -1,5 +1,6 @@
 # level pg2-009, board 6fb86d879cf82319
 # 14 moves, proven shortest by A* within the default search (19,973 positions, 2 s); --relocate the same moves. Rests on rule 13 (a girl stands on a fallen girl of her colour, no merge): with GARDEN_STRICT=g no solution exists (all 624,765 reachable positions searched).
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg2-009.txt 13 --timeout 1800): 1 round of drops, 591,891 variables, 2,150,061 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1,314.2 s; peak memory 585 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 14 9 U
 B 14 8 U
 G 14 10 L

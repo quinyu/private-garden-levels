@@ -1,5 +1,6 @@
 # level pg3-024, board 649ad00706ebfa38
 # 12 moves, proven shortest by A* within the default search (218,139 positions; all nine searches the same moves); checked rules only; the hint in part: the girls lying pairs, made on the floor strip (D13-E13) and at the foot of the ice (C4-D4), the first dropped into F4-G4 over the buried gay tile G3, the second walked over it and up into F5-G5 (a fallen square F4-G5 above G3); but the left gay tile no stopper: it glides along rank 3 onto the buried one, both gone, and the boy J3 glides left into the emptied pit G3 under the square
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg3-024.txt 11 --timeout 1800): 1 round of drops, 815,698 variables, 3,031,743 clauses, CaDiCaL 3.1.1 no answer in 1,800.2 s; peak memory 684 MB. Not decided in the time (notes/sat/stage2.md).
 K 4 13 R
 K 4 10 U
 K 4 13 R

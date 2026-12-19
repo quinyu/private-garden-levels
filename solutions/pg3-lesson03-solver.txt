@@ -1,5 +1,6 @@
 # level pg3-lesson03, board b63192700165ec24
 # 9 moves, proven shortest by A* within the default search (1,200 positions); all nine searches the same moves (one colour, nothing to carry, no boxes; the males' way applies); checked rules only; not the lesson's 3D clear: the lying pair B7-C7 down a step and right over the ice E6 into the trench F6-G6, the upright pair B4-B5 right over the ice into F4-F5 below it, the boy I5 left a step and into the pit G5 between them: all three down in the trench
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-lesson03.txt 8 --timeout 1800): 1 round of drops, 321,233 variables, 1,190,953 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 122.0 s; peak memory 316 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 2 7 D
 G 2 6 R
 G 3 6 R

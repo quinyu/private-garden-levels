@@ -2,6 +2,7 @@
 # Level 99, 18 moves, proven shortest by the default search's shortening rounds (2,199,773 positions);
 # --relocate proves the same. With A* off, --plan builds its second round's ending 4 in 23 moves and
 # shortens it to 18, with or without the finish shapes.
+# SAT prover, stage 2 (after pg3-168): at most 17 moves (sat/prover.py levels/99.txt 17 --timeout 1800): 1 round of drops, 267,931 variables, 942,952 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 307 MB. Not decided in the time (notes/sat/stage2.md).
 J 9 1 L
 C 1 10 R
 C 13 10 D

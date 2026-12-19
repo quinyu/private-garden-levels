@@ -1,5 +1,6 @@
 # level pg3-005, board fc6f3f143b4831b0
 # 7 moves, proven shortest by A* within the default search (1,303 positions; all seven searches the same moves, each proven; --relax and GARDEN_WAY don't apply); checked rules only; the hint's opening, both top Momos down
+# SAT prover, stage 2 (after pg3-168): at most 6 moves (sat/prover.py levels/pg3-005.txt 6 --timeout 1800): 1 round of drops, 48,808 variables, 171,339 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 6.3 s; peak memory 56 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 J 7 6 D
 J 11 4 D
 J 11 3 L

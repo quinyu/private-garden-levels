@@ -1,5 +1,6 @@
 # level 110, board 35ae83c7b35b24f7
 # 24 moves, proven shortest: --improve from the 25 all four searches end at (110-search.txt) found it (40-million rounds, 16,529,049 positions); a 150-million round then searched every position below 24 (46,547,117) and found nothing shorter. Tidied and regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 23 moves (sat/prover.py levels/110.txt 23 --timeout 1800): 1 round of drops, 856,886 variables, 3,066,777 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 706 MB. Not decided in the time (notes/sat/stage2.md).
 M 1 10 R
 M 7 10 D
 C 9 8 L

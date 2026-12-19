@@ -3,6 +3,7 @@
 # on ice). A car fills the pit in the right-hand corridor for the male, the other bridges the pit at the
 # top of the ice; the girl glides down into the bottom pit, and the male glides down and across onto her.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/27.txt 12 --timeout 1800): 1 round of drops, 171,670 variables, 621,183 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 44.5 s; peak memory 162 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 5 3 R
 C 3 4 U
 M 6 1 U

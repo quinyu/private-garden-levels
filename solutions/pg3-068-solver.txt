@@ -1,5 +1,6 @@
 # level pg3-068, board 55a4407be1ee1ac5
 # 10 moves, proven shortest by A* within the default search (1,196 positions); all nine searches the same moves (the males' way applies; nothing to carry, one colour, no boxes); checked rules only; exactly the hint: two upright Kurumi pairs, B11 down onto B3 (B3-B4) and J3 up onto J11 (J10-J11); the J pair left along ranks 10-11 to B10-B11 and up to B11-B12, the B pair up column B under it to B9-B10 (each other's stoppers, lined up in column B), then right along ranks 9-10 until it catches on the floor G9 right of the boy, down to G8-G9; the other pair down to B10-B11, right against it to F10-F11 and down onto the sunk boy at F8 beside it: a four-clear on top of the boy
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/pg3-068.txt 9 --timeout 1800): 1 round of drops, 420,599 variables, 1,573,639 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 65.4 s; peak memory 387 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 2 11 D
 K 10 3 U
 K 10 11 L

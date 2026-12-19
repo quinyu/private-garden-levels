@@ -1,5 +1,6 @@
 # level pg2-137, board 36f96629fedc1720
 # 19 moves, proven shortest: A* within the default search (7,201 positions); every other search the same moves (--relocate, --plan, --relax, --carry and --carry --relocate in both modes, GARDEN_WAY=1 with both); tidying finds nothing to cut. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 18 moves (sat/prover.py levels/pg2-137.txt 18 --timeout 1800): 1 round of drops, 141,088 variables, 503,876 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 188.3 s; peak memory 130 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 4 3 U
 C 4 2 U
 M 4 1 U

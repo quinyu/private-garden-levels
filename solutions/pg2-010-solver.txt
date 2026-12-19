@@ -1,5 +1,6 @@
 # level pg2-010, board b81c77e393b4e624
 # 17 moves, proven shortest by A* within the default search (3,638 positions, 2 s); --relocate the same moves. Move 11 takes the male through the portals (C7 to L8): with males and cars kept out of portals (GARDEN_STRICT=o) no solution exists (all 2,880 reachable positions searched).
+# SAT prover, stage 2 (after pg3-168): at most 16 moves (sat/prover.py levels/pg2-010.txt 16 --timeout 1800): 1 round of drops, 670,738 variables, 2,451,319 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 180.1 s; peak memory 581 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 I 14 7 L
 C 12 4 D
 C 12 3 L

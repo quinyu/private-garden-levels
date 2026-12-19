@@ -7,6 +7,7 @@
 # the fallen single and the car) and merges with it into a square (3,8)-(4,9). The bottom car fills (3,5);
 # the male walks onto it and glides up over the ice at (3,6) onto the fallen single, under the square.
 # Equally short: 76-hand.txt (my plan) and 76-astar.txt.
+# SAT prover, stage 2 (after pg3-168): at most 21 moves (sat/prover.py levels/76.txt 21 --timeout 1800): 1 round of drops, 486,726 variables, 1,795,889 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 433 MB. Not decided in the time (notes/sat/stage2.md).
 C 2 10 D
 C 2 9 R
 C 3 9 D

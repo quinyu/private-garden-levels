@@ -1,5 +1,6 @@
 # level pg3-114, board 6b67024b02d89640
 # 15 moves, proven shortest by the default search's rounds (823,794 positions, 3 s); all seven searches the same moves (the default search, --relocate, --plan, --carry and --carry --relocate in both modes); tidied and regrouped
+# SAT prover, stage 2 (after pg3-168): at most 14 moves (sat/prover.py levels/pg3-114.txt 14 --timeout 1800): 1 round of drops, 364,685 variables, 1,302,783 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 381 MB. Not decided in the time (notes/sat/stage2.md).
 H 1 9 R
 M 1 6 U
 N 11 5 L

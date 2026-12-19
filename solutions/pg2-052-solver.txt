@@ -1,5 +1,6 @@
 # level pg2-052, board 634f13e9a3e82610
 # 19 moves, proven shortest by A* (11,297,730 positions; another 19 of its own, the car stopping the pair from below at (3,5)) and by a 40-million --improve round from the 19 (11,297,507); the default search (first 29 after 324,807 positions, tidied 26; 11,052,618 in all), --relocate (first 21 after 656,312; 11,421,037) and --plan (first 42 after 10,202,381, tidied 22; 20,918,048) these same moves; --carry, also in the dynamic mode, has nothing to carry (every piece starts in the area of most girls) and gives the same. Checked rules only (a pair stopping on a portal and standing on it as floor). The four-clear on rank 6 with no warp: the car at (3,7) stops the left pair on the ice row, which glides onto the right portal (17,6)-(18,6); the right pair drops to (14,6)-(15,6); the male glides up column 16 between them. The hint's route (the male through the warp, the four-clear on the 3rd and 4th ice from the right warp and below them) is another, of 19 moves or more.
+# SAT prover, stage 2 (after pg3-168): at most 18 moves (sat/prover.py levels/pg2-052.txt 18 --timeout 1800): 1 round of drops, 758,315 variables, 2,769,059 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 665 MB. Not decided in the time (notes/sat/stage2.md).
 G 2 4 U
 G 2 8 R
 C 3 1 U

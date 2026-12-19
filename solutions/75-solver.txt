@@ -7,6 +7,7 @@
 # it, (6,5)-(7,5). The left pair glides in under it and they merge into a square (6,4)-(7,5). The male
 # never leaves his island: he steps beside the square at (7,6). My plan by hand was 19 moves (the square
 # at (4,1)-(5,2), the male crossing on the car and gliding down column 7).
+# SAT prover, stage 2 (after pg3-168): at most 17 moves (sat/prover.py levels/75.txt 17 --timeout 1800): 1 round of drops, 641,371 variables, 2,367,885 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 597 MB. Not decided in the time (notes/sat/stage2.md).
 F 3 1 U
 F 3 2 R
 F 4 2 U

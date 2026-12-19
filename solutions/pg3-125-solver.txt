@@ -1,5 +1,6 @@
 # level pg3-125, board c8268b4d85639c02
 # 12 moves, proven shortest by A* within the default search (4,662 positions); all seven searches the same moves (--relocate, --plan, --carry and --carry --relocate in both modes, 4,662 positions each); 336 cells, so garden-big; checked rules only (survey_unchecked.py: nothing it could show; --play marks none, C and Python alike); exactly the hint: the right Kurumi S11 round by R11 and R3 along rank 3 onto D3 (a Kurumi brought to just the right spot), the left Kurumi A7 right under G8 into an upright pair G7-G8 (the middle Kurumi made a vertical two from below), the pair down to G5-G6, left to D5-D6 and down onto the D3 Kurumi at D4-D5, the D3 Kurumi one down onto D1 (the bottom pair made last of the girls), the boy D11 round the ring by D14, R14 and R3 along rank 3 onto D3 between the two upright pairs (the clear point at the bottom left)
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg3-125.txt 11 --timeout 1800): 1 round of drops, 673,162 variables, 2,446,291 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 828.9 s; peak memory 609 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 19 11 L
 K 18 11 D
 K 18 3 L

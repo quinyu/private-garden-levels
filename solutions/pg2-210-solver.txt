@@ -1,5 +1,6 @@
 # level pg2-210, board 88064a37da1349f5
 # 20 moves, proven shortest by the default search's rounds (1,555,785 positions); all nine searches 20, each proven, six move sets
+# SAT prover, stage 2 (after pg3-168): at most 19 moves (sat/prover.py levels/pg2-210.txt 19 --timeout 1800): 1 round of drops, 1,137,714 variables, 4,204,956 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,085 MB. Not decided in the time (notes/sat/stage2.md).
 F 1 8 D
 F 1 7 R
 F 1 1 U

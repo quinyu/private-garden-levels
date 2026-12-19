@@ -1,5 +1,6 @@
 # level pg2-180, board 6bf18ab448f3579c
 # 7 moves, proven shortest by A* within the default search (318 positions, under a second); --relocate, --plan and the four --carry searches the same moves; one colour (no --relax), GARDEN_WAY does not apply. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 6 moves (sat/prover.py levels/pg2-180.txt 6 --timeout 1800): 1 round of drops, 81,167 variables, 286,240 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 5.1 s; peak memory 74 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 16 2 D
 C 16 1 L
 G 1 1 U

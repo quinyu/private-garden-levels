@@ -1,5 +1,6 @@
 # level 134, board e195e1042c62fded
 # 23 moves, proven shortest: A* alone (1,058,623 positions); the default search and --relocate prove 23 too (other orders); --plan nothing with or without the finish shapes. Regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 22 moves (sat/prover.py levels/134.txt 22 --timeout 1800): 1 round of drops, 186,112 variables, 672,914 clauses, CaDiCaL 3.1.1 SATISFIABLE in 15.3 s, its 22 moves resting on more drops than followed (after moves 5, 7, 13, 21, 22), which in rules.py is refused by the engine (move 6: no N piece at (1,2)); then 2 rounds of drops, 234,713 variables, 852,533 clauses, CaDiCaL 3.1.1 SATISFIABLE in 46.8 s, its 22 moves resting on more drops than followed (after moves 9, 10, 11, 12, 13, 14, 15, 16, 17, 22), which in rules.py is refused by the engine (move 10: no F piece at (2,3)); then 3 rounds of drops, 283,314 variables, 1,032,152 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 412.1 s; peak memory 378 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 F 4 2 L
 F 3 2 D
 J 4 3 D

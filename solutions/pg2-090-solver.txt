@@ -1,5 +1,6 @@
 # level pg2-090, board 7b0cafb84e843416
 # 15 moves, not proven: a 40-million --improve round from the searches' 16 (54,113,811 positions; the next 40-million round nothing shorter); A* nothing in 30 million (8 moves deep). The default search, --relocate, --carry and --carry --relocate in both modes and --relax all the same 16 (pg2-090-hint.txt), --plan nothing. Checked rules only (cracked ice wearing and breaking; girls stopping on ice by merging; pairs falling into pits; girls standing on fallen ones; the male onto a fallen square). Not the hint's route: the double four-clear at the bottom centre, a Kurumi square fallen into (8,1)-(9,2) with Biwa pairs standing on it at (8,2)-(9,2) and beside it at (9,1)-(10,1), the male sliding straight right along y = 1 onto it; the 16 is the hint's.
+# SAT prover, stage 3 (after pg3-168): at most 14 moves (sat/prover.py levels/pg2-090.txt 14 --timeout 1800): 1 round of drops, 318,411 variables, 1,144,143 clauses, CaDiCaL 3.1.1 SATISFIABLE in 571.5 s, its 14 moves resting on more drops than followed (after move 14), which in rules.py does not solve the level; then 2 rounds of drops, 395,815 variables, 1,432,280 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 510 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 G 5 4 D
 K 4 4 R
 K 5 4 D

@@ -5,6 +5,7 @@
 # (4,6); the top pair comes down on the car and steps across onto the fallen pair; the male rides the
 # lower ice up onto the fallen pair, touching both.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 18 moves (sat/prover.py levels/31.txt 18 --timeout 1800): 1 round of drops, 371,956 variables, 1,363,574 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1,505.9 s; peak memory 348 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 8 7 U
 K 7 8 L
 K 6 8 L

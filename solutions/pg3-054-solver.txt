@@ -1,5 +1,6 @@
 # level pg3-054, board 6be07c5c377cd049
 # 14 moves, proven shortest by the default search's rounds (1,505,790 positions; all nine searches 14, each proven, the same moves in four orders); checked rules only; the hint's three-dimensional clear in part: the boxes into the pits B2 and G2 as pads (F4 down, left along rank 3 and down; G4 down twice), the upright pair K4-K5 one cell down to K3-K4, the Biwa A2 thrown from B2 and on from G2, cut short by the Biwa L2 into the pit K2 under the pair; the boy B4 down onto the pad B2 (the wall B1 beyond, so he stays), left to A2, and thrown the same way onto the fallen Biwa K2, under the pair and beside the Biwa L2; no horizontal two (K2 and L2 a layer apart)
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg3-054.txt 13 --timeout 1800): 1 round of drops, 234,635 variables, 861,327 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 702.5 s; peak memory 229 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 ~ 6 4 D
 ~ 6 3 L
 ~ 5 3 L

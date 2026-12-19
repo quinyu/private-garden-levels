@@ -1,5 +1,6 @@
 # level pg2-018, board 812dba758fb733b3
 # 8 moves, proven shortest by A* within the default search (3,292 positions, 2 s); --plan 8 too. Move 6 has a gay tile land on the gay tile fallen in (11,1) while touching the one standing on the fallen blonde at (10,1): the engine takes all three (as a girl takes several males) and leaves the fallen blonde; played by the user, who confirmed it.
+# SAT prover, stage 2 (after pg3-168): at most 7 moves (sat/prover.py levels/pg2-018.txt 7 --timeout 1800): 1 round of drops, 27,140 variables, 89,266 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 12.3 s; peak memory 39 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 H 9 1 R
 G 7 1 R
 H 5 1 R

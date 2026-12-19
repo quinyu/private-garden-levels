@@ -3,6 +3,7 @@
 # Proven shortest by the default search's rounds (1,031,497 positions), on the board as corrected in level 93's
 # session (a car and the male on ice); played in the game by the user.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 9 moves (sat/prover.py levels/14.txt 9 --timeout 1800): 1 round of drops, 364,035 variables, 1,348,989 clauses, CaDiCaL 3.1.1 SATISFIABLE in 265.5 s, its 9 moves resting on more drops than followed (after move 9), which in rules.py does not solve the level; then 2 rounds of drops, 454,687 variables, 1,701,897 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1,000.6 s; peak memory 592 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 F 9 6 L
 F 7 6 L
 F 6 6 D

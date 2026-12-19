@@ -4,6 +4,7 @@
 # middle; one girl crosses and falls into (4,5), the other walks onto her and steps off into (4,4),
 # making a pair in the pit column; the male, shut in his room, drops into (4,3) below it.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/50.txt 12 --timeout 1800): 1 round of drops, 228,073 variables, 831,366 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 123.6 s; peak memory 221 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 6 6 L
 C 3 6 R
 N 7 6 L

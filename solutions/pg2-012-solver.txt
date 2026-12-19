@@ -1,5 +1,6 @@
 # level pg2-012, board 3c7a208eb020f550
 # 20 moves, proven shortest by the default search (1,777,982 positions, 17 s); --relocate 20 too, also proven. Move 9 has the male step onto the portal B4 while the exit K4 is held by a pair (it stops there: played by the user, who confirmed it): with that refused (GARDEN_STRICT=p) no solution exists (all 4,898,903 reachable positions searched).
+# SAT prover, stage 2 (after pg3-168): at most 19 moves (sat/prover.py levels/pg2-012.txt 19 --timeout 1800): 1 round of drops, 870,913 variables, 3,181,347 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 731 MB. Not decided in the time (notes/sat/stage2.md).
 C 11 6 D
 C 11 5 D
 M 12 5 L

@@ -6,6 +6,7 @@
 # (gliding up over the ice onto the car at (3,6)), crosses the top over the two cars and stops at (6,8) above
 # the other girl: a vertical pair (6,7)-(6,8). The pair rides down column 6: half over the pits at (6,6) and
 # (6,3) and over the ice, never wholly over a pit, it stops at (6,2)-(6,3) against the male, who never moves.
+# SAT prover, stage 2 (after pg3-168): at most 22 moves (sat/prover.py levels/81.txt 22 --timeout 1800): 1 round of drops, 608,957 variables, 2,254,283 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 591 MB. Not decided in the time (notes/sat/stage2.md).
 F 6 8 D
 C 8 8 L
 C 7 8 L

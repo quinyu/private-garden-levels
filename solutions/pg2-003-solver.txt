@@ -1,5 +1,6 @@
 # level pg2-003, board fc644c7debe4e196
 # 12 moves, proven shortest: the default search (186,024 positions), after the user's play of the 15 showed that a ball going into a portal whose exit is taken rolls on over it, as over ground (move 4 here). The same 12 with GARDEN_STRICT=p (183,543 positions). pg2-003-played.txt is the 16 the user played before. Tidied and regrouped.
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/pg2-003.txt 11 --timeout 1800): 1 round of drops, 452,110 variables, 1,665,520 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 1,513.7 s; peak memory 478 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 G 7 6 L
 G 10 3 R
 B 1 8 R

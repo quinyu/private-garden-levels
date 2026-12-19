@@ -1,5 +1,6 @@
 # level pg3-009, board 47f33be005d69a89
 # 32 moves, proven shortest by the default search's rounds (4,240,036 positions; eight searches 32, each proven, two move sets; --plan nothing; --relax doesn't apply); checked rules only; exactly the hint: a Lemon pair across the crushed ice D3-G3 (breaking it) and parked half over the open pit I3, so the girls thrown by the trampoline (the box dropped into D3) come down on H3, not into I3; two more pairs, the last stepping onto the sunk boy L6 as it makes the square K5-L6 on him
+# SAT prover, stage 2 (after pg3-168): at most 31 moves (sat/prover.py levels/pg3-009.txt 31 --timeout 1800): 1 round of drops, 668,309 variables, 2,445,038 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 636 MB. Not decided in the time (notes/sat/stage2.md).
 S 1 5 D
 S 1 4 R
 S 2 4 D

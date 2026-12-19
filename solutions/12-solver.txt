@@ -5,6 +5,7 @@
 # with every covered cell as floor (12-gap). The cars fill (2,4), (7,4) and (10,4); the pair and the
 # singles stand round the wall gap; the male comes along row 4 and drops through the gap to (7,2),
 # touching the pair (6,1)-(6,2), the pair (8,2)-(9,2) and the single at (7,1).
+# SAT prover, stage 2 (after pg3-168): at most 18 moves (sat/prover.py levels/12.txt 18 --timeout 1800): 1 round of drops, 730,447 variables, 2,667,677 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 656 MB. Not decided in the time (notes/sat/stage2.md).
 F 13 1 L
 F 12 1 L
 F 8 1 U

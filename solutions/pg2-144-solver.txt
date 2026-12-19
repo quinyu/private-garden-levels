@@ -1,5 +1,6 @@
 # level pg2-144, board daef576f4ec22f6e
 # 22 moves, proven shortest by a 40-million --improve round (it searched every shorter solution: 10,529,017 positions, 68 s); found by the default search (first 28), --relocate (first 24), --relax, --carry and --carry --relocate, the same moves; the dynamic --carry, with and without --relocate, another 22; --plan nothing. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 21 moves (sat/prover.py levels/pg2-144.txt 21 --timeout 1800): 1 round of drops, 476,751 variables, 1,706,168 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 422 MB. Not decided in the time (notes/sat/stage2.md).
 G 15 5 U
 G 14 4 U
 K 13 2 U

@@ -1,5 +1,6 @@
 # level pg3-lesson12, board 981d9257a4d57941
 # 13 moves, proven shortest by A* within the default search (950 positions; all seven searches the same moves); checked rules only; the hint's carrying round: the Momo G2 left against the car A2 onto B2, the car round by A1, G1 and G2 back left against her onto C2 and down to C1, the Momo right to G2, the car up to C2, the Momo left against it onto D2 at the stem's foot, up the stem to D10, right onto F10 against the pair G9-G10, over the Momo F9: a square F9-G10; the boy B9 up to B10 and right along rank 10 against it onto E10: all gone
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/pg3-lesson12.txt 12 --timeout 1800): 1 round of drops, 117,128 variables, 406,191 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 33.3 s; peak memory 112 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 J 7 2 L
 C 1 2 D
 C 1 1 R

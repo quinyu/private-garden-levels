@@ -7,6 +7,7 @@
 # backs up a step. The cars at (8,3) and (7,2) never move.
 # Found by the solver: 18 moves, shortest (60806 positions looked at)
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 17 moves (sat/prover.py levels/45.txt 17 --timeout 1800): 1 round of drops, 212,500 variables, 752,273 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 43.1 s; peak memory 202 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 K 2 9 D
 K 2 8 D
 C 8 5 U

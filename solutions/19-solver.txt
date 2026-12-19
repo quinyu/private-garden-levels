@@ -3,6 +3,7 @@
 # bottom-left corner for the left male; the blonde pairs stack in the pit by the right
 # male's corridor, so he lands on one and touches the other.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/19.txt 11 --timeout 1800): 1 round of drops, 352,535 variables, 1,281,017 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 391 MB. Not decided in the time (notes/sat/stage2.md).
 G 6 1 R
 G 7 2 U
 G 7 3 U

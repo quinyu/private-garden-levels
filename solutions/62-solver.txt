@@ -5,6 +5,7 @@
 # climbs an outer ice column on a pit its corner car fills at row 5 and pairs with the top girl on row 8.
 # The left pair steps up to (1,9)-(2,9), the right pair slides along row 8 to (2,8)-(3,8), and the male
 # glides left along row 9 into both at (3,9).
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/62.txt 12 --timeout 1800): 1 round of drops, 500,846 variables, 1,859,930 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 439 MB. Not decided in the time (notes/sat/stage2.md).
 C 1 1 U
 N 2 2 L
 N 1 2 U

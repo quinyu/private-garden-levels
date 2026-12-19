@@ -1,5 +1,6 @@
 # level pg3-lesson06, board 8a978b610b44f824
 # 8 moves, proven shortest by A* within the default search (74,754 positions; all nine searches the same moves); 272 cells, so garden-big; checked rules only; the lesson's gay tiles meeting: the boy F11 down over the ice to F8, a step to F7, left to D7 and into the pit D6; the gay tile C3 left onto B3 beside the gay tile B2, both gone (B3 and B2 pits); the Karin C2, free, up a step to C3 and over the ice C4-C5 into the pit C6 beside the fallen boy: both gone
+# SAT prover, stage 2 (after pg3-168): at most 7 moves (sat/prover.py levels/pg3-lesson06.txt 7 --timeout 1800): 1 round of drops, 637,037 variables, 2,372,200 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 735.7 s; peak memory 615 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 6 11 D
 M 6 8 D
 M 6 7 L

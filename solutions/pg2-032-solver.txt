@@ -1,5 +1,6 @@
 # level pg2-032, board a8f43ac4fb7b397f
 # 29 moves, proven shortest: the default search (first 44, tidied 37; its rounds 29) and --relocate the same moves; an --improve round searched every position below 29 (31,644,451) and found nothing shorter. --plan the same 29 only with the finish shapes (an ending like levels 73, 124, 150), nothing without them; A* 30 million nothing. Checked rules only (a ball rolling over a fallen pair, a pair stopping on a fallen pair of its colour).
+# SAT prover, stage 2 (after pg3-168): at most 28 moves (sat/prover.py levels/pg2-032.txt 28 --timeout 1800): 1 round of drops, 1,119,850 variables, 4,102,179 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 1,090 MB. Not decided in the time (notes/sat/stage2.md).
 G 9 1 R
 G 10 2 U
 G 10 3 U

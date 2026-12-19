@@ -1,5 +1,6 @@
 # level pg3-030, board 6c480b83443e4933
 # 19 moves, proven shortest by the default search's rounds (793,270 positions, 13 s); every search but --plan 19, each proven (two orders of the same moves); --plan nothing built (stopped after 231 s); checked rules only; exactly the hint: the sides first (each Momo pair, then each Lemon pair, dropped into the pits by a boy's corner, the other pair of the colour slid across and onto it into a square on the boy), then top and bottom: both Sayas up, the left one right to F11-G11, the right Saya and both Natsumis down, the left Natsumi dropped by ← into C1-D1, the right one dropped by ← onto C2-D2 and cleared with the boy C3; the Sayas the same way at the top with the boy J10
+# SAT prover, stage 2 (after pg3-168): at most 18 moves (sat/prover.py levels/pg3-030.txt 18 --timeout 1800): 1 round of drops, 1,897,862 variables, 7,079,334 clauses, CaDiCaL 3.1.1 no answer in 1,800.3 s; peak memory 1,588 MB. Not decided in the time (notes/sat/stage2.md).
 J 1 9 U
 J 12 9 L
 J 1 9 U

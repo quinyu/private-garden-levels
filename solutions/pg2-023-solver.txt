@@ -1,5 +1,6 @@
 # level pg2-023, board 1fecd4e4b730a121
 # 14 moves, proven shortest by the default search (2,019,775 positions, 10 s); --relocate the same. This one by the default search with GARDEN_STRICT=g (1,520,078 positions), so without rule 13; the default search's own 14 stands a tanned pair on the fallen tanned pair (rule 13, checked). Checked rules only (gay tiles meeting make pits; the male on a fallen pair touching two more groups).
+# SAT prover, stage 2 (after pg3-168): at most 13 moves (sat/prover.py levels/pg2-023.txt 13 --timeout 1800): 1 round of drops, 104,778 variables, 374,590 clauses, CaDiCaL 3.1.1 SATISFIABLE in 485.3 s, its 13 moves resting on more drops than followed (after move 13), which in rules.py does not solve the level; then 2 rounds of drops, 132,914 variables, 477,559 clauses, CaDiCaL 3.1.1 no answer in 1,800.0 s; peak memory 184 MB. Not decided in the time (notes/sat/stage2.md).
 N 2 3 L
 H 3 3 L
 F 4 3 L

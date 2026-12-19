@@ -6,6 +6,7 @@
 # (5,7)-(6,7), held by the other car; that car then goes down into (6,3), and the bottom pair comes up over it
 # onto the male, merging with the top pair into a square on him.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 2 (after pg3-168): at most 15 moves (sat/prover.py levels/71.txt 15 --timeout 1800): 1 round of drops, 452,208 variables, 1,676,981 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 271.1 s; peak memory 408 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 C 8 5 U
 C 8 6 L
 C 2 6 R

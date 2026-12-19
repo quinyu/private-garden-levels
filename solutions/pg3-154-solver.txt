@@ -1,5 +1,6 @@
 # level pg3-154, board 650528c0914dfd88
 # 11 moves, proven shortest by the default search's rounds (5,988,335 positions, 18 s; first 15 after 334,764), and by a 40-million --improve round (4,104,195 positions, 19 s, nothing of 10 or fewer); --relocate, --plan, --relax, --carry and --carry --relocate in both modes the same moves, each proven; GARDEN_WAY doesn't apply; checked rules only (survey_unchecked.py: nothing on the board touches one; --play marks none, C and Python alike); 4x6 of ice, Lemons B5, A4, D3, C2 and Natsumis D5, C4, B3, A2 in a checker, lesbian tiles A6, C6, B1, the boy D1; the hint's ending in part: the lower lesbian tile B1 and the boy unmoved until the end, the boy ← against B1 onto C1, ↑ onto C3 touching everything at once; but the Natsumis two pairs either side of him (A3-B3, D3-D4), not a 2×2, and a Lemon square B4-C5 above him, frozen as the Lemon pair stops against the lesbian tile C6 (the freezing spreads to both Natsumi pairs); the upper lesbian tiles never move
+# SAT prover, stage 2 (after pg3-168): at most 10 moves (sat/prover.py levels/pg3-154.txt 10 --timeout 1800): 1 round of drops, 135,479 variables, 489,186 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 673.2 s; peak memory 159 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 + 1 2 U
 S 1 4 R
 S 4 3 U

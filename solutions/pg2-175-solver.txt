@@ -1,5 +1,6 @@
 # level pg2-175, board 17cc2effe93b2040
 # 13 moves, proven shortest by GARDEN_WAY=1 --relocate's rounds (742,710 positions, 5 s); all nine searches 13, all proven (eight different 13s; the default search 786,117 positions, 3 s; --relax doesn't apply: one colour). The hint's order (the girl through the warp into the pit first, then the boy beside her), as --plan's and GARDEN_WAY=1's 13s; the default search's has the boy in first. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 2 (after pg3-168): at most 12 moves (sat/prover.py levels/pg2-175.txt 12 --timeout 1800): 1 round of drops, 340,115 variables, 1,246,819 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 219.2 s; peak memory 368 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 I 5 6 L
 I 2 6 D
 G 1 6 D

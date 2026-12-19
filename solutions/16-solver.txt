@@ -2,6 +2,7 @@
 # Level 16, found by the solver and proven shortest (with --fallback-limit 60000000): 12
 # moves. Pairs walk on top of fallen pairs and step off sideways into the pit beside them,
 # making a square at the bottom of the pit; each male drops in beside one.
+# SAT prover, stage 2 (after pg3-168): at most 11 moves (sat/prover.py levels/16.txt 11 --timeout 1800): 1 round of drops, 582,901 variables, 2,129,721 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 579 MB. Not decided in the time (notes/sat/stage2.md).
 F 7 5 D
 G 6 5 D
 F 5 5 R

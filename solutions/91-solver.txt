@@ -7,6 +7,7 @@
 # other on the ice at (15,4) and glides into (9,4), the second follows onto it and drops into (9,5). The
 # pair rides up the column 9 crossing to (9,6)-(9,7), glides along row 7's ice to (4,6)-(4,7), steps up
 # beside the top pair, and the top pair steps down onto it.
+# SAT prover, stage 2 (after pg3-168): at most 25 moves (sat/prover.py levels/91.txt 25 --timeout 1800): 1 round of drops, 570,463 variables, 2,065,686 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 569 MB. Not decided in the time (notes/sat/stage2.md).
 C 15 3 U
 C 14 2 U
 C 14 3 R

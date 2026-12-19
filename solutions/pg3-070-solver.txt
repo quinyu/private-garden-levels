@@ -1,5 +1,6 @@
 # level pg3-070, board 8abb519bb61fddff
 # 9 moves, proven shortest by A* within the default search (459 positions); all eight searches the same moves (nothing to carry, no males' way, no boxes); checked rules only; the ground under the girls found by two tests in the game (notes/pg3/pg3-070/): a lesbian tile sunk in E5 under the Mikan square freezes it and every Momo touching it, the Momos on ice; exactly the hint: the boy D1 round by A1, A8 and D8 down onto D6 clears the Mikan square first (the Momos free again), the Momo E3 left into an upright pair C3-C4, the pair right to E3-E4 (its top over the craters D4, E4), the Momo pair F4-F5 down onto the sunk boy F3: the Momos' four-clear on top of the boy; the ground under the square never matters (craters once it is cleared)
+# SAT prover, stage 2 (after pg3-168): at most 8 moves (sat/prover.py levels/pg3-070.txt 8 --timeout 1800): 1 round of drops, 187,195 variables, 664,541 clauses, CaDiCaL 3.1.1 UNSATISFIABLE in 19.8 s; peak memory 170 MB. No proof written: the searches had proven the best already (notes/sat/stage2.md).
 M 4 1 L
 M 1 1 U
 M 1 4 U
