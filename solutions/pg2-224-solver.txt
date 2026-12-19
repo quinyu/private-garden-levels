@@ -1,5 +1,6 @@
 # level pg2-224, board 447581a4cfd69076
 # 25 moves by the default search (--relocate and --relax the same moves; --plan and the dynamic --carry other 25s), not proven shortest (--refine from all three 25s, a 40-million --improve round and A* 30 million nothing shorter)
+# SAT prover, stage 3 (after pg3-168): at most 24 moves (sat/prover.py levels/pg2-224.txt 24 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 868,049 variables, 3,141,935 clauses (with 3,359 forward and 5,980 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 657.2 s, its 24 moves resting on more drops than followed (after move 24), which in rules.py does not solve the level; then 2 rounds of drops, 1,089,707 variables, 3,966,549 clauses (with 3,359 forward and 5,980 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,354 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 6 6 D
 K 6 5 D
 H 5 5 U
