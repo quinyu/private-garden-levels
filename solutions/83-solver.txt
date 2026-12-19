@@ -10,7 +10,8 @@
 # finishing the bottom half on the right (3 male moves); turned round, the top half's plan takes 2. Each half
 # alone (one male, its four girls) is proven 8 by A*, 9 with the farther male; so 16 is the fewest if each
 # male clears one half, which a girl crossing the males' block could in principle break.
-# SAT prover, stage 3 (after pg3-168): at most 15 moves (sat/prover.py levels/83.txt 15 --timeout 1800): 1 round of drops, 499,523 variables, 1,816,144 clauses, CaDiCaL 3.1.1 SATISFIABLE in 1,722.3 s, its 15 moves resting on more drops than followed (after move 15), which in rules.py does not solve the level; then 2 rounds of drops, 625,062 variables, 2,288,179 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s; peak memory 803 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# SAT prover, stage 3 (after pg3-168): at most 15 moves (sat/prover.py levels/83.txt 15 --timeout 1800): 1 round of drops, 499,523 variables, 1,816,144 clauses, CaDiCaL 3.1.1 SATISFIABLE in 1,722.3 s, its 15 moves resting on more drops than followed (after move 15), which in rules.py does not solve the level; then 2 rounds of drops, 625,062 variables, 2,288,179 clauses, CaDiCaL 3.1.1 no answer in 1,800.1 s. Not decided in the time; asked again (the next line).
+# SAT prover, stage 3, ask 2 (after pg3-168): at most 15 moves (sat/prover.py levels/83.txt 15 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 499,523 variables, 1,820,160 clauses (with 432 forward and 3,584 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 363 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 J 7 7 D
 F 2 7 R
 J 1 7 R
