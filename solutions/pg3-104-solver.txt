@@ -1,5 +1,6 @@
 # level pg3-104, board 61ef239505f2ddb6
 # 32 moves by --refine from the searches' 33 (all ten the same 33: the default search, --relocate, --boxes-as-cars with both, --carry and --carry --relocate in both modes, --relax, --plan; GARDEN_WAY doesn't apply), not proven (the refine's second pass, 133,058,649 positions in all, and a 40-million --improve round from the 32 nothing shorter)
+# SAT prover, stage 3 (after pg3-168): at most 31 moves (sat/prover.py levels/pg3-104.txt 31 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,883,472 variables, 6,876,091 clauses (with 5,522 forward and 9,840 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,305 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 + 2 8 R
 + 3 8 D
 + 3 7 D
