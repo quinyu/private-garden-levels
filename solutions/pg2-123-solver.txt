@@ -1,5 +1,6 @@
 # level pg2-123, board 686422637145c90d
 # 26 moves, not proven: the default search restarted from the first 10 moves of its own 30 (--relocate and --carry --relocate the same moves); from the start the default search and --carry in both modes 30 (first 63 after 552,452 positions), --relax 34, --relocate 54, --plan nothing; 40-million --improve rounds from the 30 and the 26 and restarts from cut points of the 26 nothing shorter; A* 30 million nothing (7 moves deep). No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 3 (after pg3-168): at most 25 moves (sat/prover.py levels/pg2-123.txt 25 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,204,959 variables, 4,480,764 clauses (with 398 forward and 13,440 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 847 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 F 6 8 D
 N 9 9 L
 N 7 9 L

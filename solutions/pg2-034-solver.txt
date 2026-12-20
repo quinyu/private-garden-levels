@@ -1,5 +1,6 @@
 # level pg2-034, board 01c205e2a9d02585
 # 27 moves, not proven: an --improve round from --relocate's 28 (first 28 after 542,654 positions); its next round, 40 million positions below 27, found nothing shorter; the default search 48, A* 30 million nothing, --plan nothing. Checked rules only (cars filling pits, pieces standing on them).
+# SAT prover, stage 3 (after pg3-168): at most 26 moves (sat/prover.py levels/pg2-034.txt 26 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,459,484 variables, 5,419,174 clauses (with 1,892 forward and 6,350 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,024 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 C 17 10 D
 C 17 4 L
 G 16 3 U

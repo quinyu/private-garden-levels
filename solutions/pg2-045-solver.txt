@@ -1,5 +1,6 @@
 # level pg2-045, board bdede85bb46af8d6
 # 28 moves, not proven: by --improve from the default search's 33 (pg2-045-search.txt; first 33 after 2,093,136 positions), found 27.7 million positions into its first 40-million round; the next 40-million round nothing shorter; A* 30 million nothing (14 moves deep); --relocate and --plan nothing. Checked rules only; the level's hint exactly (the last move takes a gay tile too).
+# SAT prover, stage 3 (after pg3-168): at most 27 moves (sat/prover.py levels/pg2-045.txt 27 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 240,746 variables, 834,710 clauses (with 78 forward and 1,560 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 179 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 G 3 1 U
 G 15 3 D
 G 15 2 L

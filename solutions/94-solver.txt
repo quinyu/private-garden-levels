@@ -1,5 +1,6 @@
 # level 94, board 7b3ffaa644e8668a
 # 30 moves, not proven shortest: found by --improve (3-million rounds) from the 36 that clears every male (94-every-male.txt), with the game's goal: the girls gone, males may stay. Two pairs make a square that one male clears, two more males take the last two singles, and the male at (1,1) stays.
+# SAT prover, stage 3 (after pg3-168): at most 29 moves (sat/prover.py levels/94.txt 29 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 986,585 variables, 3,656,621 clauses (with 822 forward and 4,480 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 706 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 F 1 10 R
 F 2 10 D
 F 2 9 R

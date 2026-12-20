@@ -6,6 +6,7 @@
 # left pair standing at (4,4)-(4,5), and the male walks up and along row 4 onto it, touching both.
 # Another 28, worked out by hand from the default search's 30: 66-hand.txt.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
+# SAT prover, stage 3 (after pg3-168): at most 27 moves (sat/prover.py levels/66.txt 27 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 935,586 variables, 3,442,665 clauses (with 1,424 forward and 4,316 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 668 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 N 1 5 R
 N 2 5 R
 N 3 5 R
