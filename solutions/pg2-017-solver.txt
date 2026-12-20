@@ -1,5 +1,6 @@
 # level pg2-017, board a7d4301e43c1d97e
 # 35 moves, not proven: --refine (the refining night after pg2-139, 15 minutes a level) from the 36 (pg2-017-played.txt, played): from move 8 the default search 35; its pass 2 nothing shorter (125,700,441 positions, 440 s in all); a 40-million --improve round from it nothing shorter (40,000,001 positions). Replaces the 36. No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 3 (after pg3-168): at most 34 moves (sat/prover.py levels/pg2-017.txt 34 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,240,019 variables, 4,498,469 clauses (with 1,748 forward and 9,504 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 850 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 3 1 U
 K 3 2 U
 K 3 3 U
