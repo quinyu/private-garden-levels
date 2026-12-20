@@ -1,5 +1,6 @@
 # level 143, board 789649dfa79cc5f0
 # 26 moves, not proven shortest: --improve with 40-million rounds from --relocate's 27 (143-search.txt): the first round found 26, the second (40,000,005 positions) nothing shorter; 69,493,235 positions in all, 454 s. The default search 28; A* nothing in 30 million positions; --plan nothing with or without the finish shapes (16,496,383 and 11,347,154 positions). Regrouped.
+# SAT prover, stage 3 (after pg3-168): at most 25 moves (sat/prover.py levels/143.txt 25 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,199,770 variables, 4,382,242 clauses (with 660 forward and 8,448 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 836 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 F 7 9 D
 F 7 7 D
 F 9 4 L

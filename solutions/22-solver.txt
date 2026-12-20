@@ -4,6 +4,7 @@
 # same moves; a 40-million --improve round from it with the males' and girls' moves added up nothing shorter (40,000,013
 # positions). No unchecked rule (--play, C and Python the same). Replaces the played 27 (22-played.txt).
 # Played in the game by the user, as written.
+# SAT prover, stage 3 (after pg3-168): at most 23 moves (sat/prover.py levels/22.txt 23 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,036,400 variables, 3,863,588 clauses (with 824 forward and 11,264 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 738 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 G 5 2 R
 F 5 3 D
 G 4 3 R

@@ -1,5 +1,6 @@
 # level pg3-013, board 57a81b8d64be6572
 # 25 moves by the default search (six searches 25, three move sets; --plan nothing), not proven (--refine and a 40-million --improve round nothing shorter); the lesbian tiles' rules from the user's tests in the game (notes/pg3/pg3-013/); move 23 (a pair merging with a frozen pair, a frozen square) not yet seen; exactly the hint: the ice ball N9 fills H8 (the top Biwa's way down), the ice ball N5 the stopper on H3; Biwas glide into the lesbian tiles D6 and D3 and freeze, a frozen square D4-E5 made there, the boy along rank 5 onto F5 clears it
+# SAT prover, stage 3 (after pg3-168): at most 24 moves (sat/prover.py levels/pg3-013.txt 24 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 779,406 variables, 2,830,494 clauses (with 563 forward and 3,312 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.3 s; peak memory 561 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 G 1 5 R
 G 2 5 R
 G 14 4 L

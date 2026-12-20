@@ -1,5 +1,6 @@
 # level pg3-028, board 5d7814a911e05476
 # 24 moves by --relocate (--carry --relocate in both modes and GARDEN_WAY=1 with the default search and --relocate the same moves; the default search, --carry, the dynamic --carry and --plan nothing), not proven (--refine, a 40-million --improve round and A* 30 million nothing shorter; the estimate is 1 or 0 with bombs and a trampoline); checked rules only; the hint in part: bomb 6 over the checker and the sunk gay tile E8, up onto the sunk Saya E11, blows D11 beside the Sayas, the Saya J12 over E12 and E11 into it (a fallen square D11-E12); but bomb 3, not bomb 4, blows a hole (D6, not D5): the box into it, the boy along rank 5 to D5 and thrown up column D onto the square at D11
+# SAT prover, stage 3 (after pg3-168): at most 23 moves (sat/prover.py levels/pg3-028.txt 23 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 2,407,866 variables, 9,022,256 clauses (with 16,127 forward and 7,392 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,689 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 6 10 8 L
 5 9 8 L
 4 7 8 L
