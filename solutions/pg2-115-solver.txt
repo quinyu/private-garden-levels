@@ -1,5 +1,6 @@
 # level pg2-115, board 2c9d86bba1ffc1b6
 # 23 moves, not proven: the default search (first 52 after 800,641 positions; 13,091,784 in all), and --relocate (first 36), --relax, --carry and --carry --relocate in both modes the same moves; --plan another 23; GARDEN_WAY doesn't apply (a male touches a square without a bridge); a 40-million --improve round nothing shorter (40,000,055 positions), A* 30 million nothing (15 moves deep). No unchecked rule (--play, C and Python the same).
+# SAT prover, stage 3 (after pg3-168): at most 22 moves (sat/prover.py levels/pg2-115.txt 22 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 917,691 variables, 3,256,089 clauses (with 13,977 forward and 13,408 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 211.9 s, its 22 moves resting on more drops than followed (after moves 20, 22), which in rules.py is refused by the engine (move 22: no M piece at (7,4)); then 2 rounds of drops, 1,145,419 variables, 4,085,256 clauses (with 13,977 forward and 13,408 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,402 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 M 6 5 D
 C 13 6 D
 C 13 1 L

@@ -8,6 +8,7 @@
 # stops on the ice at (5,8)-(6,8), and she steps back to (7,9); the blonde steps onto the fallen pair at
 # (8,8); the male walks up onto (7,8). The bottom half the same, turned. (The default search's first
 # solution was 90 moves, --relocate's 63.)
+# SAT prover, stage 3 (after pg3-168): at most 21 moves (sat/prover.py levels/78.txt 21 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 920,450 variables, 3,400,569 clauses (with 1,044 forward and 11,520 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 659 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 13 8 L
 K 12 8 L
 K 11 8 L

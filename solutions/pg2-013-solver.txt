@@ -1,5 +1,6 @@
 # level pg2-013, board 5c45d31e57d933f3
 # 23 moves, not proven: built goal by goal (--ending endings/pg2-013-hand.txt) towards a hand-written ending, the shortest of the variants of it built (pg2-013's session; an earlier one 26): the gay tile at (8,4) goes up beside the one at (9,5), leaving pits at (8,5)-(9,5); a dark-haired pair falls in; the male comes down column 9 onto it, touching four groups. The default search, --relocate and --plan nothing (--plan proposes no ending: one male must clear four groups at once); nothing shorter in a 40-million --improve round.
+# SAT prover, stage 3 (after pg3-168): at most 22 moves (sat/prover.py levels/pg2-013.txt 22 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 722,372 variables, 2,605,068 clauses (with 488 forward and 5,208 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 500 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 H 8 4 U
 K 3 3 U
 K 2 4 R

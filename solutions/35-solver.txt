@@ -1,5 +1,6 @@
 # level 35, board ff35709603a66f03
 # 23 moves, not proven: the overnight audit after pg2-096 (the default search, --relocate, --carry --relocate and --carry in dynamic mode on every unproven level, today's engine): --carry --relocate, --carry with GARDEN_CARRY_MODE=dynamic 23; a 40-million --improve round from it nothing shorter. Replaces the 24 (35-played.txt, played). No unchecked rule (--play).
+# SAT prover, stage 3 (after pg3-168): at most 22 moves (sat/prover.py levels/35.txt 22 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 649,844 variables, 2,398,444 clauses (with 1,714 forward and 2,982 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 464 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 7 3 L
 K 7 1 L
 K 6 1 L

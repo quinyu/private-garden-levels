@@ -1,5 +1,6 @@
 # level pg3-002, board c66a37e8f13a9798
 # 23 moves by --refine (15 minutes; pass 2 nothing shorter, 129,918,825 positions; a 40-million --improve round from it nothing shorter) from the 25 in pg3-002-relocate.txt (--relocate with the no-boy-left dead test, the measurement after pg3-133's post-mortem; played), not proven (with trampolines the estimate is only 1 or 0); C and Python play it alike, no unchecked rule; tidied and regrouped. A Kurumi square A3-B4, a Natsumi pair fallen in C4-C5, an upright Natsumi pair C2-C3, the boy thrown from L4 by K4 and F4, cut short by the square onto the fallen pair at C4. The 28 before them, played: pg3-002-played.txt.
+# SAT prover, stage 3 (after pg3-168): at most 22 moves (sat/prover.py levels/pg3-002.txt 22 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 944,640 variables, 3,445,548 clauses (with 1,200 forward and 6,930 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 668 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
 K 12 5 D
 K 12 4 L
 + 12 6 U
