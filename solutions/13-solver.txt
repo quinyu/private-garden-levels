@@ -1,7 +1,8 @@
 # level 13, board db6065da7bb511af
 # Level 13, found by the solver: 18 moves.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
-# SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/13.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 470,072 variables, 1,695,788 clauses (with 1,484 forward and 2,560 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 344 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# Proven shortest after pg3-168 by a 40-million --improve round (13,139,231 positions, 64 s; c/garden levels/13.txt --improve solutions/13-solver.txt --fallback-limit 40000000 --max-gb 4): no solution under 18 moves. Tried because A* to 10 million positions had reached f 17 (no solution under 17 moves): the A* survey of the levels stage 3 of the SAT prover left undecided (README "Stage 3").
+# SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/13.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 470,072 variables, 1,695,788 clauses (with 1,484 forward and 2,560 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 344 MB. Not decided in the time; proven since by the searches: the "Proven shortest" line above.
 F 5 8 R
 F 6 8 D
 F 6 7 L

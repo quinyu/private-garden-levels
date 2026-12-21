@@ -1,7 +1,8 @@
 # level 11, board b9c8a4d945ea4efb
 # Saved as 11-drop.txt until level 62, renamed so every level's best known solution is NN-solver.txt.
 # Approach 2: a vertical pair dropped into the pit, a horizontal pair on top of it
-# SAT prover, stage 3 (after pg3-168): at most 18 moves (sat/prover.py levels/11.txt 18 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 405,746 variables, 1,486,301 clauses (with 924 forward and 1,972 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 305 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# Proven shortest after pg3-168 by a 40-million --improve round (26,616,498 positions, 116 s; c/garden levels/11.txt --improve solutions/11-solver.txt --fallback-limit 40000000 --max-gb 4): no solution under 19 moves. Tried because A* to 10 million positions had reached f 17 (no solution under 17 moves): the A* survey of the levels stage 3 of the SAT prover left undecided (README "Stage 3").
+# SAT prover, stage 3 (after pg3-168): at most 18 moves (sat/prover.py levels/11.txt 18 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 405,746 variables, 1,486,301 clauses (with 924 forward and 1,972 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 305 MB. Not decided in the time; proven since by the searches: the "Proven shortest" line above.
 C 7 6 R     # upper car steps out of the strip
 F 7 7 D
 F 7 6 D
