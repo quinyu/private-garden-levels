@@ -1,6 +1,7 @@
 # level pg3-108, board 9e1cafbf76914c2e
 # 24 moves by --refine from the searches' 25 (all six the same 25: the default search, --relocate, --carry and --carry --relocate in both modes; --plan nothing; --relax doesn't apply (one colour), GARDEN_WAY doesn't apply, no boxes), not proven (the refine's second pass, 118,642,536 positions in all, and a 40-million --improve round from the 24 nothing shorter); checked rules only (survey_unchecked.py: nothing on the board can show one); the hint's ending, not its way there (the lesbian touched, the floor broken): three fallen Lemon squares round the pit E5, D6-E7 above it, C4-D5 left of it, E3-F4 below it (frozen by the sunk lesbian F5, and the others with it), the boy K5 left over the lesbian into E5 just in front of it: all three at once
 # SAT prover, stage 3 (after pg3-168): at most 23 moves (sat/prover.py levels/pg3-108.txt 23 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,145,157 variables, 4,292,197 clauses (with 6,043 forward and 4,224 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 823 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg3-108.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 14 in 80 s: no solution under 14 moves, if the estimate never overestimates; the best, 24, not proven.
 S 4 6 U
 S 3 6 R
 S 4 6 U

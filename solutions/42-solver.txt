@@ -5,6 +5,7 @@
 # standing half on it at (5,5)-(6,6); the male steps up onto the fallen square under it. Cars and ice unused.
 # Regrouped for reading (--tidy, since level 74): the same moves, a piece's moves together wherever the order doesn't matter.
 # SAT prover, stage 3 (after pg3-168): at most 19 moves (sat/prover.py levels/42.txt 19 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 485,467 variables, 1,770,929 clauses (with 964 forward and 3,456 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 1,054.3 s, its 19 moves resting on more drops than followed (after move 16), which in rules.py is refused by the engine (move 17: no N piece at (3,5)); then 2 rounds of drops, 611,118 variables, 2,242,031 clauses (with 964 forward and 3,456 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 777 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/42.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 16 in 39 s: no solution under 16 moves, if the estimate never overestimates; the best, 20, not proven. A 40-million --improve round from it then (c/garden levels/42.txt --improve solutions/42-solver.txt --fallback-limit 40000000 --max-gb 4): not proven (40,000,002 positions, 171 s).
 N 5 7 D
 N 5 6 D
 N 2 7 D

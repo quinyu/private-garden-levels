@@ -1,6 +1,7 @@
 # level pg2-127, board 192e21a25ad70267
 # 20 moves, not proven: --carry with GARDEN_CARRY_MODE=dynamic (first 27 after 7,114,765 positions, tidied 20); nothing shorter in a 40-million --improve round nor from 24 restarts at cut points; A* 30 million nothing (7 moves deep). No unchecked rule (--play, C and Python the same).
 # SAT prover, stage 3 (after pg3-168): at most 19 moves (sat/prover.py levels/pg2-127.txt 19 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,192,508 variables, 4,424,298 clauses (with 37 forward and 4,764 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 854 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-127.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 8 in 187 s: no solution under 8 moves, if the estimate never overestimates; the best, 20, not proven.
 I 5 8 D
 I 1 9 D
 I 3 3 L

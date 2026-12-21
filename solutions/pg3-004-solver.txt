@@ -1,6 +1,7 @@
 # level pg3-004, board 18fdb97707cd0fa6
 # 35 moves, found after pg3-042's session: --relocate at compare_runs.py's small limits with the new dead test (girl_out_of_reach) 39, a 40-million --improve round from it 36, --refine from the 36 35; a 40-million --improve round from the 35 nothing shorter; not proven (the estimate is 1 or 0 with trampolines); checked rules only; the boxes into G4, M3 (both on foot), G3 (the box N4 thrown from M3) and N7; each girl walks to the stem of the T or up file N and is thrown onto a boy: the Biwa from H4 by G4 onto B4, the Karin and the Mikan thrown down from N7 to N3 and N2, then from N3 by M3 to H3 and by G3 onto B3, the Kurumi down file H and from H4 by G4 onto B4; the 41 before, played, in pg3-004-played.txt
 # SAT prover, stage 3 (after pg3-168): at most 34 moves (sat/prover.py levels/pg3-004.txt 34 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 4,592,200 variables, 17,133,449 clauses (with 11,173 forward and 43,564 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,802.7 s; peak memory 3,226 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg3-004.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 9 in 21 s: no solution under 9 moves, if the estimate never overestimates; the best, 35, not proven.
 ~ 5 4 R
 ~ 6 4 R
 G 8 9 D

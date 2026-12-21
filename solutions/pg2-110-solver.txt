@@ -1,6 +1,7 @@
 # level pg2-110, board 033d7c07a548e322
 # 18 moves, not proven: the default search (first 31 after 335,515 positions; 15,048,455 in all, 60 s); every other search the same moves (--relocate, --carry and --carry --relocate in both modes, --relax), --plan nothing; a 40-million --improve round nothing shorter (40,000,056 positions), A* 30 million nothing (14 moves deep). No unchecked rule (--play, C and Python the same).
 # SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/pg2-110.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 213,333 variables, 726,029 clauses (with 304 forward and 2,368 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.1 s; peak memory 160 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-110.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 16 in 77 s: no solution under 16 moves, if the estimate never overestimates; the best, 18, not proven. A 40-million --improve round from it then (c/garden levels/pg2-110.txt --improve solutions/pg2-110-solver.txt --fallback-limit 40000000 --max-gb 4): not proven (40,000,001 positions, 260 s).
 G 5 4 D
 K 5 5 D
 K 10 4 D

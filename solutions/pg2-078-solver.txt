@@ -1,6 +1,7 @@
 # level pg2-078, board d4999960b770535a
 # 22 moves, not proven: --refine (the refining night after pg2-139, 15 minutes a level) from the 27 (pg2-078-played.txt, played): from move 12 the default search 26, stopped at its 15-minute cap; again for 45 minutes from the 26 (its second chance): from move 2 the default search 25; from move 16 the default search 24; from move 13 the default search 22; its pass 4 nothing shorter (346,700,427 positions, 2,696 s in all); a 40-million --improve round from it nothing shorter (40,000,015 positions). Replaces the 27 (and the night's 26, never played). No unchecked rule (--play, C and Python the same).
 # SAT prover, stage 3 (after pg3-168): at most 21 moves (sat/prover.py levels/pg2-078.txt 21 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,764,671 variables, 6,457,063 clauses (with 1,520 forward and 12,160 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,259 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-078.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 9 in 94 s: no solution under 9 moves, if the estimate never overestimates; the best, 22, not proven.
 C 14 9 D
 K 4 2 U
 C 3 1 R

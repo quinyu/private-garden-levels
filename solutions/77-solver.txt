@@ -11,6 +11,7 @@
 # at (8,3) climbs onto (7,4), glides left onto the car at (4,4) and steps up into the pit at (4,5), beside
 # the pink square; the other climbs to (7,4) and steps up into the pit at (7,5), under the ash square.
 # SAT prover, stage 3 (after pg3-168): at most 31 moves (sat/prover.py levels/77.txt 31 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 864,702 variables, 3,129,001 clauses (with 1,628 forward and 6,720 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.5 s; peak memory 609 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/77.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 21 in 93 s: no solution under 21 moves, if the estimate never overestimates; the best, 32, not proven.
 F 9 8 D
 F 9 7 L
 J 2 6 L

@@ -1,6 +1,7 @@
 # level pg2-lesson12, board e45d9fe990dbc2f6
 # 29 moves by the default search (--relocate and --plan the same moves, --carry and --carry --relocate another 29; the dynamic --carry 30 and 31), not proven (--refine from both 29s, a 40-million --improve round and A* 30 million nothing shorter); checked rules only; the hint's two warp techniques without the car: the Kurumi A5 up and right through the warp G8 out of O7 onto P7 as the stopper, the Kurumi C5 the same way stops on the exit O7 (a lying pair O7-P7 blocking it), the Kurumi K7 up and left into the warp G8 stops on it and goes down column G to G4, E4 into a pair F4-G4, the pair O7-P7 back left over the rubble M7, down by L6 and K3 and left into F3-G3 (a square F3-G4), the boy E1 up into E3
 # SAT prover, stage 3 (after pg3-168): at most 28 moves (sat/prover.py levels/pg2-lesson12.txt 28 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 872,502 variables, 3,178,250 clauses (with 2,186 forward and 4,428 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 622 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-lesson12.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 20 in 47 s: no solution under 20 moves, if the estimate never overestimates; the best, 29, not proven.
 K 1 5 U
 K 1 6 U
 K 1 7 U

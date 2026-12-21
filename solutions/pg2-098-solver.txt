@@ -1,6 +1,7 @@
 # level pg2-098, board 75d8b6219d6957bf
 # 21 moves, not proven: the default search (first 45 after 1,569,478 positions, its rounds 21; 23,837,212 in all, 77 s); --relocate (first 32 after 599,636, tidied 27, its rounds 21), --carry and --carry --relocate in both modes and --relax the same moves; --plan nothing; nothing shorter in a 40-million --improve round; A* 30 million nothing (10 moves deep). Checked rules only. Two Biwas go through the warp D7 (out of I3 to L3, and up column I to I9); Biwa pairs stop on the warp I3 (the hint's trick); a Biwa square H3-I4 on the warp under a Kurumi pair H6-I6, the right male stepping in between at H5; the left Kurumi pair up column E beside the left male. Not quite the hint's route (a four-clear on each warp, each side's girls on its own side).
 # SAT prover, stage 3 (after pg3-168): at most 20 moves (sat/prover.py levels/pg2-098.txt 20 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 764,558 variables, 2,730,276 clauses (with 716 forward and 6,080 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 546 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-098.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 13 in 98 s: no solution under 13 moves, if the estimate never overestimates; the best, 21, not proven.
 K 11 3 R
 K 12 3 U
 K 1 9 D

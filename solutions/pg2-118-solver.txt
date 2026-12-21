@@ -1,6 +1,7 @@
 # level pg2-118, board 456f7b0b77b0fb59
 # 33 moves, not proven: the default search restarted from the first 18 moves of a 39 (--relocate the same moves), the 39 built by --ending towards the hint's ending (a square of each colour on each male; the colours given out in 24 ways); every search from the start nothing; 40-million --improve rounds from the 68, 39 and 33 and restarts from cuts of the 33 nothing shorter; A* 30 million nothing.
 # SAT prover, stage 3 (after pg3-168): at most 32 moves (sat/prover.py levels/pg2-118.txt 32 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,849,412 variables, 6,895,043 clauses (with 5,360 forward and 19,840 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,311 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-118.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 11 in 136 s: no solution under 11 moves, if the estimate never overestimates; the best, 33, not proven.
 G 7 7 D
 N 2 9 R
 N 3 9 R

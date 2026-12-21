@@ -1,6 +1,7 @@
 # level cho-muzu09, board c069b6557ff6fad1
 # 27 moves, not proven shortest: --improve from the searches' 30 (cho-muzu09-search.txt), its 40-million rounds 95,285,761 positions in all; a second 40-million round from the 27 nothing shorter; A* (30 million positions) nothing, only 9 moves deep. Regrouped.
 # SAT prover, stage 3 (after pg3-168): at most 26 moves (sat/prover.py levels/cho-muzu09.txt 26 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 852,504 variables, 3,074,172 clauses (with 944 forward and 6,700 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 872.8 s, its 10 moves resting on more drops than followed (after move 8), which in rules.py is refused by the engine (move 9: no C piece at (5,8)); then 2 rounds of drops, 1,069,632 variables, 3,878,162 clauses (with 944 forward and 6,700 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 1,332 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/cho-muzu09.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 15 in 27 s: no solution under 15 moves, if the estimate never overestimates; the best, 27, not proven.
 J 5 8 D
 J 4 7 R
 F 4 8 R

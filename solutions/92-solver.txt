@@ -10,6 +10,7 @@
 # pinks), the other ash girl comes to (6,6), and the male steps onto the pinks between the two singles.
 # The car at (9,2) is never used.
 # SAT prover, stage 3 (after pg3-168): at most 32 moves (sat/prover.py levels/92.txt 32 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 751,675 variables, 2,662,270 clauses (with 1,560 forward and 6,448 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 531 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/92.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 15 in 79 s: no solution under 15 moves, if the estimate never overestimates; the best, 33, not proven.
 F 13 5 R
 F 17 5 L
 M 15 6 D

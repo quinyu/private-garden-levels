@@ -1,6 +1,7 @@
 # level pg2-039, board b6d0690bc76b2ec6
 # 25 moves, not proven: the default search (first 82 after 383,884 positions, tidied 66; its rounds 25) and --relocate (first 38) the same moves; nothing shorter in a 40-million --improve round; A* 30 million nothing (8 moves deep); --plan nothing. Checked rules only (move 14 a Biwa pair onto a fallen Biwa, rule 13; move 18 the ball over a fallen Biwa).
 # SAT prover, stage 3 (after pg3-168): at most 24 moves (sat/prover.py levels/pg2-039.txt 24 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 1,318,089 variables, 4,855,096 clauses (with 2,432 forward and 5,198 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 922 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/pg2-039.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 15 in 59 s: no solution under 15 moves, if the estimate never overestimates; the best, 25, not proven.
 H 2 8 D
 B 4 8 R
 G 1 9 D

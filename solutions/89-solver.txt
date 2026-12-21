@@ -9,6 +9,7 @@
 # then fills (3,5). The left ash pair glides down the left ice and steps onto the car at (3,4)-(3,5); the
 # right ash pair glides back up to (5,4)-(5,5), and the male steps down into (4,5) among all three.
 # SAT prover, stage 3 (after pg3-168): at most 17 moves (sat/prover.py levels/89.txt 17 --timeout 1800 --solver kissat-unsat --bounds): 1 round of drops, 557,805 variables, 2,017,013 clauses (with 1,100 forward and 4,352 backward distance clauses), Kissat 4.0.5 --unsat SATISFIABLE in 1,342.8 s, its 14 moves resting on more drops than followed (after move 9), which in rules.py is refused by the engine (move 10: no C piece at (8,4)); then 2 rounds of drops, 700,531 variables, 2,546,616 clauses (with 1,100 forward and 4,352 backward distance clauses), Kissat 4.0.5 --unsat no answer in 1,800.0 s; peak memory 884 MB. Not decided in the time: the best stays not proven (README "The SAT prover").
+# A* survey (after pg3-168, README "Stage 3"): A* to 10 million positions (c/garden levels/89.txt --limit 10000000 --fallback-limit 1 --max-gb 3, in a scratch build that prints the f it has reached: notes/astar-night/f-progress.patch) reached f 14 in 46 s: no solution under 14 moves, if the estimate never overestimates; the best, 18, not proven. A 40-million --improve round from it then (c/garden levels/89.txt --improve solutions/89-solver.txt --fallback-limit 40000000 --max-gb 4): not proven (40,000,005 positions, 161 s).
 J 2 1 U
 J 7 1 L
 C 5 5 R
